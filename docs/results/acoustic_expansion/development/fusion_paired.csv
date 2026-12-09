@@ -1,0 +1,415 @@
+arm,reference,stratum,delta_auroc,low,high,above_chance_auroc_retention,models,baseline_model
+Mean probabilities,Training-OOF selected single,All validation,0.0096806785873727,-0.0058986902287143,0.0258738434676273,1.0256043751165247,ast_audioset + hubert_large,ast_audioset
+Embedding concatenation,Training-OOF selected single,All validation,-0.0024554148358749,-0.0241467777560605,0.0157399953732844,0.9935056864085512,ast_audioset + hubert_large,ast_audioset
+Logistic stack,Training-OOF selected single,All validation,0.0151201860945979,0.0042310451067636,0.0259554915605829,1.0399912994841831,ast_audioset + hubert_large,ast_audioset
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0066964285714284,-0.0489794921875,0.0672397416882956,1.0383211678832112,ast_audioset + hubert_large,ast_audioset
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0331632653061224,-0.1175395225154145,0.0485894855849037,0.8102189781021898,ast_audioset + hubert_large,ast_audioset
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0089285714285713,-0.0355681818181818,0.0531594102355138,1.0510948905109487,ast_audioset + hubert_large,ast_audioset
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0107502574535954,-0.0042146366205226,0.0268912994604315,1.0283942017447836,ast_audioset + hubert_large,ast_audioset
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.002160098460302,-0.0235212964135994,0.0161940721618973,0.994294623013898,ast_audioset + hubert_large,ast_audioset
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0162258558762211,0.0058893008682455,0.0271955318405035,1.042856668988622,ast_audioset + hubert_large,ast_audioset
+Mean probabilities,Training-OOF selected single,All validation,-0.012817500411194,-0.0264671015626277,0.0028177010088122,0.9660990615872224,ast_audioset + wav2vec2_base_960h,ast_audioset
+Embedding concatenation,Training-OOF selected single,All validation,-0.0239314833525224,-0.045733750565175,-0.004161507752835,0.9367037474364548,ast_audioset + wav2vec2_base_960h,ast_audioset
+Logistic stack,Training-OOF selected single,All validation,0.0042176742874596,0.000425887355016,0.0088097058948473,1.0111553042073207,ast_audioset + wav2vec2_base_960h,ast_audioset
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0204081632653061,-0.0274985664763989,0.074040404040404,1.1167883211678833,ast_audioset + wav2vec2_base_960h,ast_audioset
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0714285714285714,-0.1487024169715733,0.0047086378528225,0.5912408759124089,ast_audioset + wav2vec2_base_960h,ast_audioset
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0194515306122449,-0.0019538648200757,0.0439893458176501,1.1113138686131387,ast_audioset + wav2vec2_base_960h,ast_audioset
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,-0.0141536683997689,-0.0295949432921852,0.001815651798361,0.9626165124224632,ast_audioset + wav2vec2_base_960h,ast_audioset
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0245648406299451,-0.0458938780355853,-0.0049468769052657,0.9351179221813112,ast_audioset + wav2vec2_base_960h,ast_audioset
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0040564639690553,-0.0004282258358826,0.0085405465991625,1.0107141672471556,ast_audioset + wav2vec2_base_960h,ast_audioset
+Mean probabilities,Training-OOF selected single,All validation,0.0023379308724359,-0.0129081862067973,0.0191469825059468,1.0061835808837238,ast_audioset + wav2vec2_large_robust,ast_audioset
+Embedding concatenation,Training-OOF selected single,All validation,-0.0089287812213634,-0.0285433634387294,0.0091961925852442,0.9763843142129136,ast_audioset + wav2vec2_large_robust,ast_audioset
+Logistic stack,Training-OOF selected single,All validation,0.0106675438802602,-0.0001431882203777,0.02278185299617,1.028214529861413,ast_audioset + wav2vec2_large_robust,ast_audioset
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.010204081632653,-0.0663851003602676,0.0426158420383964,0.9416058394160584,ast_audioset + wav2vec2_large_robust,ast_audioset
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0621811224489795,-0.1342006254114549,0.0103963484432234,0.6441605839416061,ast_audioset + wav2vec2_large_robust,ast_audioset
+Logistic stack,Training-OOF selected single,Age/sex matched,-0.0038265306122448,-0.0473659782386355,0.0338277511961722,0.9781021897810224,ast_audioset + wav2vec2_large_robust,ast_audioset
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0017707783889682,-0.0145368687293154,0.0170079177128891,1.0046770822967457,ast_audioset + wav2vec2_large_robust,ast_audioset
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0105493180619395,-0.0295844080431959,0.0080676339800799,0.9721365309981091,ast_audioset + wav2vec2_large_robust,ast_audioset
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0104614070780899,-0.0012827853872926,0.0212045028343441,1.0276312734268749,ast_audioset + wav2vec2_large_robust,ast_audioset
+Mean probabilities,Training-OOF selected single,All validation,0.0054042623181934,-0.0106884962430118,0.0213625614766158,1.0142937045553413,ast_audioset + wavlm_base_plus,ast_audioset
+Embedding concatenation,Training-OOF selected single,All validation,-0.0209121454921404,-0.0415611678852966,-0.0015266058664997,0.9446895780249824,ast_audioset + wavlm_base_plus,ast_audioset
+Logistic stack,Training-OOF selected single,All validation,0.0088230456542681,-0.0021770528829465,0.0195732046718164,1.0233360263501337,ast_audioset + wavlm_base_plus,ast_audioset
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0095663265306121,-0.0441193242500596,0.0686906018019636,1.0547445255474448,ast_audioset + wavlm_base_plus,ast_audioset
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0296556122448979,-0.1113782597948337,0.0436207517281106,0.8302919708029195,ast_audioset + wavlm_base_plus,ast_audioset
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0019132653061223,-0.0356729848216917,0.0434151785714285,1.0109489051094884,ast_audioset + wavlm_base_plus,ast_audioset
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0064175018210131,-0.0111255658126159,0.0247943522617176,1.01695027697615,ast_audioset + wavlm_base_plus,ast_audioset
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0215633084670836,-0.0432624019783982,-0.0005628610048899,0.943045742528278,ast_audioset + wavlm_base_plus,ast_audioset
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0096325320875091,-0.0017301669235824,0.02092712378344,1.0254420008624408,ast_audioset + wavlm_base_plus,ast_audioset
+Mean probabilities,Training-OOF selected single,All validation,0.030017152658662,0.0123895583988264,0.0478588012337002,1.0828039927404716,ast_audioset + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,All validation,0.0160130642167343,-0.0095095315477844,0.0402625278344252,1.0441729323308269,ast_audioset + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,All validation,0.0305105853051058,0.0154944879719531,0.0461798149326119,1.0841651542649728,ast_audioset + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0220025510204082,-0.0259857430875576,0.067415828082385,1.1402439024390252,ast_audioset + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0137117346938775,-0.0870430532534319,0.0627540332474542,0.9126016260162602,ast_audioset + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.021045918367347,-0.0204085849572402,0.0629911608573718,1.1341463414634152,ast_audioset + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0256825659960312,0.0097636339970387,0.0443711797149199,1.0694373705476887,ast_audioset + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,0.0096702082234443,-0.0136824084478147,0.0336695308952956,1.0261451224067086,ast_audioset + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0271393765855373,0.0128714101293343,0.0433641926160343,1.0733761162609077,ast_audioset + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,All validation,0.0192908667966822,0.0065684422254773,0.0332682647762503,1.051022310608415,ast_audioset + whisper_large_v3,ast_audioset
+Embedding concatenation,Training-OOF selected single,All validation,0.0172114006438118,0.0013214560133505,0.0347379234162286,1.0455223416816848,ast_audioset + whisper_large_v3,ast_audioset
+Logistic stack,Training-OOF selected single,All validation,0.0197373058577504,0.0039352239257322,0.0352238769922792,1.052203094897769,ast_audioset + whisper_large_v3,ast_audioset
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.03125,-0.0267376633515081,0.0811716489874638,1.1788321167883211,ast_audioset + whisper_large_v3,ast_audioset
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0003188775510203,-0.0734965258598133,0.0700516134190246,1.0018248175182478,ast_audioset + whisper_large_v3,ast_audioset
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0306122448979592,-0.0325959628262154,0.0871029093995987,1.175182481751825,ast_audioset + whisper_large_v3,ast_audioset
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0193152990229321,0.0051304377524769,0.0334313281240292,1.0510166849106046,ast_audioset + whisper_large_v3,ast_audioset
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,0.0169668198829527,-0.0006295450725929,0.0353349262240107,1.0448137459780409,ast_audioset + whisper_large_v3,ast_audioset
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0196543842463515,0.0017577358717272,0.0364826153445454,1.051912296414237,ast_audioset + whisper_large_v3,ast_audioset
+Mean probabilities,Training-OOF selected single,All validation,0.0100331304776897,-0.0024587725272833,0.0233442732579126,1.026536573239699,ast_audioset + whisper_medium,ast_audioset
+Embedding concatenation,Training-OOF selected single,All validation,-0.0051340492022838,-0.0216661147391361,0.0132172372947347,0.9864209806724256,ast_audioset + whisper_medium,ast_audioset
+Logistic stack,Training-OOF selected single,All validation,0.016389012899739,0.0059036601840401,0.0275151961399854,1.043347212727611,ast_audioset + whisper_medium,ast_audioset
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0220025510204081,-0.0248891259089842,0.077706824468293,1.125912408759124,ast_audioset + whisper_medium,ast_audioset
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0264668367346938,-0.0997592173267173,0.0550637958532695,0.8485401459854016,ast_audioset + whisper_medium,ast_audioset
+Logistic stack,Training-OOF selected single,Age/sex matched,0.022640306122449,-0.0222432039221938,0.0752155172413793,1.1295620437956209,ast_audioset + whisper_medium,ast_audioset
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0106623464697459,-0.0037260420637435,0.0245324891577406,1.0281620061697678,ast_audioset + whisper_medium,ast_audioset
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0058398010700022,-0.0255470306673345,0.0123625326542889,0.9845755796596676,ast_audioset + whisper_medium,ast_audioset
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0175319619219851,0.0063849378881987,0.0294335071181455,1.0463064318174276,ast_audioset + whisper_medium,ast_audioset
+Mean probabilities,Training-OOF selected single,All validation,0.0048520876900302,-0.0094691997697178,0.0196258998296225,1.012833260829035,ast_audioset + whisper_small,ast_audioset
+Embedding concatenation,Training-OOF selected single,All validation,-0.0103503371789752,-0.0295918525217938,0.0102214610645759,0.9726244484494432,ast_audioset + whisper_small,ast_audioset
+Logistic stack,Training-OOF selected single,All validation,0.0096336850019971,-0.0020995280705267,0.0222850517484688,1.0254800820334349,ast_audioset + whisper_small,ast_audioset
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0140306122448978,-0.0339720967438358,0.0681928486074087,1.0802919708029193,ast_audioset + whisper_small,ast_audioset
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0373086734693878,-0.1119776714513556,0.0355076931409059,0.7864963503649631,ast_audioset + whisper_small,ast_audioset
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0210459183673469,-0.0252224371373307,0.0743228200371056,1.1204379562043796,ast_audioset + whisper_small,ast_audioset
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.006668676060583,-0.0086229973713699,0.0208797640612626,1.0176136929047663,ast_audioset + whisper_small,ast_audioset
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0109260794212946,-0.0336000096067274,0.0113506593584458,0.9711414071051844,ast_audioset + whisper_small,ast_audioset
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0112149297967999,-0.001421588648849,0.0239837137420098,1.029621521212724,ast_audioset + whisper_small,ast_audioset
+Mean probabilities,Training-OOF selected single,All validation,0.0058389529829177,-0.0074138610640121,0.0199476963000659,1.015443415573923,ast_audioset + hear,ast_audioset
+Embedding concatenation,Training-OOF selected single,All validation,-0.0083648581968562,-0.0289808906283238,0.0102727699384778,0.9778758312099928,ast_audioset + hear,ast_audioset
+Logistic stack,Training-OOF selected single,All validation,0.0061796564768907,-0.0074353395461755,0.0190706763457315,1.016344540426325,ast_audioset + hear,ast_audioset
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.0153061224489796,-0.0687508865523999,0.0397715049549238,0.9124087591240873,ast_audioset + hear,ast_audioset
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0720663265306122,-0.1454374556907592,0.0013254478879609,0.5875912408759122,ast_audioset + hear,ast_audioset
+Logistic stack,Training-OOF selected single,Age/sex matched,-0.0047831632653061,-0.0545491536458332,0.0446440595804688,0.9726277372262772,ast_audioset + hear,ast_audioset
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0054002461507547,-0.0092756220271712,0.0195085865696305,1.0142634424652537,ast_audioset + hear,ast_audioset
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0116168085801121,-0.0339546952333815,0.0067583705005414,0.969317013301489,ast_audioset + hear,ast_audioset
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0056263029663676,-0.0096141972762262,0.0190535248308454,1.014860516801008,ast_audioset + hear,ast_audioset
+Mean probabilities,Training-OOF selected single,All validation,-0.0130289715453839,-0.0321099722708256,0.008723038954988,0.9615077574537506,hubert_large + wav2vec2_base_960h,hubert_large
+Embedding concatenation,Training-OOF selected single,All validation,-0.0269273244202166,-0.0507695656223035,-0.0024219616924784,0.9204470514733956,hubert_large + wav2vec2_base_960h,hubert_large
+Logistic stack,Training-OOF selected single,All validation,0.00256115040297,-0.0027964116528714,0.0090588445264716,1.0075665544410122,hubert_large + wav2vec2_base_960h,hubert_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0290178571428569,-0.0184252116147005,0.0758344868883565,1.2263681592039788,hubert_large + wav2vec2_base_960h,hubert_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0111607142857143,-0.0530135004821601,0.0734825026322003,1.0870646766169154,hubert_large + wav2vec2_base_960h,hubert_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0124362244897958,-0.0062419105017788,0.0330858250719538,1.0970149253731338,hubert_large + wav2vec2_base_960h,hubert_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,-0.0146560168789089,-0.0348065953828277,0.006239007669036,0.9567024078952248,hubert_large + wav2vec2_base_960h,hubert_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0297892648130007,-0.0578377617852293,-0.0036895867568606,0.9119949541794978,hubert_large + wav2vec2_base_960h,hubert_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0022103333082158,-0.0035922420572564,0.0087302258673226,1.00652988535599,hubert_large + wav2vec2_base_960h,hubert_large
+Mean probabilities,Training-OOF selected single,All validation,0.0304165981343547,0.0142908312930486,0.0473662764139905,1.091847594721158,hubert_large + wav2vec2_large_robust,wav2vec2_large_robust
+Embedding concatenation,Training-OOF selected single,All validation,0.0126060292770036,-0.0132973313301722,0.0398521148093716,1.038065843621399,hubert_large + wav2vec2_large_robust,wav2vec2_large_robust
+Logistic stack,Training-OOF selected single,All validation,0.0343170657205291,0.0193397220747234,0.0503814146299889,1.1036256563076488,hubert_large + wav2vec2_large_robust,wav2vec2_large_robust
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0220025510204082,-0.0259819109533961,0.0723547892613413,1.161214953271029,hubert_large + wav2vec2_large_robust,wav2vec2_large_robust
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0200892857142858,-0.0515974399164054,0.0820538608900677,1.147196261682244,hubert_large + wav2vec2_large_robust,wav2vec2_large_robust
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0271045918367348,-0.0193721198156681,0.0787778886646645,1.1985981308411229,hubert_large + wav2vec2_large_robust,wav2vec2_large_robust
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0327782382638836,0.0152617295499855,0.0501437739429861,1.099751576533537,hubert_large + wav2vec2_large_robust,wav2vec2_large_robust
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,0.0148820736945218,-0.0130932352832331,0.0437273439531982,1.0452895088859162,hubert_large + wav2vec2_large_robust,wav2vec2_large_robust
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0367844673850249,0.0207548035542151,0.053051467487966,1.111943435887636,hubert_large + wav2vec2_large_robust,wav2vec2_large_robust
+Mean probabilities,Training-OOF selected single,All validation,0.0033600413543553,-0.0103917946648457,0.0172855949365949,1.0099267640831633,hubert_large + wavlm_base_plus,hubert_large
+Embedding concatenation,Training-OOF selected single,All validation,-0.0305693272868253,-0.0563126471943321,-0.0036014966355855,0.909687272222415,hubert_large + wavlm_base_plus,hubert_large
+Logistic stack,Training-OOF selected single,All validation,0.0076012124345026,-0.0038087991934181,0.0193406674057024,1.022456700565756,hubert_large + wavlm_base_plus,hubert_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0111607142857141,-0.023525507823436,0.0483058294708682,1.0870646766169147,hubert_large + wavlm_base_plus,hubert_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0286989795918367,-0.0352388877331669,0.0867171726645203,1.2238805970149256,hubert_large + wavlm_base_plus,hubert_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0130739795918366,-0.0164212420394789,0.0442871093749999,1.1019900497512432,hubert_large + wavlm_base_plus,hubert_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0032903825383668,-0.0113719157779271,0.0184976359784205,1.0097206247913035,hubert_large + wavlm_base_plus,hubert_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0310576947228292,-0.0570744370521496,-0.0070249487179382,0.9082476904240714,hubert_large + wavlm_base_plus,hubert_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0076482555949061,-0.0048766303145279,0.0198639670328993,1.022594887396579,hubert_large + wavlm_base_plus,hubert_large
+Mean probabilities,Training-OOF selected single,All validation,0.013005474752696,-0.0016831096391747,0.0285308970816769,1.0358763287529162,hubert_large + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,All validation,-0.0087408068798608,-0.0321383699561604,0.0140793598089291,0.9758879958516984,hubert_large + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,All validation,0.0094222138678069,0.0043688048677602,0.0150304598773341,1.025991703396422,hubert_large + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.003826530612245,-0.0430975972672886,0.0398215326340326,0.9756097560975602,hubert_large + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0130739795918367,-0.0466736096233346,0.0746909124518017,1.0833333333333337,hubert_large + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0057397959183673,-0.0140485312899105,0.0239198213675422,1.0365853658536588,hubert_large + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0081254866500891,-0.0051716982474447,0.0214483653798724,1.0219686937625208,hubert_large + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0182352497927813,-0.0354092679414199,0.0010911636711355,0.9506977691759192,hubert_large + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0078115188506265,0.002843656669593,0.0129783441121855,1.021119826151913,hubert_large + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,All validation,0.0107497826546675,-0.0037732717058678,0.0266161731380462,1.0285553787098582,hubert_large + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,All validation,0.0111609765267041,-0.0061044637154997,0.0297785002217889,1.029647660955591,hubert_large + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,All validation,0.0127470100331305,0.0045841359165184,0.0218050824711112,1.0338607496177012,hubert_large + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.0092474489795918,-0.0509382566585956,0.0375634357153881,0.9538216560509554,hubert_large + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0051020408163264,-0.0697331258613117,0.0625605485595997,0.9745222929936308,hubert_large + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0057397959183673,-0.0204919354838709,0.0393906637717121,1.0286624203821657,hubert_large + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0119935699394668,-0.0025464357137355,0.029932030186055,1.0318662618038636,hubert_large + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,0.0113279582046064,-0.0074226481066104,0.0311811177989797,1.0300977676932828,hubert_large + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0136010850727149,0.0049440067193257,0.0233891609199191,1.036137341919984,hubert_large + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,All validation,0.0257642331821705,0.0077526179371168,0.0431514960354163,1.073175614801962,hubert_large + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,All validation,0.0032425573909162,-0.0283570341110419,0.0336625581502488,1.009209516500384,hubert_large + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,All validation,0.0267158532860264,0.0122442122602199,0.0411824519358181,1.0758784076879442,hubert_large + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.0015943877551019,-0.0528143735548159,0.05683908045977,0.9908424908424917,hubert_large + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0191326530612245,-0.0479425904977375,0.0854880275974025,1.1098901098901104,hubert_large + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0012755102040817,-0.0429842831622244,0.0492472603796882,1.0073260073260082,hubert_large + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0272900811292793,0.0096679707235721,0.0490766109145963,1.0773419703872436,hubert_large + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,0.000979579534323,-0.0312180338209233,0.0308590036665795,1.0027761958997723,hubert_large + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0282822193755808,0.0138859357425791,0.0446955950032872,1.0801537585421412,hubert_large + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,All validation,0.0308512887990789,0.010007912553069,0.0488970944982554,1.0905423576871358,hubert_large + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,All validation,0.0063441340257054,-0.0149034592637341,0.0278645145034283,1.0186187635761816,hubert_large + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,All validation,0.0284898611339552,0.0126438431558825,0.0428029497769524,1.0836120401337794,hubert_large + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.0095663265306122,-0.0570055626417233,0.0491153665413534,0.9463327370304112,hubert_large + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0098852040816325,-0.0646747466236992,0.0426094043401966,0.9445438282647592,hubert_large + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,Age/sex matched,0.004783163265306,-0.0329301737309577,0.0499642860827134,1.0268336314847937,hubert_large + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0290231833823123,0.0097703305305741,0.0489573952237175,1.0841005859019617,hubert_large + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,0.0006781704468389,-0.0204428095090002,0.0237671201940407,1.0019651370137197,hubert_large + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0273026398412578,0.0118936325718456,0.0416801301609936,1.0791149605153023,hubert_large + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,All validation,0.0269743180055923,0.0083022602503346,0.0467760031760931,1.0772102095033127,hubert_large + hear,hear
+Embedding concatenation,Training-OOF selected single,All validation,0.0039709579642379,-0.0163495053085986,0.0242690944130091,1.0113663113293203,hubert_large + hear,hear
+Logistic stack,Training-OOF selected single,All validation,0.0272445311215021,0.0155029907606929,0.0406638115994554,1.0779836567239474,hubert_large + hear,hear
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0267857142857143,-0.0258878722084367,0.0848305011520736,1.2126582278481013,hubert_large + hear,hear
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0092474489795917,-0.0622833933013504,0.0838507866532917,1.0734177215189864,hubert_large + hear,hear
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0277423469387754,-0.0161992367511521,0.0707831585486438,1.2202531645569612,hubert_large + hear,hear
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0294501795895811,0.0065479503734666,0.0511066629871236,1.0848377410368653,hubert_large + hear,hear
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,0.0029010624670332,-0.0182457310895297,0.0256032172363031,1.0083571506096014,hubert_large + hear,hear
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0293873860296887,0.0143929890806389,0.0437471536384454,1.0846568503310297,hubert_large + hear,hear
+Mean probabilities,Training-OOF selected single,All validation,-0.0032778025799479,-0.0224704800023259,0.0178343125586711,0.9901021711366536,wav2vec2_base_960h + wav2vec2_large_robust,wav2vec2_large_robust
+Embedding concatenation,Training-OOF selected single,All validation,-0.03793557179445,-0.0654724207198458,-0.0087690312980417,0.8854477082446431,wav2vec2_base_960h + wav2vec2_large_robust,wav2vec2_large_robust
+Logistic stack,Training-OOF selected single,All validation,0.0060739209097958,-0.0007824027153737,0.013747515021685,1.018341138072939,wav2vec2_base_960h + wav2vec2_large_robust,wav2vec2_large_robust
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0220025510204083,-0.0286237975715311,0.0733358979112594,1.16121495327103,wav2vec2_base_960h + wav2vec2_large_robust,wav2vec2_large_robust
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.047831632653061,-0.1093552554901239,0.0161718749999999,0.649532710280375,wav2vec2_base_960h + wav2vec2_large_robust,wav2vec2_large_robust
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0162627551020408,-0.0080050530112835,0.0403733198215225,1.1191588785046735,wav2vec2_base_960h + wav2vec2_large_robust,wav2vec2_large_robust
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,-0.0044583427523674,-0.0270772152336183,0.0184768415981653,0.9864322568316448,wav2vec2_base_960h + wav2vec2_large_robust,wav2vec2_large_robust
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0397985582598647,-0.0695005909009405,-0.0136427798493894,0.8788840053506596,wav2vec2_base_960h + wav2vec2_large_robust,wav2vec2_large_robust
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0057016552382386,-0.0018993871470703,0.0137553757848489,1.0173514236575574,wav2vec2_base_960h + wav2vec2_large_robust,wav2vec2_large_robust
+Mean probabilities,Training-OOF selected single,All validation,0.0122770741793745,-0.0085601948688767,0.0346458602905013,1.0405856765574024,wav2vec2_base_960h + wavlm_base_plus,wavlm_base_plus
+Embedding concatenation,Training-OOF selected single,All validation,-0.0428933950515755,-0.0740698300144083,-0.0110689211282762,0.8582025788410749,wav2vec2_base_960h + wavlm_base_plus,wavlm_base_plus
+Logistic stack,Training-OOF selected single,All validation,0.0131817006978548,0.0035230966394608,0.0228467207161005,1.0435762000932114,wav2vec2_base_960h + wavlm_base_plus,wavlm_base_plus
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0436862244897959,-0.0046519441581041,0.0958828695412591,1.3512820512820516,wav2vec2_base_960h + wavlm_base_plus,wavlm_base_plus
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0028698979591837,-0.0726310312889492,0.0677608652688318,0.976923076923076,wav2vec2_base_960h + wavlm_base_plus,wavlm_base_plus
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0216836734693876,-0.0040285359801488,0.0461782350648847,1.174358974358973,wav2vec2_base_960h + wavlm_base_plus,wavlm_base_plus
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0120563634993595,-0.0098204325225993,0.0375167530884922,1.040157282690538,wav2vec2_base_960h + wavlm_base_plus,wavlm_base_plus
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0468314369678247,-0.0782590656776886,-0.0171490252327147,0.8440140550489411,wav2vec2_base_960h + wavlm_base_plus,wavlm_base_plus
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0131489714414888,0.0035791441257157,0.0240315222373931,1.0437965364343675,wav2vec2_base_960h + wavlm_base_plus,wavlm_base_plus
+Mean probabilities,Training-OOF selected single,All validation,0.0003289550976292,-0.0177822054318641,0.0218857297872242,1.000907441016334,wav2vec2_base_960h + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,All validation,-0.0278554477313847,-0.0529952177915925,-0.004411407709813,0.9231591910811512,wav2vec2_base_960h + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,All validation,0.0031720670128526,0.0002489501150281,0.0064989888387272,1.0087503240860771,wav2vec2_base_960h + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0239158163265307,-0.0260482374768088,0.0738184927301306,1.1524390243902447,wav2vec2_base_960h + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0153061224489795,-0.0879801432291666,0.0719255070691871,0.902439024390244,wav2vec2_base_960h + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0047831632653061,-0.0056292010851959,0.0162761233019853,1.030487804878049,wav2vec2_base_960h + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,-0.0069198503001532,-0.0251937545707101,0.0125868852320188,0.9812909578622117,wav2vec2_base_960h + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0371989048803156,-0.0571376134781505,-0.0169847993054163,0.8994261654952289,wav2vec2_base_960h + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0019089242207318,-0.0007606046200606,0.0047877545835132,1.005161115072493,wav2vec2_base_960h + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,All validation,-0.0095279494349022,-0.0278406323320914,0.008826831573954,0.9746902599631744,wav2vec2_base_960h + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,All validation,-0.0021969501163091,-0.0218180292802357,0.0181945011232157,0.994164092001373,wav2vec2_base_960h + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,All validation,0.0020677177565261,-0.0016521857798352,0.006014974118868,1.005492619292825,wav2vec2_base_960h + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0114795918367347,-0.0375198265969654,0.0579297059732984,1.0573248407643314,wav2vec2_base_960h + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.015625,-0.0865705128205127,0.0541511322330287,0.9219745222929936,wav2vec2_base_960h + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0012755102040815,-0.0118135376756065,0.0164301658163265,1.006369426751592,wav2vec2_base_960h + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,-0.0113907517644991,-0.0290569256883253,0.0084313352481741,0.9697353932396808,wav2vec2_base_960h + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0025243011076785,-0.0254564322623763,0.0191723929085937,0.993293069505155,wav2vec2_base_960h + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0013688996056563,-0.0024697227616137,0.0052864594421604,1.003637091661383,wav2vec2_base_960h + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,All validation,-0.0052045395803472,-0.0231985172161034,0.0133833896187123,0.985218058660616,wav2vec2_base_960h + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,All validation,-0.0373716487699428,-0.0706682142441788,-0.0069852857415225,0.8938569855517371,wav2vec2_base_960h + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,All validation,0.0061561596842031,0.0015427712125044,0.0117002542158176,1.0174847342253663,wav2vec2_base_960h + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0133928571428572,-0.0369761513550867,0.067511990816512,1.076923076923077,wav2vec2_base_960h + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0235969387755101,-0.0933394930451508,0.0445715744816277,0.8644688644688646,wav2vec2_base_960h + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0114795918367347,-0.0057590283479291,0.0292298517465568,1.0659340659340664,wav2vec2_base_960h + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,-0.0067314696204756,-0.0271392951821788,0.0135064421373635,0.9809225512528476,wav2vec2_base_960h + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0424861226232637,-0.0767276003116862,-0.0133958682160159,0.8795914009111616,wav2vec2_base_960h + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0059779469017657,0.0001297347741276,0.0118331133890717,1.0169419134396356,wav2vec2_base_960h + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,All validation,0.0034070349397307,-0.0172794014034889,0.0239603467350004,1.0099989656242456,wav2vec2_base_960h + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,All validation,-0.0191733828332432,-0.0406225765780488,0.0018788977960189,0.943729958969762,wav2vec2_base_960h + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,All validation,0.0057919593975422,0.0014547067978123,0.0107372019232361,1.016998241561218,wav2vec2_base_960h + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0181760204081632,-0.037716451040495,0.0765992099149644,1.101967799642218,wav2vec2_base_960h + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0577168367346938,-0.1258327275756061,0.0030879407051281,0.6762075134168158,wav2vec2_base_960h + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0057397959183674,-0.0092681601558533,0.0205914254462348,1.032200357781754,wav2vec2_base_960h + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,-0.0016451912691833,-0.0206596304988743,0.0193086301301185,0.9952327231704212,wav2vec2_base_960h + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0259965337954939,-0.0482230400518213,-0.0026552474167015,0.9246697478074166,wav2vec2_base_960h + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0044206666164319,-6.842363590204283e-05,0.0091480544780441,1.0128097820153574,wav2vec2_base_960h + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,All validation,0.0036420028666087,-0.0126125253729214,0.0224022992150551,1.0104247234085484,wav2vec2_base_960h + hear,hear
+Embedding concatenation,Training-OOF selected single,All validation,-0.0204539580347281,-0.0448724599560582,0.001653376638496,0.941453408211992,wav2vec2_base_960h + hear,hear
+Logistic stack,Training-OOF selected single,All validation,0.0070255410136518,0.0008940510107464,0.0135627945561614,1.0201096277364905,wav2vec2_base_960h + hear,hear
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0411352040816326,-0.0101362565833394,0.0940379433938944,1.3265822784810124,wav2vec2_base_960h + hear,hear
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0220025510204081,-0.0859037853422619,0.0457662550215741,0.8253164556962026,wav2vec2_base_960h + hear,hear
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0229591836734693,-0.0077525847808105,0.0561137604956386,1.1822784810126583,wav2vec2_base_960h + hear,hear
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0039685529852059,-0.0151239754756037,0.0268177903728538,1.011432292608806,wav2vec2_base_960h + hear,hear
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0227061512571271,-0.0496682873088784,-0.0013306462031367,0.9345899207698706,wav2vec2_base_960h + hear,hear
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0074598749152285,0.0009945886899199,0.014690625520573,1.0214898158532613,wav2vec2_base_960h + hear,hear
+Mean probabilities,Training-OOF selected single,All validation,0.0263281562066776,0.0072211797507256,0.0470679581487407,1.0795019157088117,wav2vec2_large_robust + wavlm_base_plus,wav2vec2_large_robust
+Embedding concatenation,Training-OOF selected single,All validation,-0.0043234098545548,-0.0379168722913349,0.0272463025909856,0.9869447992053356,wav2vec2_large_robust + wavlm_base_plus,wav2vec2_large_robust
+Logistic stack,Training-OOF selected single,All validation,0.0292182617072769,0.0131171698153824,0.047894953351306,1.0882290336313325,wav2vec2_large_robust + wavlm_base_plus,wav2vec2_large_robust
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0328443877551022,-0.0205839975590646,0.0931284119106699,1.2406542056074783,wav2vec2_large_robust + wavlm_base_plus,wav2vec2_large_robust
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0188137755102042,-0.0539819116916512,0.0869850716659226,1.137850467289721,wav2vec2_large_robust + wavlm_base_plus,wav2vec2_large_robust
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0344387755102042,-0.0178651249771939,0.0954161517274105,1.2523364485981323,wav2vec2_large_robust + wavlm_base_plus,wav2vec2_large_robust
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0285208349031722,0.0074834717877415,0.0510519655648046,1.0867953372826291,wav2vec2_large_robust + wavlm_base_plus,wav2vec2_large_robust
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0043704317685178,-0.0344330408894638,0.0255105268794174,0.9866997897955284,wav2vec2_large_robust + wavlm_base_plus,wav2vec2_large_robust
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0313339863863562,0.0126714683170943,0.0510861659615971,1.095356392126887,wav2vec2_large_robust + wavlm_base_plus,wav2vec2_large_robust
+Mean probabilities,Training-OOF selected single,All validation,0.0084353485749193,-0.0068564176787836,0.0248970862437714,1.0232693803474198,wav2vec2_large_robust + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,All validation,-0.0190206536807725,-0.0418068651042386,0.0044155722226019,0.9475304640912628,wav2vec2_large_robust + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,All validation,0.0117131511548672,0.0037824673735326,0.019739856097777,1.0323113819030332,wav2vec2_large_robust + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0082908163265306,-0.0303343782654127,0.0491547049441785,1.052845528455285,wav2vec2_large_robust + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0041454081632653,-0.0660037289053665,0.0616995943509615,0.9735772357723572,wav2vec2_large_robust + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0143494897959184,-0.0070200098717648,0.038437750400641,1.0914634146341469,wav2vec2_large_robust + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0020721874764523,-0.0138251688984626,0.0180904145261239,1.005602526230009,wav2vec2_large_robust + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0280938386959035,-0.0527259092872471,-0.005723580678238,0.9240433262028448,wav2vec2_large_robust + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0085148067214225,0.0010329364116609,0.0165527397519763,1.0230212895996738,wav2vec2_large_robust + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,All validation,0.004194177494772,-0.0117258473209559,0.0224405315859892,1.0111412789064695,wav2vec2_large_robust + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,All validation,-0.0013393171832044,-0.0195640173991851,0.0191436527632955,0.9964422806853293,wav2vec2_large_robust + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,All validation,0.0071195281844028,-0.0006193601334682,0.0157030904422571,1.0189120868832506,wav2vec2_large_robust + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.011798469387755,-0.0608351499495967,0.0421006619861058,0.9410828025477708,wav2vec2_large_robust + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.027423469387755,-0.0922585035578456,0.0420282371089414,0.8630573248407644,wav2vec2_large_robust + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,Age/sex matched,-0.0095663265306122,-0.0325337281134424,0.0155020081601427,0.9522292993630572,wav2vec2_large_robust + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0041443749529046,-0.0139516570918744,0.0225419446698843,1.0110113784243713,wav2vec2_large_robust + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0001507045437421,-0.0218532201646,0.0207043015845558,0.9995995862391136,wav2vec2_large_robust + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0069449677241101,-0.0015954263735656,0.0152444246992793,1.0184524008141744,wav2vec2_large_robust + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,All validation,0.018280504711107,0.0004385492813904,0.0370868411664394,1.051920317661584,wav2vec2_large_robust + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,All validation,-0.0152964120397566,-0.0462351022706106,0.0129198394673337,0.9565551069438418,wav2vec2_large_robust + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,All validation,0.0181395239549801,0.0041552624568141,0.0330287197397968,1.0515199039006975,wav2vec2_large_robust + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0015943877551021,-0.045088141025641,0.0481559600448745,1.0091575091575096,wav2vec2_large_robust + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0522959183673468,-0.1205792462384258,0.0142876344086021,0.6996336996337003,wav2vec2_large_robust + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,Age/sex matched,-0.0054209183673469,-0.0431340907452199,0.0336862759216589,0.9688644688644688,wav2vec2_large_robust + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0172305528345012,-0.0032541117533849,0.0379834132693844,1.0488325740318905,wav2vec2_large_robust + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0175445206339637,-0.048164402778148,0.0120858859405405,0.9502776195899774,wav2vec2_large_robust + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0174817270740713,0.0010932865992034,0.0340644895064998,1.0495444191343966,wav2vec2_large_robust + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,All validation,0.0197725510467821,-0.0014109791508619,0.0382457461760777,1.058028479812433,wav2vec2_large_robust + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,All validation,0.0052162879766912,-0.0159631744348457,0.0260137252006645,1.0153087611626386,wav2vec2_large_robust + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,All validation,0.02256866937663,0.0062495537131594,0.0373968129305127,1.066234527462676,wav2vec2_large_robust + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.0079719387755102,-0.0550916422287389,0.0397903863317607,0.9552772808586758,wav2vec2_large_robust + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0580357142857143,-0.1157871942601896,0.0055176478746272,0.6744186046511627,wav2vec2_large_robust + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,Age/sex matched,-0.0044642857142856,-0.0428323803800051,0.0316111420096403,0.9749552772808588,wav2vec2_large_robust + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0157109486851028,-0.0041832033013414,0.0371831117741336,1.0455256741511698,wav2vec2_large_robust + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-3.76761359355271e-05,-0.0223343047076687,0.0211048092660203,0.99989082572146,wav2vec2_large_robust + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.019516238414588,0.0038864058341668,0.03538445607878,1.0565522762837072,wav2vec2_large_robust + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,All validation,0.0130289715453841,-0.0032873108875898,0.0317196717037002,1.0372936072905812,wav2vec2_large_robust + hear,hear
+Embedding concatenation,Training-OOF selected single,All validation,-0.0080593998919145,-0.0294015766637269,0.0134691888464703,0.9769310959410842,wav2vec2_large_robust + hear,hear
+Logistic stack,Training-OOF selected single,All validation,0.0152964120397567,0.0046769143388617,0.0273813384487812,1.0437838383159033,wav2vec2_large_robust + hear,hear
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0149872448979592,-0.0327419609079445,0.0620716783216783,1.118987341772152,wav2vec2_large_robust + hear,hear
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0325255102040816,-0.0989334032520019,0.0403789582481486,0.7417721518987338,wav2vec2_large_robust + hear,hear
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0178571428571429,-0.0177288082869318,0.0544094799078634,1.1417721518987345,wav2vec2_large_robust + hear,hear
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0136262024966719,-0.0042004691903775,0.0343864711189306,1.0392532831663108,wav2vec2_large_robust + hear,hear
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0099464998869714,-0.033253162249789,0.0122497774268967,0.9713469121956516,wav2vec2_large_robust + hear,hear
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0158867706528017,0.004077951539656,0.0291617581727948,1.0457653485763898,wav2vec2_large_robust + hear,hear
+Mean probabilities,Training-OOF selected single,All validation,0.0066613407269906,-0.0083576740050664,0.0228802512598142,1.018375680580762,wavlm_base_plus + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,All validation,-0.0190793956624921,-0.0435501033573462,0.0056246690022285,0.9473684210526312,wavlm_base_plus + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,All validation,0.006520359970864,0.0013825373206869,0.0124505377322029,1.017986777288048,wavlm_base_plus + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0022321428571429,-0.0416584321475625,0.0467229864433811,1.0142276422764231,wavlm_base_plus + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0184948979591836,-0.0503065451974846,0.0944148056244829,1.1178861788617886,wavlm_base_plus + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0041454081632653,-0.0159971148078483,0.0237719298245613,1.026422764227643,wavlm_base_plus + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0013940170296133,-0.0133952290593657,0.0178298305401596,1.003768972191097,wavlm_base_plus + wavlm_large,wavlm_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0279180167282044,-0.0504361766839212,-0.0054926762129168,0.9245186920647852,wavlm_base_plus + wavlm_large,wavlm_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0048225453997436,-3.735148338745432e-05,0.0104597799374501,1.01303860649893,wavlm_base_plus + wavlm_large,wavlm_large
+Mean probabilities,Training-OOF selected single,All validation,0.0062618952512981,-0.0090157457310192,0.0221670056906936,1.0166338981992946,wavlm_base_plus + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,All validation,-0.0095044526422142,-0.0319787509766552,0.0139757897385177,0.9747526760915024,wavlm_base_plus + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,All validation,0.0092342395263046,0.0011136662730133,0.0176659276098326,1.0245295384327309,wavlm_base_plus + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.0047831632653061,-0.049555208466148,0.0443289997627325,0.9761146496815284,wavlm_base_plus + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0143494897959183,-0.0813935023310023,0.0515803296968656,0.9283439490445862,wavlm_base_plus + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0009566326530612,-0.0246661228847382,0.0284308921129803,1.0047770700636942,wavlm_base_plus + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0078240775626051,-0.0082922197989072,0.0280366533132419,1.0207881477526777,wavlm_base_plus + whisper_large_v3,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0089292442167132,-0.0287897138236737,0.0143653746590697,0.9762754846674894,wavlm_base_plus + whisper_large_v3,whisper_large_v3
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0102479089744554,0.0010113178639385,0.0204241168848146,1.0272281357402646,wavlm_base_plus + whisper_large_v3,whisper_large_v3
+Mean probabilities,Training-OOF selected single,All validation,0.0214173265349281,0.0014771290551028,0.0413061136051934,1.060829523841303,wavlm_base_plus + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,All validation,-0.0355976409220141,-0.0675181393376011,-0.0052945506954106,0.8988955253762222,wavlm_base_plus + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,All validation,0.0211353650226744,0.0061538653625196,0.0348988010446343,1.0600286963195302,wavlm_base_plus + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0082908163265307,-0.0410853014222048,0.0582713063639271,1.0476190476190483,wavlm_base_plus + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0242346938775509,-0.0853800316097017,0.031215105459057,0.8608058608058612,wavlm_base_plus + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0009566326530613,-0.0352587215972532,0.038354830568591,1.005494505494506,wavlm_base_plus + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0228819732248259,0.0024068994489336,0.0464230422777326,1.064849088838269,wavlm_base_plus + whisper_medium,whisper_medium
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0394343556124884,-0.0718304518097692,-0.0087828038211993,0.8882403189066058,wavlm_base_plus + whisper_medium,whisper_medium
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0225428880014065,0.0078699799596216,0.0394147133353391,1.063888097949886,wavlm_base_plus + whisper_medium,whisper_medium
+Mean probabilities,Training-OOF selected single,All validation,0.0223571982424398,0.0013302356181146,0.0435521138126165,1.0656139020101367,wavlm_base_plus + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,All validation,-0.0156958575154491,-0.0414468609693254,0.0112595143813488,0.953935799744854,wavlm_base_plus + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,All validation,0.0217697784252448,0.0077611317649395,0.0356203995990513,1.0638899424197494,wavlm_base_plus + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.0076530612244897,-0.0582817414360833,0.0466547131419544,0.9570661896243297,wavlm_base_plus + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0153061224489795,-0.0842398170294324,0.0549608845801454,0.9141323792486584,wavlm_base_plus + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0019132653061224,-0.0373563218390804,0.0394429707844122,1.0107334525939178,wavlm_base_plus + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0202823198452767,-0.0001532579417905,0.0429331500661581,1.0587721532806873,wavlm_base_plus + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0222917137618366,-0.0477993610721521,0.0053126178306551,0.935405218530514,wavlm_base_plus + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0202446437093412,0.0066325985870289,0.0347092676986719,1.0586629790021471,wavlm_base_plus + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,All validation,0.0203364740712893,0.0027941286373189,0.0402566036210542,1.0582103103877327,wavlm_base_plus + hear,hear
+Embedding concatenation,Training-OOF selected single,All validation,-0.0174346201743461,-0.0439691910625628,0.008052984624293,0.9500958401990788,wavlm_base_plus + hear,hear
+Logistic stack,Training-OOF selected single,All validation,0.0214878169129913,0.0107410828825667,0.0336753102679827,1.0615058681104348,wavlm_base_plus + hear,hear
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0334821428571427,-0.0222496526739433,0.0885502664180426,1.265822784810126,wavlm_base_plus + hear,hear
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0092474489795918,-0.060851523918062,0.076860632183908,1.0734177215189873,wavlm_base_plus + hear,hear
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0251913265306122,-0.0157105286227754,0.0688050005760668,1.2000000000000004,wavlm_base_plus + hear,hear
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0222791550498578,0.0022997196720602,0.0456361604872532,1.064180022430447,wavlm_base_plus + hear,hear
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0191018009192976,-0.0485718100027454,0.0077618622966697,0.9449730472848306,wavlm_base_plus + hear,hear
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.023308969432095,0.0106996702523682,0.0381010118584673,1.0671466300061505,wavlm_base_plus + hear,hear
+Mean probabilities,Training-OOF selected single,All validation,0.0233910571207031,0.0088407667786467,0.0377791358863276,1.0645255379828884,wavlm_large + whisper_large_v3,wavlm_large
+Embedding concatenation,Training-OOF selected single,All validation,0.0247068775112196,0.0012825033718252,0.0486623070487845,1.068155302048224,wavlm_large + whisper_large_v3,wavlm_large
+Logistic stack,Training-OOF selected single,All validation,0.0227566437181324,0.0100392049336652,0.0355594728505735,1.062775473165673,wavlm_large + whisper_large_v3,wavlm_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0318877551020406,-0.0064817020878535,0.0748731385285622,1.2032520325203244,wavlm_large + whisper_large_v3,wavlm_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.0293367346938776,-0.0377391972618341,0.1001215483681067,1.1869918699187,wavlm_large + whisper_large_v3,wavlm_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0293367346938776,-0.008114674441205,0.071552928064814,1.1869918699187,wavlm_large + whisper_large_v3,wavlm_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0188631853917061,0.0061563432093756,0.0324771510808279,1.050999966045295,wavlm_large + whisper_large_v3,wavlm_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,0.0181724562328886,-0.0032367334441431,0.0419003227857387,1.049132457301959,wavlm_large + whisper_large_v3,wavlm_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0191269183432545,0.0071753044211871,0.0316139545314557,1.0517130148382052,wavlm_large + whisper_large_v3,wavlm_large
+Mean probabilities,Training-OOF selected single,All validation,0.0225804177729739,0.0057308554306386,0.039501879177774,1.0622893440497794,wavlm_large + whisper_medium,wavlm_large
+Embedding concatenation,Training-OOF selected single,All validation,-0.0070490378063393,-0.0331243268635853,0.018092527648243,0.9805548353642728,wavlm_large + whisper_medium,wavlm_large
+Logistic stack,Training-OOF selected single,All validation,0.0193966023637771,0.0084071632635692,0.0311095298082238,1.0535066113559757,wavlm_large + whisper_medium,wavlm_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0255102040816327,-0.017319196565262,0.075406275847808,1.1626016260162608,wavlm_large + whisper_medium,wavlm_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0261479591836735,-0.098291550182077,0.0486304226918798,0.8333333333333329,wavlm_large + whisper_medium,wavlm_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0124362244897958,-0.0195304927923052,0.0481357546610036,1.0792682926829265,wavlm_large + whisper_medium,wavlm_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0178710471454045,0.004404257573851,0.034400364292784,1.0483175443957755,wavlm_large + whisper_medium,wavlm_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0147564865747369,-0.0359011899901648,0.0081551737945252,0.9601032223014496,wavlm_large + whisper_medium,wavlm_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0163514429960062,0.00680190342901,0.0270972837131968,1.0442090251604357,wavlm_large + whisper_medium,wavlm_large
+Mean probabilities,Training-OOF selected single,All validation,0.0120421062524965,-0.0035237795116674,0.0311093917746621,1.0332188229193675,wavlm_large + whisper_small,wavlm_large
+Embedding concatenation,Training-OOF selected single,All validation,-0.0075894640381589,-0.0313494138069781,0.0164733216315145,0.9790640394088664,wavlm_large + whisper_small,wavlm_large
+Logistic stack,Training-OOF selected single,All validation,0.0135693977772033,0.0020895348514868,0.0265742290256128,1.0374319419237747,wavlm_large + whisper_small,wavlm_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0239158163265306,-0.0197459726219814,0.0651848318265109,1.152439024390244,wavlm_large + whisper_small,wavlm_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0286989795918366,-0.0971566192428511,0.0391569586460657,0.8170731707317078,wavlm_large + whisper_small,wavlm_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0235969387755102,-0.0072803248795678,0.057063137755102,1.150406504065041,wavlm_large + whisper_small,wavlm_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0118428653957249,-0.0026181319261651,0.0284854516732071,1.032019286272113,wavlm_large + whisper_small,wavlm_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0152965111898124,-0.0373889356654243,0.0048346596037816,0.9586431700112048,wavlm_large + whisper_small,wavlm_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0130359430336823,0.0026352047568035,0.0241310773749421,1.035244983192421,wavlm_large + whisper_small,wavlm_large
+Mean probabilities,Training-OOF selected single,All validation,0.0124533001245329,-0.0038910528000606,0.0294325845305499,1.0343531241897843,wavlm_large + hear,wavlm_large
+Embedding concatenation,Training-OOF selected single,All validation,-0.0006344134025706,-0.0227126153179491,0.0236767112207959,0.9982499351827844,wavlm_large + hear,wavlm_large
+Logistic stack,Training-OOF selected single,All validation,0.0135576493808594,0.0011867542141846,0.0266157412285245,1.0373995333160486,wavlm_large + hear,wavlm_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0012755102040816,-0.0417855905553778,0.0479807560585798,1.0081300813008134,wavlm_large + hear,wavlm_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0149872448979592,-0.072974605353466,0.058714732211761,0.9044715447154468,wavlm_large + hear,wavlm_large
+Logistic stack,Training-OOF selected single,Age/sex matched,-0.0003188775510203,-0.0374212240066266,0.0404506348914243,0.9979674796747972,wavlm_large + hear,wavlm_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.005814683646045,-0.0094268452435737,0.021509169823604,1.0157210281484494,wavlm_large + hear,wavlm_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0097706779192727,-0.0290407169296707,0.0144688827535887,0.9735832399578958,wavlm_large + hear,wavlm_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0089669203526484,-0.0038357639251616,0.0215129376034705,1.0242436589589483,wavlm_large + hear,wavlm_large
+Mean probabilities,Training-OOF selected single,All validation,0.0067670762940857,-0.0049375072339505,0.0190296085698268,1.0179758449583372,whisper_large_v3 + whisper_medium,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,All validation,-0.0091050071665217,-0.0264707284346476,0.0129869539116552,0.9758137502730706,whisper_large_v3 + whisper_medium,whisper_large_v3
+Logistic stack,Training-OOF selected single,All validation,0.0065321083672078,-0.0010840917448455,0.0147542399566268,1.0173516836750616,whisper_large_v3 + whisper_medium,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.001594387755102,-0.0338683610266301,0.0384134829527049,1.0079617834394905,whisper_large_v3 + whisper_medium,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0382653061224489,-0.1087799539170506,0.0350948182278988,0.8089171974522295,whisper_large_v3 + whisper_medium,whisper_large_v3
+Logistic stack,Training-OOF selected single,Age/sex matched,-0.0031887755102041,-0.0301450484039769,0.0238121173877289,0.9840764331210188,whisper_large_v3 + whisper_medium,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0076356968829276,-0.0044106674194785,0.0212339641819869,1.0202876305515698,whisper_large_v3 + whisper_medium,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0095948559515736,-0.0306972953838942,0.0138150227780993,0.9745069905569088,whisper_large_v3 + whisper_medium,whisper_large_v3
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0070956722678519,-0.000950692059345,0.0164299779035944,1.0188528145750602,whisper_large_v3 + whisper_medium,whisper_large_v3
+Mean probabilities,Training-OOF selected single,All validation,0.001844498225992,-0.0107234042818134,0.0154021962434173,1.0048996660737133,whisper_large_v3 + whisper_small,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,All validation,-0.0068963086538688,-0.0241484194390503,0.01385773106793,0.981680866335861,whisper_large_v3 + whisper_small,whisper_large_v3
+Logistic stack,Training-OOF selected single,All validation,0.0050283136351887,-0.0033025330354151,0.0146675574953517,1.0133570514620978,whisper_large_v3 + whisper_small,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.0073341836734694,-0.0484942344532861,0.0307494580209838,0.9633757961783436,whisper_large_v3 + whisper_small,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0392219387755102,-0.0983253205128204,0.0286055545140765,0.8041401273885347,whisper_large_v3 + whisper_small,whisper_large_v3
+Logistic stack,Training-OOF selected single,Age/sex matched,-0.0041454081632652,-0.0364051870748299,0.0263219685730534,0.9792993630573252,whisper_large_v3 + whisper_small,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0043578730565392,-0.0076722386210873,0.0194249690616249,1.011578631252294,whisper_large_v3 + whisper_small,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0081506040740462,-0.0287209933282172,0.0137039545308153,0.9783442890987352,whisper_large_v3 + whisper_small,whisper_large_v3
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0067691457564112,-0.0017051960345118,0.0171541407625573,1.0179852514264742,whisper_large_v3 + whisper_small,whisper_large_v3
+Mean probabilities,Training-OOF selected single,All validation,0.0045818745741206,-0.009932638501776,0.017395690300545,1.0121711450238742,whisper_large_v3 + hear,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,All validation,-0.0098569045325314,-0.0334614309403507,0.014051356661164,0.9738164341665884,whisper_large_v3 + hear,whisper_large_v3
+Logistic stack,Training-OOF selected single,All validation,0.0039004675861744,-0.0074904349155971,0.0148636956569052,1.0103610773023748,whisper_large_v3 + hear,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Age/sex matched,-0.0235969387755102,-0.0619038208168642,0.0143961096060717,0.882165605095541,whisper_large_v3 + hear,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0580357142857143,-0.1245187245087134,0.0110709214384935,0.7101910828025477,whisper_large_v3 + hear,whisper_large_v3
+Logistic stack,Training-OOF selected single,Age/sex matched,-0.0216836734693878,-0.0562705000700231,0.009120879120879,0.8917197452229296,whisper_large_v3 + hear,whisper_large_v3
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0037676135935497,-0.0115691268785256,0.0197339119339383,1.010010344022156,whisper_large_v3 + hear,whisper_large_v3
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0119433350915528,-0.0367811866885801,0.0117958784521575,0.9682672094497652,whisper_large_v3 + hear,whisper_large_v3
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0030643257227538,-0.0098892893521164,0.0161935885701531,1.0081417464713536,whisper_large_v3 + hear,whisper_large_v3
+Mean probabilities,Training-OOF selected single,All validation,0.0203129772786013,0.003676743417993,0.036860549001783,1.059614522635589,whisper_medium + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,All validation,-0.007213515355154,-0.0283021376509369,0.0136706848810568,0.9788297762300452,whisper_medium + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,All validation,0.0205714419981671,0.005075366207585,0.0366777373387029,1.0603730648553595,whisper_medium + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0028698979591836,-0.0395292621342057,0.0437739463601531,1.0161001788908766,whisper_medium + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0538903061224489,-0.1202187100893997,0.0093033786137233,0.6976744186046514,whisper_medium + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0031887755102039,-0.0369953954220472,0.0419107660379211,1.0178890876565283,whisper_medium + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0172682289704367,0.0027610858706319,0.0310826677784884,1.050038210997489,whisper_medium + whisper_small,whisper_small
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0147690452867152,-0.0362996995550662,0.0057438495145398,0.9572036828123296,whisper_medium + whisper_small,whisper_small
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0179840755532111,0.0038747198400533,0.0321124986320005,1.052112522289748,whisper_medium + whisper_small,whisper_small
+Mean probabilities,Training-OOF selected single,All validation,0.0294297328414672,0.0140134992062068,0.0478725080168288,1.084238490769076,whisper_medium + hear,hear
+Embedding concatenation,Training-OOF selected single,All validation,-0.0040296999459572,-0.0291022986867429,0.0206733426066977,0.988465547970542,whisper_medium + hear,hear
+Logistic stack,Training-OOF selected single,All validation,0.0258934655419537,0.0128480370409921,0.0400905485344233,1.074116420620776,whisper_medium + hear,hear
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0417729591836734,-0.0033949822107717,0.0930200748907842,1.3316455696202527,whisper_medium + hear,hear
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0143494897959184,-0.0871185997910135,0.0545570362118843,0.8860759493670881,whisper_medium + hear,hear
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0299744897959184,-0.0123142742673992,0.0797822716548702,1.2379746835443044,whisper_medium + hear,hear
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0319744806972596,0.0125180382046767,0.0534971491939548,1.0921095474114535,whisper_medium + hear,hear
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0038555245773994,-0.0318823709796355,0.0214360560045062,0.9888933106616978,whisper_medium + hear,hear
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0284203652073441,0.0125244997147377,0.0457834298454433,1.081871133461162,whisper_medium + hear,hear
+Mean probabilities,Training-OOF selected single,All validation,0.0232030827792008,0.0076491416179881,0.0405221131848807,1.0664155765544612,whisper_small + hear,hear
+Embedding concatenation,Training-OOF selected single,All validation,-0.0022909372870603,-0.0232915649543325,0.0215616347165861,0.9934425126946228,whisper_small + hear,hear
+Logistic stack,Training-OOF selected single,All validation,0.0211588618153623,0.007853950495969,0.0361053547106952,1.060564280189663,whisper_small + hear,hear
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0389030612244897,-0.0085261973641915,0.0890842121588089,1.3088607594936703,whisper_small + hear,hear
+Embedding concatenation,Training-OOF selected single,Age/sex matched,-0.0051020408163265,-0.0666540588217089,0.0545366004962779,0.9594936708860756,whisper_small + hear,hear
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0302933673469387,-0.0117247422298048,0.0728963484432234,1.240506329113924,whisper_small + hear,hear
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0263356190189132,0.0082509936222872,0.0464045213555349,1.0758655620274225,whisper_small + hear,hear
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0028633863310979,-0.0279590220783928,0.0224017762086866,0.9917513838138996,whisper_small + hear,hear
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.0241504031346544,0.0084215833723244,0.0421313824177959,1.069570565464346,whisper_small + hear,hear
+Mean probabilities,Training-OOF selected single,All validation,0.0371836744284405,0.016293012850528,0.0570556178078023,1.1025732434534612,ast_audioset + hubert_large + wav2vec2_base_960h + wav2vec2_large_robust + wavlm_base_plus + wavlm_large + whisper_large_v3 + whisper_medium + whisper_small + hear,wavlm_large
+Embedding concatenation,Training-OOF selected single,All validation,0.0092224911299606,-0.0151232150888865,0.0354957956219381,1.025440757065076,ast_audioset + hubert_large + wav2vec2_base_960h + wav2vec2_large_robust + wavlm_base_plus + wavlm_large + whisper_large_v3 + whisper_medium + whisper_small + hear,wavlm_large
+Logistic stack,Training-OOF selected single,All validation,0.0370426936723137,0.020963947316418,0.0539503737369652,1.1021843401607467,ast_audioset + hubert_large + wav2vec2_base_960h + wav2vec2_large_robust + wavlm_base_plus + wavlm_large + whisper_large_v3 + whisper_medium + whisper_small + hear,wavlm_large
+Mean probabilities,Training-OOF selected single,Age/sex matched,0.0427295918367346,-0.0145874898857225,0.1049816079260895,1.2723577235772354,ast_audioset + hubert_large + wav2vec2_base_960h + wav2vec2_large_robust + wavlm_base_plus + wavlm_large + whisper_large_v3 + whisper_medium + whisper_small + hear,wavlm_large
+Embedding concatenation,Training-OOF selected single,Age/sex matched,0.048469387755102,-0.0296595888102459,0.1284185606060605,1.3089430894308942,ast_audioset + hubert_large + wav2vec2_base_960h + wav2vec2_large_robust + wavlm_base_plus + wavlm_large + whisper_large_v3 + whisper_medium + whisper_small + hear,wavlm_large
+Logistic stack,Training-OOF selected single,Age/sex matched,0.0280612244897959,-0.0216054405392392,0.0805898178211677,1.1788617886178865,ast_audioset + hubert_large + wav2vec2_base_960h + wav2vec2_large_robust + wavlm_base_plus + wavlm_large + whisper_large_v3 + whisper_medium + whisper_small + hear,wavlm_large
+Mean probabilities,Training-OOF selected single,Source voicing and clipping QC,0.0312335166905279,0.0138957312918042,0.0508638419626106,1.0844453499032285,ast_audioset + hubert_large + wav2vec2_base_960h + wav2vec2_large_robust + wavlm_base_plus + wavlm_large + whisper_large_v3 + whisper_medium + whisper_small + hear,wavlm_large
+Embedding concatenation,Training-OOF selected single,Source voicing and clipping QC,-0.0009921382463015,-0.0242025584961058,0.0226093295464577,0.9973175783504804,ast_audioset + hubert_large + wav2vec2_base_960h + wav2vec2_large_robust + wavlm_base_plus + wavlm_large + whisper_large_v3 + whisper_medium + whisper_small + hear,wavlm_large
+Logistic stack,Training-OOF selected single,Source voicing and clipping QC,0.032037274257152,0.0168726343655502,0.0504394103959717,1.086618450986384,ast_audioset + hubert_large + wav2vec2_base_960h + wav2vec2_large_robust + wavlm_base_plus + wavlm_large + whisper_large_v3 + whisper_medium + whisper_small + hear,wavlm_large

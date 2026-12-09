@@ -1,0 +1,631 @@
+model_a,model_b,family,median_error_spearman,features
+ast_audioset,hubert_large,Band-specific noise,0.6057818290812047,5
+ast_audioset,hubert_large,Cepstral prominence,0.4493633215289476,1
+ast_audioset,hubert_large,Dynamic MFCC,0.6375576311767661,78
+ast_audioset,hubert_large,Formants and resonance,0.722818397285673,18
+ast_audioset,hubert_large,Fundamental frequency,0.6763882731570608,24
+ast_audioset,hubert_large,Jitter and shimmer,0.5855390339408605,26
+ast_audioset,hubert_large,Loudness and energy,0.3783201817067875,14
+ast_audioset,hubert_large,MFCC,0.5218075402245874,42
+ast_audioset,hubert_large,Modulation and tremor,0.5878710335019999,8
+ast_audioset,hubert_large,Nonlinear pitch and loudness dynamics,0.6360377244528246,11
+ast_audioset,hubert_large,Phonation stability,0.5029228835680448,9
+ast_audioset,hubert_large,Recording quality,0.4112736325065093,5
+ast_audioset,hubert_large,Spectral characteristics,0.581801036356611,46
+ast_audioset,hubert_large,Voice quality and periodicity,0.3925557065310587,6
+ast_audioset,wav2vec2_base_960h,Band-specific noise,0.6519576381554693,5
+ast_audioset,wav2vec2_base_960h,Cepstral prominence,0.344063560494714,1
+ast_audioset,wav2vec2_base_960h,Dynamic MFCC,0.5790610109347691,78
+ast_audioset,wav2vec2_base_960h,Formants and resonance,0.7502090136032299,18
+ast_audioset,wav2vec2_base_960h,Fundamental frequency,0.5669489560611043,24
+ast_audioset,wav2vec2_base_960h,Jitter and shimmer,0.4427569792329057,26
+ast_audioset,wav2vec2_base_960h,Loudness and energy,0.3420148936130671,14
+ast_audioset,wav2vec2_base_960h,MFCC,0.6382996830104899,42
+ast_audioset,wav2vec2_base_960h,Modulation and tremor,0.4720537037300688,8
+ast_audioset,wav2vec2_base_960h,Nonlinear pitch and loudness dynamics,0.5725585682791858,11
+ast_audioset,wav2vec2_base_960h,Phonation stability,0.3558862046685487,9
+ast_audioset,wav2vec2_base_960h,Recording quality,0.2769230769230769,5
+ast_audioset,wav2vec2_base_960h,Spectral characteristics,0.531619440371343,46
+ast_audioset,wav2vec2_base_960h,Voice quality and periodicity,0.2405782886756603,6
+ast_audioset,wav2vec2_large_robust,Band-specific noise,0.6421536071552504,5
+ast_audioset,wav2vec2_large_robust,Cepstral prominence,0.4715860216024528,1
+ast_audioset,wav2vec2_large_robust,Dynamic MFCC,0.6926544948476784,78
+ast_audioset,wav2vec2_large_robust,Formants and resonance,0.7167621472973624,18
+ast_audioset,wav2vec2_large_robust,Fundamental frequency,0.6953817321266885,24
+ast_audioset,wav2vec2_large_robust,Jitter and shimmer,0.5673320684000634,26
+ast_audioset,wav2vec2_large_robust,Loudness and energy,0.4361296646304257,14
+ast_audioset,wav2vec2_large_robust,MFCC,0.4664818129049484,42
+ast_audioset,wav2vec2_large_robust,Modulation and tremor,0.6502852511931749,8
+ast_audioset,wav2vec2_large_robust,Nonlinear pitch and loudness dynamics,0.668527217740117,11
+ast_audioset,wav2vec2_large_robust,Phonation stability,0.5877431371532518,9
+ast_audioset,wav2vec2_large_robust,Recording quality,0.3940407892462688,5
+ast_audioset,wav2vec2_large_robust,Spectral characteristics,0.5709868489929375,46
+ast_audioset,wav2vec2_large_robust,Voice quality and periodicity,0.3442804383175209,6
+ast_audioset,wavlm_base_plus,Band-specific noise,0.6175555630698581,5
+ast_audioset,wavlm_base_plus,Cepstral prominence,0.4679672939613787,1
+ast_audioset,wavlm_base_plus,Dynamic MFCC,0.617755269902603,78
+ast_audioset,wavlm_base_plus,Formants and resonance,0.7237871294948922,18
+ast_audioset,wavlm_base_plus,Fundamental frequency,0.6334176507429539,24
+ast_audioset,wavlm_base_plus,Jitter and shimmer,0.5258428970827462,26
+ast_audioset,wavlm_base_plus,Loudness and energy,0.3741082540549817,14
+ast_audioset,wavlm_base_plus,MFCC,0.5251891127081387,42
+ast_audioset,wavlm_base_plus,Modulation and tremor,0.5405416801614549,8
+ast_audioset,wavlm_base_plus,Nonlinear pitch and loudness dynamics,0.6107678386449592,11
+ast_audioset,wavlm_base_plus,Phonation stability,0.4831350987363164,9
+ast_audioset,wavlm_base_plus,Recording quality,0.4336181406957663,5
+ast_audioset,wavlm_base_plus,Spectral characteristics,0.5725546213750172,46
+ast_audioset,wavlm_base_plus,Voice quality and periodicity,0.3381663154410824,6
+ast_audioset,wavlm_large,Band-specific noise,0.6485948819501236,5
+ast_audioset,wavlm_large,Cepstral prominence,0.5554047332884007,1
+ast_audioset,wavlm_large,Dynamic MFCC,0.7025988216955663,78
+ast_audioset,wavlm_large,Formants and resonance,0.7043368773962382,18
+ast_audioset,wavlm_large,Fundamental frequency,0.6907096039015846,24
+ast_audioset,wavlm_large,Jitter and shimmer,0.6134702431788499,26
+ast_audioset,wavlm_large,Loudness and energy,0.401138625453694,14
+ast_audioset,wavlm_large,MFCC,0.3646009382691271,42
+ast_audioset,wavlm_large,Modulation and tremor,0.6525106359107973,8
+ast_audioset,wavlm_large,Nonlinear pitch and loudness dynamics,0.6690404002798929,11
+ast_audioset,wavlm_large,Phonation stability,0.5424834184220667,9
+ast_audioset,wavlm_large,Recording quality,0.4357719905665112,5
+ast_audioset,wavlm_large,Spectral characteristics,0.5879707219889869,46
+ast_audioset,wavlm_large,Voice quality and periodicity,0.4154865828776361,6
+ast_audioset,whisper_large_v3,Band-specific noise,0.6832800456198419,5
+ast_audioset,whisper_large_v3,Cepstral prominence,0.598271331035051,1
+ast_audioset,whisper_large_v3,Dynamic MFCC,0.7444410045663292,78
+ast_audioset,whisper_large_v3,Formants and resonance,0.6129657196628279,18
+ast_audioset,whisper_large_v3,Fundamental frequency,0.7007409461694746,24
+ast_audioset,whisper_large_v3,Jitter and shimmer,0.6383039120767031,26
+ast_audioset,whisper_large_v3,Loudness and energy,0.4471594685826041,14
+ast_audioset,whisper_large_v3,MFCC,0.3718248562271543,42
+ast_audioset,whisper_large_v3,Modulation and tremor,0.6621845810815614,8
+ast_audioset,whisper_large_v3,Nonlinear pitch and loudness dynamics,0.6863050427928924,11
+ast_audioset,whisper_large_v3,Phonation stability,0.5876089404546353,9
+ast_audioset,whisper_large_v3,Recording quality,0.4454970082062929,5
+ast_audioset,whisper_large_v3,Spectral characteristics,0.595958956765654,46
+ast_audioset,whisper_large_v3,Voice quality and periodicity,0.4447045952952623,6
+ast_audioset,whisper_medium,Band-specific noise,0.5878873016566082,5
+ast_audioset,whisper_medium,Cepstral prominence,0.4886761939998877,1
+ast_audioset,whisper_medium,Dynamic MFCC,0.7053656842362329,78
+ast_audioset,whisper_medium,Formants and resonance,0.6925048454941543,18
+ast_audioset,whisper_medium,Fundamental frequency,0.6673873213494909,24
+ast_audioset,whisper_medium,Jitter and shimmer,0.5768784964725893,26
+ast_audioset,whisper_medium,Loudness and energy,0.4551455506554442,14
+ast_audioset,whisper_medium,MFCC,0.4727161670845081,42
+ast_audioset,whisper_medium,Modulation and tremor,0.6081863200656581,8
+ast_audioset,whisper_medium,Nonlinear pitch and loudness dynamics,0.656611990021741,11
+ast_audioset,whisper_medium,Phonation stability,0.5036379839943901,9
+ast_audioset,whisper_medium,Recording quality,0.4754822211443216,5
+ast_audioset,whisper_medium,Spectral characteristics,0.5971743671515363,46
+ast_audioset,whisper_medium,Voice quality and periodicity,0.407717347477245,6
+ast_audioset,whisper_small,Band-specific noise,0.6248785063113028,5
+ast_audioset,whisper_small,Cepstral prominence,0.537261850866846,1
+ast_audioset,whisper_small,Dynamic MFCC,0.717108078295607,78
+ast_audioset,whisper_small,Formants and resonance,0.7064753021374027,18
+ast_audioset,whisper_small,Fundamental frequency,0.664617690899995,24
+ast_audioset,whisper_small,Jitter and shimmer,0.6214488409569101,26
+ast_audioset,whisper_small,Loudness and energy,0.462045369084943,14
+ast_audioset,whisper_small,MFCC,0.4852618926819841,42
+ast_audioset,whisper_small,Modulation and tremor,0.6107234567709678,8
+ast_audioset,whisper_small,Nonlinear pitch and loudness dynamics,0.639794002930179,11
+ast_audioset,whisper_small,Phonation stability,0.4989865054400814,9
+ast_audioset,whisper_small,Recording quality,0.4636110042502737,5
+ast_audioset,whisper_small,Spectral characteristics,0.6139647755705595,46
+ast_audioset,whisper_small,Voice quality and periodicity,0.4097263474948366,6
+ast_audioset,hear,Band-specific noise,0.6470902085098601,5
+ast_audioset,hear,Cepstral prominence,0.5659440789246902,1
+ast_audioset,hear,Dynamic MFCC,0.7324203100605362,78
+ast_audioset,hear,Formants and resonance,0.7239541886041128,18
+ast_audioset,hear,Fundamental frequency,0.7240655151781288,24
+ast_audioset,hear,Jitter and shimmer,0.6659625876567439,26
+ast_audioset,hear,Loudness and energy,0.4240222697985256,14
+ast_audioset,hear,MFCC,0.4763727745843424,42
+ast_audioset,hear,Modulation and tremor,0.674914425494574,8
+ast_audioset,hear,Nonlinear pitch and loudness dynamics,0.691492976148333,11
+ast_audioset,hear,Phonation stability,0.5342374976196353,9
+ast_audioset,hear,Recording quality,0.4148199255505193,5
+ast_audioset,hear,Spectral characteristics,0.5970539860950821,46
+ast_audioset,hear,Voice quality and periodicity,0.4773036428804083,6
+hubert_large,wav2vec2_base_960h,Band-specific noise,0.762556405145955,5
+hubert_large,wav2vec2_base_960h,Cepstral prominence,0.5696435670803072,1
+hubert_large,wav2vec2_base_960h,Dynamic MFCC,0.7517706663740593,78
+hubert_large,wav2vec2_base_960h,Formants and resonance,0.7119883794554039,18
+hubert_large,wav2vec2_base_960h,Fundamental frequency,0.662004405763919,24
+hubert_large,wav2vec2_base_960h,Jitter and shimmer,0.5218596276851495,26
+hubert_large,wav2vec2_base_960h,Loudness and energy,0.6285142967410853,14
+hubert_large,wav2vec2_base_960h,MFCC,0.6936703383430936,42
+hubert_large,wav2vec2_base_960h,Modulation and tremor,0.5879985203545453,8
+hubert_large,wav2vec2_base_960h,Nonlinear pitch and loudness dynamics,0.6663717266651701,11
+hubert_large,wav2vec2_base_960h,Phonation stability,0.4727462429897742,9
+hubert_large,wav2vec2_base_960h,Recording quality,0.3999735480709606,5
+hubert_large,wav2vec2_base_960h,Spectral characteristics,0.6772279232797074,46
+hubert_large,wav2vec2_base_960h,Voice quality and periodicity,0.3316908892329401,6
+hubert_large,wav2vec2_large_robust,Band-specific noise,0.7094658217234622,5
+hubert_large,wav2vec2_large_robust,Cepstral prominence,0.6174724716624158,1
+hubert_large,wav2vec2_large_robust,Dynamic MFCC,0.7916574216054577,78
+hubert_large,wav2vec2_large_robust,Formants and resonance,0.7601150007816678,18
+hubert_large,wav2vec2_large_robust,Fundamental frequency,0.7430813647708626,24
+hubert_large,wav2vec2_large_robust,Jitter and shimmer,0.68801505538602,26
+hubert_large,wav2vec2_large_robust,Loudness and energy,0.7664173401996843,14
+hubert_large,wav2vec2_large_robust,MFCC,0.6002169429871106,42
+hubert_large,wav2vec2_large_robust,Modulation and tremor,0.6745316580273023,8
+hubert_large,wav2vec2_large_robust,Nonlinear pitch and loudness dynamics,0.7067356483526436,11
+hubert_large,wav2vec2_large_robust,Phonation stability,0.6321899843208824,9
+hubert_large,wav2vec2_large_robust,Recording quality,0.5391465628908553,5
+hubert_large,wav2vec2_large_robust,Spectral characteristics,0.7180405395079321,46
+hubert_large,wav2vec2_large_robust,Voice quality and periodicity,0.4780355032391323,6
+hubert_large,wavlm_base_plus,Band-specific noise,0.7362452860974058,5
+hubert_large,wavlm_base_plus,Cepstral prominence,0.7231723583678891,1
+hubert_large,wavlm_base_plus,Dynamic MFCC,0.8238723000300259,78
+hubert_large,wavlm_base_plus,Formants and resonance,0.7827828451496641,18
+hubert_large,wavlm_base_plus,Fundamental frequency,0.7796135385557,24
+hubert_large,wavlm_base_plus,Jitter and shimmer,0.7323665153468505,26
+hubert_large,wavlm_base_plus,Loudness and energy,0.7034417707553173,14
+hubert_large,wavlm_base_plus,MFCC,0.7205697355240737,42
+hubert_large,wavlm_base_plus,Modulation and tremor,0.72533423951245,8
+hubert_large,wavlm_base_plus,Nonlinear pitch and loudness dynamics,0.7428053829551614,11
+hubert_large,wavlm_base_plus,Phonation stability,0.6450504228282007,9
+hubert_large,wavlm_base_plus,Recording quality,0.5623804010409795,5
+hubert_large,wavlm_base_plus,Spectral characteristics,0.7414319857670253,46
+hubert_large,wavlm_base_plus,Voice quality and periodicity,0.5344018396113631,6
+hubert_large,wavlm_large,Band-specific noise,0.7774879737416708,5
+hubert_large,wavlm_large,Cepstral prominence,0.671586973657299,1
+hubert_large,wavlm_large,Dynamic MFCC,0.796835169065033,78
+hubert_large,wavlm_large,Formants and resonance,0.7948493695830074,18
+hubert_large,wavlm_large,Fundamental frequency,0.7918903000714266,24
+hubert_large,wavlm_large,Jitter and shimmer,0.7460250829114783,26
+hubert_large,wavlm_large,Loudness and energy,0.7817953735761956,14
+hubert_large,wavlm_large,MFCC,0.5333700222208595,42
+hubert_large,wavlm_large,Modulation and tremor,0.7311176787878637,8
+hubert_large,wavlm_large,Nonlinear pitch and loudness dynamics,0.7223307681048778,11
+hubert_large,wavlm_large,Phonation stability,0.6502717362686923,9
+hubert_large,wavlm_large,Recording quality,0.6269111518731002,5
+hubert_large,wavlm_large,Spectral characteristics,0.7507728051868083,46
+hubert_large,wavlm_large,Voice quality and periodicity,0.5508328299473383,6
+hubert_large,whisper_large_v3,Band-specific noise,0.7098962818318716,5
+hubert_large,whisper_large_v3,Cepstral prominence,0.5527045744265593,1
+hubert_large,whisper_large_v3,Dynamic MFCC,0.6929398087888078,78
+hubert_large,whisper_large_v3,Formants and resonance,0.6784074075658347,18
+hubert_large,whisper_large_v3,Fundamental frequency,0.7131274797308952,24
+hubert_large,whisper_large_v3,Jitter and shimmer,0.6871833059276339,26
+hubert_large,whisper_large_v3,Loudness and energy,0.523798047884806,14
+hubert_large,whisper_large_v3,MFCC,0.3887943557654365,42
+hubert_large,whisper_large_v3,Modulation and tremor,0.6172053712255335,8
+hubert_large,whisper_large_v3,Nonlinear pitch and loudness dynamics,0.6280122959780609,11
+hubert_large,whisper_large_v3,Phonation stability,0.6003172682776945,9
+hubert_large,whisper_large_v3,Recording quality,0.6411562280664261,5
+hubert_large,whisper_large_v3,Spectral characteristics,0.6353043892237196,46
+hubert_large,whisper_large_v3,Voice quality and periodicity,0.5376412480904893,6
+hubert_large,whisper_medium,Band-specific noise,0.6401336422368299,5
+hubert_large,whisper_medium,Cepstral prominence,0.5866906015443643,1
+hubert_large,whisper_medium,Dynamic MFCC,0.7048264226928448,78
+hubert_large,whisper_medium,Formants and resonance,0.7343194602972587,18
+hubert_large,whisper_medium,Fundamental frequency,0.7237436920457176,24
+hubert_large,whisper_medium,Jitter and shimmer,0.6689758207582098,26
+hubert_large,whisper_medium,Loudness and energy,0.4906706617132797,14
+hubert_large,whisper_medium,MFCC,0.5386142410495531,42
+hubert_large,whisper_medium,Modulation and tremor,0.6279649580808325,8
+hubert_large,whisper_medium,Nonlinear pitch and loudness dynamics,0.6505450527305946,11
+hubert_large,whisper_medium,Phonation stability,0.5876940608295251,9
+hubert_large,whisper_medium,Recording quality,0.5284615384615384,5
+hubert_large,whisper_medium,Spectral characteristics,0.67532990401617,46
+hubert_large,whisper_medium,Voice quality and periodicity,0.4547482934788035,6
+hubert_large,whisper_small,Band-specific noise,0.6425237923430497,5
+hubert_large,whisper_small,Cepstral prominence,0.5320303751457219,1
+hubert_large,whisper_small,Dynamic MFCC,0.7241114337629697,78
+hubert_large,whisper_small,Formants and resonance,0.7272700649032462,18
+hubert_large,whisper_small,Fundamental frequency,0.7206724922858867,24
+hubert_large,whisper_small,Jitter and shimmer,0.6682699199983251,26
+hubert_large,whisper_small,Loudness and energy,0.4885176729072824,14
+hubert_large,whisper_small,MFCC,0.600269351258697,42
+hubert_large,whisper_small,Modulation and tremor,0.6496286180276843,8
+hubert_large,whisper_small,Nonlinear pitch and loudness dynamics,0.7011512892607192,11
+hubert_large,whisper_small,Phonation stability,0.6039876747639306,9
+hubert_large,whisper_small,Recording quality,0.6533714129604542,5
+hubert_large,whisper_small,Spectral characteristics,0.6815285312241173,46
+hubert_large,whisper_small,Voice quality and periodicity,0.4463843697703741,6
+hubert_large,hear,Band-specific noise,0.6779201738123853,5
+hubert_large,hear,Cepstral prominence,0.516548059236196,1
+hubert_large,hear,Dynamic MFCC,0.6906435812900737,78
+hubert_large,hear,Formants and resonance,0.7530957690975078,18
+hubert_large,hear,Fundamental frequency,0.7292281390035461,24
+hubert_large,hear,Jitter and shimmer,0.6670384446228232,26
+hubert_large,hear,Loudness and energy,0.661690637565828,14
+hubert_large,hear,MFCC,0.5095382899416385,42
+hubert_large,hear,Modulation and tremor,0.6326108708927497,8
+hubert_large,hear,Nonlinear pitch and loudness dynamics,0.6603081794889833,11
+hubert_large,hear,Phonation stability,0.5156113771791093,9
+hubert_large,hear,Recording quality,0.5006910953638505,5
+hubert_large,hear,Spectral characteristics,0.647031065219802,46
+hubert_large,hear,Voice quality and periodicity,0.4873529147531794,6
+wav2vec2_base_960h,wav2vec2_large_robust,Band-specific noise,0.5977520671901217,5
+wav2vec2_base_960h,wav2vec2_large_robust,Cepstral prominence,0.4495540279634923,1
+wav2vec2_base_960h,wav2vec2_large_robust,Dynamic MFCC,0.6939189015924911,78
+wav2vec2_base_960h,wav2vec2_large_robust,Formants and resonance,0.6573815543256758,18
+wav2vec2_base_960h,wav2vec2_large_robust,Fundamental frequency,0.6186284612844736,24
+wav2vec2_base_960h,wav2vec2_large_robust,Jitter and shimmer,0.4666024018057678,26
+wav2vec2_base_960h,wav2vec2_large_robust,Loudness and energy,0.627536535565455,14
+wav2vec2_base_960h,wav2vec2_large_robust,MFCC,0.5291597826605439,42
+wav2vec2_base_960h,wav2vec2_large_robust,Modulation and tremor,0.5415545160601976,8
+wav2vec2_base_960h,wav2vec2_large_robust,Nonlinear pitch and loudness dynamics,0.6361849300868099,11
+wav2vec2_base_960h,wav2vec2_large_robust,Phonation stability,0.4340616286582802,9
+wav2vec2_base_960h,wav2vec2_large_robust,Recording quality,0.2879563190065474,5
+wav2vec2_base_960h,wav2vec2_large_robust,Spectral characteristics,0.5842693878082007,46
+wav2vec2_base_960h,wav2vec2_large_robust,Voice quality and periodicity,0.2361483265592855,6
+wav2vec2_base_960h,wavlm_base_plus,Band-specific noise,0.7968885534445838,5
+wav2vec2_base_960h,wavlm_base_plus,Cepstral prominence,0.5880285340686261,1
+wav2vec2_base_960h,wavlm_base_plus,Dynamic MFCC,0.7645418000108002,78
+wav2vec2_base_960h,wavlm_base_plus,Formants and resonance,0.7078021730228733,18
+wav2vec2_base_960h,wavlm_base_plus,Fundamental frequency,0.6707664833616129,24
+wav2vec2_base_960h,wavlm_base_plus,Jitter and shimmer,0.5838305924302881,26
+wav2vec2_base_960h,wavlm_base_plus,Loudness and energy,0.5608715260161228,14
+wav2vec2_base_960h,wavlm_base_plus,MFCC,0.696207772159066,42
+wav2vec2_base_960h,wavlm_base_plus,Modulation and tremor,0.5344194637998805,8
+wav2vec2_base_960h,wavlm_base_plus,Nonlinear pitch and loudness dynamics,0.63725878787777,11
+wav2vec2_base_960h,wavlm_base_plus,Phonation stability,0.4923448303204773,9
+wav2vec2_base_960h,wavlm_base_plus,Recording quality,0.4226201781757338,5
+wav2vec2_base_960h,wavlm_base_plus,Spectral characteristics,0.6786193765645822,46
+wav2vec2_base_960h,wavlm_base_plus,Voice quality and periodicity,0.4242884094608155,6
+wav2vec2_base_960h,wavlm_large,Band-specific noise,0.5325450100343297,5
+wav2vec2_base_960h,wavlm_large,Cepstral prominence,0.4346095245536587,1
+wav2vec2_base_960h,wavlm_large,Dynamic MFCC,0.6545228705552716,78
+wav2vec2_base_960h,wavlm_large,Formants and resonance,0.6583056063328829,18
+wav2vec2_base_960h,wavlm_large,Fundamental frequency,0.5995179492135354,24
+wav2vec2_base_960h,wavlm_large,Jitter and shimmer,0.4553056860587553,26
+wav2vec2_base_960h,wavlm_large,Loudness and energy,0.5577980844343098,14
+wav2vec2_base_960h,wavlm_large,MFCC,0.4146262906156361,42
+wav2vec2_base_960h,wavlm_large,Modulation and tremor,0.5614844093741456,8
+wav2vec2_base_960h,wavlm_large,Nonlinear pitch and loudness dynamics,0.5883995802229028,11
+wav2vec2_base_960h,wavlm_large,Phonation stability,0.4040828273704987,9
+wav2vec2_base_960h,wavlm_large,Recording quality,0.3315165442258289,5
+wav2vec2_base_960h,wavlm_large,Spectral characteristics,0.5763529666117186,46
+wav2vec2_base_960h,wavlm_large,Voice quality and periodicity,0.2262592884531148,6
+wav2vec2_base_960h,whisper_large_v3,Band-specific noise,0.4447995973792885,5
+wav2vec2_base_960h,whisper_large_v3,Cepstral prominence,0.4100897131130454,1
+wav2vec2_base_960h,whisper_large_v3,Dynamic MFCC,0.5783990521114164,78
+wav2vec2_base_960h,whisper_large_v3,Formants and resonance,0.5902131889194295,18
+wav2vec2_base_960h,whisper_large_v3,Fundamental frequency,0.5764284816035197,24
+wav2vec2_base_960h,whisper_large_v3,Jitter and shimmer,0.3969154696704164,26
+wav2vec2_base_960h,whisper_large_v3,Loudness and energy,0.3929448616663229,14
+wav2vec2_base_960h,whisper_large_v3,MFCC,0.3029609434480059,42
+wav2vec2_base_960h,whisper_large_v3,Modulation and tremor,0.4752216761409386,8
+wav2vec2_base_960h,whisper_large_v3,Nonlinear pitch and loudness dynamics,0.5455505487600856,11
+wav2vec2_base_960h,whisper_large_v3,Phonation stability,0.3807103179249299,9
+wav2vec2_base_960h,whisper_large_v3,Recording quality,0.3569230769230769,5
+wav2vec2_base_960h,whisper_large_v3,Spectral characteristics,0.4638181284300007,46
+wav2vec2_base_960h,whisper_large_v3,Voice quality and periodicity,0.182215597335387,6
+wav2vec2_base_960h,whisper_medium,Band-specific noise,0.5858027611560309,5
+wav2vec2_base_960h,whisper_medium,Cepstral prominence,0.514544738862846,1
+wav2vec2_base_960h,whisper_medium,Dynamic MFCC,0.6169613298606116,78
+wav2vec2_base_960h,whisper_medium,Formants and resonance,0.685108260869296,18
+wav2vec2_base_960h,whisper_medium,Fundamental frequency,0.5802788169607044,24
+wav2vec2_base_960h,whisper_medium,Jitter and shimmer,0.5075426182595557,26
+wav2vec2_base_960h,whisper_medium,Loudness and energy,0.4700716710990684,14
+wav2vec2_base_960h,whisper_medium,MFCC,0.5206396906549114,42
+wav2vec2_base_960h,whisper_medium,Modulation and tremor,0.52435923875157,8
+wav2vec2_base_960h,whisper_medium,Nonlinear pitch and loudness dynamics,0.5689779537402953,11
+wav2vec2_base_960h,whisper_medium,Phonation stability,0.4213271000942234,9
+wav2vec2_base_960h,whisper_medium,Recording quality,0.2610430299166981,5
+wav2vec2_base_960h,whisper_medium,Spectral characteristics,0.6109908694383581,46
+wav2vec2_base_960h,whisper_medium,Voice quality and periodicity,0.2899643821181275,6
+wav2vec2_base_960h,whisper_small,Band-specific noise,0.6125589822599352,5
+wav2vec2_base_960h,whisper_small,Cepstral prominence,0.4795462178308054,1
+wav2vec2_base_960h,whisper_small,Dynamic MFCC,0.6399201836310197,78
+wav2vec2_base_960h,whisper_small,Formants and resonance,0.6662887845945422,18
+wav2vec2_base_960h,whisper_small,Fundamental frequency,0.6093859125822597,24
+wav2vec2_base_960h,whisper_small,Jitter and shimmer,0.490668083878124,26
+wav2vec2_base_960h,whisper_small,Loudness and energy,0.4239540956816452,14
+wav2vec2_base_960h,whisper_small,MFCC,0.539423502817719,42
+wav2vec2_base_960h,whisper_small,Modulation and tremor,0.5594897695509323,8
+wav2vec2_base_960h,whisper_small,Nonlinear pitch and loudness dynamics,0.6232791045568058,11
+wav2vec2_base_960h,whisper_small,Phonation stability,0.4223477295014586,9
+wav2vec2_base_960h,whisper_small,Recording quality,0.3312563922913999,5
+wav2vec2_base_960h,whisper_small,Spectral characteristics,0.601075885562581,46
+wav2vec2_base_960h,whisper_small,Voice quality and periodicity,0.3077683013031265,6
+wav2vec2_base_960h,hear,Band-specific noise,0.5473991010632483,5
+wav2vec2_base_960h,hear,Cepstral prominence,0.3423194616753604,1
+wav2vec2_base_960h,hear,Dynamic MFCC,0.6041577987168695,78
+wav2vec2_base_960h,hear,Formants and resonance,0.6852195537355839,18
+wav2vec2_base_960h,hear,Fundamental frequency,0.5850871829562849,24
+wav2vec2_base_960h,hear,Jitter and shimmer,0.4427255640577833,26
+wav2vec2_base_960h,hear,Loudness and energy,0.6135554056406417,14
+wav2vec2_base_960h,hear,MFCC,0.4832380568301421,42
+wav2vec2_base_960h,hear,Modulation and tremor,0.5057730299236041,8
+wav2vec2_base_960h,hear,Nonlinear pitch and loudness dynamics,0.5778813908876571,11
+wav2vec2_base_960h,hear,Phonation stability,0.3960127898484064,9
+wav2vec2_base_960h,hear,Recording quality,0.3415384615384615,5
+wav2vec2_base_960h,hear,Spectral characteristics,0.5769238667640495,46
+wav2vec2_base_960h,hear,Voice quality and periodicity,0.2429553089275978,6
+wav2vec2_large_robust,wavlm_base_plus,Band-specific noise,0.6244394448797999,5
+wav2vec2_large_robust,wavlm_base_plus,Cepstral prominence,0.6036883589627593,1
+wav2vec2_large_robust,wavlm_base_plus,Dynamic MFCC,0.7749956597197925,78
+wav2vec2_large_robust,wavlm_base_plus,Formants and resonance,0.7416204097016981,18
+wav2vec2_large_robust,wavlm_base_plus,Fundamental frequency,0.7066208961566649,24
+wav2vec2_large_robust,wavlm_base_plus,Jitter and shimmer,0.6160300699008412,26
+wav2vec2_large_robust,wavlm_base_plus,Loudness and energy,0.6465306777331131,14
+wav2vec2_large_robust,wavlm_base_plus,MFCC,0.5287570721741195,42
+wav2vec2_large_robust,wavlm_base_plus,Modulation and tremor,0.6548942666466719,8
+wav2vec2_large_robust,wavlm_base_plus,Nonlinear pitch and loudness dynamics,0.7158127900142267,11
+wav2vec2_large_robust,wavlm_base_plus,Phonation stability,0.5744264670444277,9
+wav2vec2_large_robust,wavlm_base_plus,Recording quality,0.4851470559994152,5
+wav2vec2_large_robust,wavlm_base_plus,Spectral characteristics,0.6532533239915281,46
+wav2vec2_large_robust,wavlm_base_plus,Voice quality and periodicity,0.4193763632500314,6
+wav2vec2_large_robust,wavlm_large,Band-specific noise,0.789620632407356,5
+wav2vec2_large_robust,wavlm_large,Cepstral prominence,0.6774175545125266,1
+wav2vec2_large_robust,wavlm_large,Dynamic MFCC,0.8066235817267454,78
+wav2vec2_large_robust,wavlm_large,Formants and resonance,0.7753613010998417,18
+wav2vec2_large_robust,wavlm_large,Fundamental frequency,0.7929035421425072,24
+wav2vec2_large_robust,wavlm_large,Jitter and shimmer,0.7078716442447655,26
+wav2vec2_large_robust,wavlm_large,Loudness and energy,0.7817615497980797,14
+wav2vec2_large_robust,wavlm_large,MFCC,0.4930119516877509,42
+wav2vec2_large_robust,wavlm_large,Modulation and tremor,0.745876843812919,8
+wav2vec2_large_robust,wavlm_large,Nonlinear pitch and loudness dynamics,0.745354376181214,11
+wav2vec2_large_robust,wavlm_large,Phonation stability,0.6600694812262545,9
+wav2vec2_large_robust,wavlm_large,Recording quality,0.5600996810281438,5
+wav2vec2_large_robust,wavlm_large,Spectral characteristics,0.7422525428233193,46
+wav2vec2_large_robust,wavlm_large,Voice quality and periodicity,0.5666562854759322,6
+wav2vec2_large_robust,whisper_large_v3,Band-specific noise,0.7374357486089329,5
+wav2vec2_large_robust,whisper_large_v3,Cepstral prominence,0.6705851821527141,1
+wav2vec2_large_robust,whisper_large_v3,Dynamic MFCC,0.7566850112318552,78
+wav2vec2_large_robust,whisper_large_v3,Formants and resonance,0.690832488874898,18
+wav2vec2_large_robust,whisper_large_v3,Fundamental frequency,0.7651080881400394,24
+wav2vec2_large_robust,whisper_large_v3,Jitter and shimmer,0.6943611859136976,26
+wav2vec2_large_robust,whisper_large_v3,Loudness and energy,0.5333954984639917,14
+wav2vec2_large_robust,whisper_large_v3,MFCC,0.3951385597884838,42
+wav2vec2_large_robust,whisper_large_v3,Modulation and tremor,0.6816552693784235,8
+wav2vec2_large_robust,whisper_large_v3,Nonlinear pitch and loudness dynamics,0.6698937139866377,11
+wav2vec2_large_robust,whisper_large_v3,Phonation stability,0.6763197202104883,9
+wav2vec2_large_robust,whisper_large_v3,Recording quality,0.5684615384615384,5
+wav2vec2_large_robust,whisper_large_v3,Spectral characteristics,0.6753519593321725,46
+wav2vec2_large_robust,whisper_large_v3,Voice quality and periodicity,0.5670110751031545,6
+wav2vec2_large_robust,whisper_medium,Band-specific noise,0.6740021726548181,5
+wav2vec2_large_robust,whisper_medium,Cepstral prominence,0.6312207345726899,1
+wav2vec2_large_robust,whisper_medium,Dynamic MFCC,0.7349513758556987,78
+wav2vec2_large_robust,whisper_medium,Formants and resonance,0.7337706758448885,18
+wav2vec2_large_robust,whisper_medium,Fundamental frequency,0.730463934002747,24
+wav2vec2_large_robust,whisper_medium,Jitter and shimmer,0.6575786145918275,26
+wav2vec2_large_robust,whisper_medium,Loudness and energy,0.596615479743956,14
+wav2vec2_large_robust,whisper_medium,MFCC,0.5090711222370279,42
+wav2vec2_large_robust,whisper_medium,Modulation and tremor,0.6474313837438661,8
+wav2vec2_large_robust,whisper_medium,Nonlinear pitch and loudness dynamics,0.7005535093568106,11
+wav2vec2_large_robust,whisper_medium,Phonation stability,0.6143185159166895,9
+wav2vec2_large_robust,whisper_medium,Recording quality,0.424434861040645,5
+wav2vec2_large_robust,whisper_medium,Spectral characteristics,0.6456216791833231,46
+wav2vec2_large_robust,whisper_medium,Voice quality and periodicity,0.4849586386530709,6
+wav2vec2_large_robust,whisper_small,Band-specific noise,0.636461993478096,5
+wav2vec2_large_robust,whisper_small,Cepstral prominence,0.5936308515670987,1
+wav2vec2_large_robust,whisper_small,Dynamic MFCC,0.753526963637005,78
+wav2vec2_large_robust,whisper_small,Formants and resonance,0.7123569022275873,18
+wav2vec2_large_robust,whisper_small,Fundamental frequency,0.7150042992128229,24
+wav2vec2_large_robust,whisper_small,Jitter and shimmer,0.6291635924817053,26
+wav2vec2_large_robust,whisper_small,Loudness and energy,0.5337452896052592,14
+wav2vec2_large_robust,whisper_small,MFCC,0.5119123970341628,42
+wav2vec2_large_robust,whisper_small,Modulation and tremor,0.6660512673790777,8
+wav2vec2_large_robust,whisper_small,Nonlinear pitch and loudness dynamics,0.699989257378834,11
+wav2vec2_large_robust,whisper_small,Phonation stability,0.5734413959680323,9
+wav2vec2_large_robust,whisper_small,Recording quality,0.402118725178086,5
+wav2vec2_large_robust,whisper_small,Spectral characteristics,0.6401939849428435,46
+wav2vec2_large_robust,whisper_small,Voice quality and periodicity,0.4725320218063953,6
+wav2vec2_large_robust,hear,Band-specific noise,0.7193550780471581,5
+wav2vec2_large_robust,hear,Cepstral prominence,0.5621616635090181,1
+wav2vec2_large_robust,hear,Dynamic MFCC,0.7456183230675054,78
+wav2vec2_large_robust,hear,Formants and resonance,0.7446431649070495,18
+wav2vec2_large_robust,hear,Fundamental frequency,0.7604310682633466,24
+wav2vec2_large_robust,hear,Jitter and shimmer,0.6484619250067645,26
+wav2vec2_large_robust,hear,Loudness and energy,0.7125672836099017,14
+wav2vec2_large_robust,hear,MFCC,0.5066280976478847,42
+wav2vec2_large_robust,hear,Modulation and tremor,0.6744767894046608,8
+wav2vec2_large_robust,hear,Nonlinear pitch and loudness dynamics,0.6705943170103341,11
+wav2vec2_large_robust,hear,Phonation stability,0.614877326287276,9
+wav2vec2_large_robust,hear,Recording quality,0.4385424739306018,5
+wav2vec2_large_robust,hear,Spectral characteristics,0.656132738024471,46
+wav2vec2_large_robust,hear,Voice quality and periodicity,0.463140598341139,6
+wavlm_base_plus,wavlm_large,Band-specific noise,0.639109920641304,5
+wavlm_base_plus,wavlm_large,Cepstral prominence,0.6382990653776064,1
+wavlm_base_plus,wavlm_large,Dynamic MFCC,0.7601475471336392,78
+wavlm_base_plus,wavlm_large,Formants and resonance,0.7599271859545834,18
+wavlm_base_plus,wavlm_large,Fundamental frequency,0.7249841876934724,24
+wavlm_base_plus,wavlm_large,Jitter and shimmer,0.6598710395570713,26
+wavlm_base_plus,wavlm_large,Loudness and energy,0.6655946046737524,14
+wavlm_base_plus,wavlm_large,MFCC,0.476982407918481,42
+wavlm_base_plus,wavlm_large,Modulation and tremor,0.6878413740958207,8
+wavlm_base_plus,wavlm_large,Nonlinear pitch and loudness dynamics,0.6958888977840529,11
+wavlm_base_plus,wavlm_large,Phonation stability,0.6029337791133834,9
+wavlm_base_plus,wavlm_large,Recording quality,0.485277240376175,5
+wavlm_base_plus,wavlm_large,Spectral characteristics,0.6813050681772145,46
+wavlm_base_plus,wavlm_large,Voice quality and periodicity,0.4628998289457696,6
+wavlm_base_plus,whisper_large_v3,Band-specific noise,0.642459807691487,5
+wavlm_base_plus,whisper_large_v3,Cepstral prominence,0.5821372843390589,1
+wavlm_base_plus,whisper_large_v3,Dynamic MFCC,0.678198204906137,78
+wavlm_base_plus,whisper_large_v3,Formants and resonance,0.6681762695841844,18
+wavlm_base_plus,whisper_large_v3,Fundamental frequency,0.692362793209607,24
+wavlm_base_plus,whisper_large_v3,Jitter and shimmer,0.6123160726741288,26
+wavlm_base_plus,whisper_large_v3,Loudness and energy,0.5603363700395665,14
+wavlm_base_plus,whisper_large_v3,MFCC,0.3552224130230219,42
+wavlm_base_plus,whisper_large_v3,Modulation and tremor,0.6216874454436152,8
+wavlm_base_plus,whisper_large_v3,Nonlinear pitch and loudness dynamics,0.6220887387783307,11
+wavlm_base_plus,whisper_large_v3,Phonation stability,0.5756031752226578,9
+wavlm_base_plus,whisper_large_v3,Recording quality,0.4203758837700999,5
+wavlm_base_plus,whisper_large_v3,Spectral characteristics,0.5809267513396212,46
+wavlm_base_plus,whisper_large_v3,Voice quality and periodicity,0.4232507985538062,6
+wavlm_base_plus,whisper_medium,Band-specific noise,0.5874312345557827,5
+wavlm_base_plus,whisper_medium,Cepstral prominence,0.5859797120395215,1
+wavlm_base_plus,whisper_medium,Dynamic MFCC,0.6968513949638815,78
+wavlm_base_plus,whisper_medium,Formants and resonance,0.719051645687871,18
+wavlm_base_plus,whisper_medium,Fundamental frequency,0.6957112662072431,24
+wavlm_base_plus,whisper_medium,Jitter and shimmer,0.6417453565094358,26
+wavlm_base_plus,whisper_medium,Loudness and energy,0.5306273846228184,14
+wavlm_base_plus,whisper_medium,MFCC,0.5175497553351436,42
+wavlm_base_plus,whisper_medium,Modulation and tremor,0.5927301291569524,8
+wavlm_base_plus,whisper_medium,Nonlinear pitch and loudness dynamics,0.6637919424867308,11
+wavlm_base_plus,whisper_medium,Phonation stability,0.5702135482196365,9
+wavlm_base_plus,whisper_medium,Recording quality,0.3862305319687359,5
+wavlm_base_plus,whisper_medium,Spectral characteristics,0.6631026254313926,46
+wavlm_base_plus,whisper_medium,Voice quality and periodicity,0.4179323326203084,6
+wavlm_base_plus,whisper_small,Band-specific noise,0.6055388581185492,5
+wavlm_base_plus,whisper_small,Cepstral prominence,0.5340555271215803,1
+wavlm_base_plus,whisper_small,Dynamic MFCC,0.7167227587509244,78
+wavlm_base_plus,whisper_small,Formants and resonance,0.7207321330228484,18
+wavlm_base_plus,whisper_small,Fundamental frequency,0.7016305260216982,24
+wavlm_base_plus,whisper_small,Jitter and shimmer,0.6253870616546335,26
+wavlm_base_plus,whisper_small,Loudness and energy,0.5084147643888893,14
+wavlm_base_plus,whisper_small,MFCC,0.5432639729062865,42
+wavlm_base_plus,whisper_small,Modulation and tremor,0.6200925724713819,8
+wavlm_base_plus,whisper_small,Nonlinear pitch and loudness dynamics,0.6926721763188216,11
+wavlm_base_plus,whisper_small,Phonation stability,0.5939756505966552,9
+wavlm_base_plus,whisper_small,Recording quality,0.4060455047517453,5
+wavlm_base_plus,whisper_small,Spectral characteristics,0.6470826991374938,46
+wavlm_base_plus,whisper_small,Voice quality and periodicity,0.4136745167567086,6
+wavlm_base_plus,hear,Band-specific noise,0.6133723653933973,5
+wavlm_base_plus,hear,Cepstral prominence,0.4934678532115272,1
+wavlm_base_plus,hear,Dynamic MFCC,0.6725182072499817,78
+wavlm_base_plus,hear,Formants and resonance,0.7325833715864158,18
+wavlm_base_plus,hear,Fundamental frequency,0.6892791611494745,24
+wavlm_base_plus,hear,Jitter and shimmer,0.6088911622286383,26
+wavlm_base_plus,hear,Loudness and energy,0.6089101340623413,14
+wavlm_base_plus,hear,MFCC,0.4740242366574179,42
+wavlm_base_plus,hear,Modulation and tremor,0.5828405799671383,8
+wavlm_base_plus,hear,Nonlinear pitch and loudness dynamics,0.6326716202155603,11
+wavlm_base_plus,hear,Phonation stability,0.5160698256588668,9
+wavlm_base_plus,hear,Recording quality,0.433863146268017,5
+wavlm_base_plus,hear,Spectral characteristics,0.6019250282948914,46
+wavlm_base_plus,hear,Voice quality and periodicity,0.4108033189480102,6
+wavlm_large,whisper_large_v3,Band-specific noise,0.8113805681666344,5
+wavlm_large,whisper_large_v3,Cepstral prominence,0.6744245567117731,1
+wavlm_large,whisper_large_v3,Dynamic MFCC,0.7775318389333368,78
+wavlm_large,whisper_large_v3,Formants and resonance,0.7675644680591409,18
+wavlm_large,whisper_large_v3,Fundamental frequency,0.7837209284317352,24
+wavlm_large,whisper_large_v3,Jitter and shimmer,0.757979964677073,26
+wavlm_large,whisper_large_v3,Loudness and energy,0.5907699029084115,14
+wavlm_large,whisper_large_v3,MFCC,0.4099884373476459,42
+wavlm_large,whisper_large_v3,Modulation and tremor,0.7389465514311919,8
+wavlm_large,whisper_large_v3,Nonlinear pitch and loudness dynamics,0.7053881243091085,11
+wavlm_large,whisper_large_v3,Phonation stability,0.6629691577941199,9
+wavlm_large,whisper_large_v3,Recording quality,0.5464921149091622,5
+wavlm_large,whisper_large_v3,Spectral characteristics,0.6977897152174171,46
+wavlm_large,whisper_large_v3,Voice quality and periodicity,0.6337554585244922,6
+wavlm_large,whisper_medium,Band-specific noise,0.6845113808308024,5
+wavlm_large,whisper_medium,Cepstral prominence,0.5815288556333578,1
+wavlm_large,whisper_medium,Dynamic MFCC,0.7522631661023835,78
+wavlm_large,whisper_medium,Formants and resonance,0.7490296261605243,18
+wavlm_large,whisper_medium,Fundamental frequency,0.7528801852254947,24
+wavlm_large,whisper_medium,Jitter and shimmer,0.6784478571769288,26
+wavlm_large,whisper_medium,Loudness and energy,0.5511202422922363,14
+wavlm_large,whisper_medium,MFCC,0.4640565210199914,42
+wavlm_large,whisper_medium,Modulation and tremor,0.6637423520889505,8
+wavlm_large,whisper_medium,Nonlinear pitch and loudness dynamics,0.6969807636168632,11
+wavlm_large,whisper_medium,Phonation stability,0.6199696267428384,9
+wavlm_large,whisper_medium,Recording quality,0.4491599189468292,5
+wavlm_large,whisper_medium,Spectral characteristics,0.6551147313704392,46
+wavlm_large,whisper_medium,Voice quality and periodicity,0.5131814690207912,6
+wavlm_large,whisper_small,Band-specific noise,0.6542011061564135,5
+wavlm_large,whisper_small,Cepstral prominence,0.59713267343895,1
+wavlm_large,whisper_small,Dynamic MFCC,0.7492727425862074,78
+wavlm_large,whisper_small,Formants and resonance,0.7442009101445937,18
+wavlm_large,whisper_small,Fundamental frequency,0.7291032703133161,24
+wavlm_large,whisper_small,Jitter and shimmer,0.670667027881779,26
+wavlm_large,whisper_small,Loudness and energy,0.538730223775886,14
+wavlm_large,whisper_small,MFCC,0.467413670381707,42
+wavlm_large,whisper_small,Modulation and tremor,0.6668397011825482,8
+wavlm_large,whisper_small,Nonlinear pitch and loudness dynamics,0.7111430155140992,11
+wavlm_large,whisper_small,Phonation stability,0.6328362291071578,9
+wavlm_large,whisper_small,Recording quality,0.4548620442075541,5
+wavlm_large,whisper_small,Spectral characteristics,0.6396775528434586,46
+wavlm_large,whisper_small,Voice quality and periodicity,0.5290023961801638,6
+wavlm_large,hear,Band-specific noise,0.7611586244842901,5
+wavlm_large,hear,Cepstral prominence,0.6123158799793699,1
+wavlm_large,hear,Dynamic MFCC,0.7482518825557187,78
+wavlm_large,hear,Formants and resonance,0.7705671336949877,18
+wavlm_large,hear,Fundamental frequency,0.752028927939423,24
+wavlm_large,hear,Jitter and shimmer,0.689091661511495,26
+wavlm_large,hear,Loudness and energy,0.706841029481821,14
+wavlm_large,hear,MFCC,0.4339955607839931,42
+wavlm_large,hear,Modulation and tremor,0.665683095170035,8
+wavlm_large,hear,Nonlinear pitch and loudness dynamics,0.6457055547686756,11
+wavlm_large,hear,Phonation stability,0.5564585925995995,9
+wavlm_large,hear,Recording quality,0.4946153846153846,5
+wavlm_large,hear,Spectral characteristics,0.6729174954987807,46
+wavlm_large,hear,Voice quality and periodicity,0.5392104040872321,6
+whisper_large_v3,whisper_medium,Band-specific noise,0.7589600672085062,5
+whisper_large_v3,whisper_medium,Cepstral prominence,0.7040959040959042,1
+whisper_large_v3,whisper_medium,Dynamic MFCC,0.7999588178787324,78
+whisper_large_v3,whisper_medium,Formants and resonance,0.7734609251732543,18
+whisper_large_v3,whisper_medium,Fundamental frequency,0.7516699838188501,24
+whisper_large_v3,whisper_medium,Jitter and shimmer,0.719972156766759,26
+whisper_large_v3,whisper_medium,Loudness and energy,0.6864107705812426,14
+whisper_large_v3,whisper_medium,MFCC,0.4645533155046093,42
+whisper_large_v3,whisper_medium,Modulation and tremor,0.6699331627540943,8
+whisper_large_v3,whisper_medium,Nonlinear pitch and loudness dynamics,0.6883641488562778,11
+whisper_large_v3,whisper_medium,Phonation stability,0.6571269983750959,9
+whisper_large_v3,whisper_medium,Recording quality,0.5715384615384614,5
+whisper_large_v3,whisper_medium,Spectral characteristics,0.6891053193736192,46
+whisper_large_v3,whisper_medium,Voice quality and periodicity,0.6225075784597469,6
+whisper_large_v3,whisper_small,Band-specific noise,0.7329040988587489,5
+whisper_large_v3,whisper_small,Cepstral prominence,0.7369950785330345,1
+whisper_large_v3,whisper_small,Dynamic MFCC,0.807832515382569,78
+whisper_large_v3,whisper_small,Formants and resonance,0.7768073419899906,18
+whisper_large_v3,whisper_small,Fundamental frequency,0.7661385557763742,24
+whisper_large_v3,whisper_small,Jitter and shimmer,0.7111774887269561,26
+whisper_large_v3,whisper_small,Loudness and energy,0.7075311181856083,14
+whisper_large_v3,whisper_small,MFCC,0.4725543426076151,42
+whisper_large_v3,whisper_small,Modulation and tremor,0.6947199181028686,8
+whisper_large_v3,whisper_small,Nonlinear pitch and loudness dynamics,0.6886511578548871,11
+whisper_large_v3,whisper_small,Phonation stability,0.6586338910539825,9
+whisper_large_v3,whisper_small,Recording quality,0.5798773299534336,5
+whisper_large_v3,whisper_small,Spectral characteristics,0.706217699481118,46
+whisper_large_v3,whisper_small,Voice quality and periodicity,0.6083019163936632,6
+whisper_large_v3,hear,Band-specific noise,0.7667907183188155,5
+whisper_large_v3,hear,Cepstral prominence,0.5919645257798396,1
+whisper_large_v3,hear,Dynamic MFCC,0.8006210099668758,78
+whisper_large_v3,hear,Formants and resonance,0.7333456300731797,18
+whisper_large_v3,hear,Fundamental frequency,0.7697006626610889,24
+whisper_large_v3,hear,Jitter and shimmer,0.7392087128326736,26
+whisper_large_v3,hear,Loudness and energy,0.5643936437315433,14
+whisper_large_v3,hear,MFCC,0.4346687685728782,42
+whisper_large_v3,hear,Modulation and tremor,0.7122067425148362,8
+whisper_large_v3,hear,Nonlinear pitch and loudness dynamics,0.703009663196122,11
+whisper_large_v3,hear,Phonation stability,0.586143482785674,9
+whisper_large_v3,hear,Recording quality,0.5453846153846154,5
+whisper_large_v3,hear,Spectral characteristics,0.6575787409501261,46
+whisper_large_v3,hear,Voice quality and periodicity,0.5856805303598969,6
+whisper_medium,whisper_small,Band-specific noise,0.780515639470618,5
+whisper_medium,whisper_small,Cepstral prominence,0.7609357451618378,1
+whisper_medium,whisper_small,Dynamic MFCC,0.8174792274593587,78
+whisper_medium,whisper_small,Formants and resonance,0.8245034378215506,18
+whisper_medium,whisper_small,Fundamental frequency,0.7841244132720542,24
+whisper_medium,whisper_small,Jitter and shimmer,0.7655182378926673,26
+whisper_medium,whisper_small,Loudness and energy,0.7309783837561616,14
+whisper_medium,whisper_small,MFCC,0.6402707543879538,42
+whisper_medium,whisper_small,Modulation and tremor,0.7361490019000263,8
+whisper_medium,whisper_small,Nonlinear pitch and loudness dynamics,0.7545258190222274,11
+whisper_medium,whisper_small,Phonation stability,0.7432742718130847,9
+whisper_medium,whisper_small,Recording quality,0.5936875289995535,5
+whisper_medium,whisper_small,Spectral characteristics,0.7837381810365069,46
+whisper_medium,whisper_small,Voice quality and periodicity,0.6479521659417187,6
+whisper_medium,hear,Band-specific noise,0.6681586241559951,5
+whisper_medium,hear,Cepstral prominence,0.5444223866833134,1
+whisper_medium,hear,Dynamic MFCC,0.7431721374102545,78
+whisper_medium,hear,Formants and resonance,0.7689941731418141,18
+whisper_medium,hear,Fundamental frequency,0.7277893198753689,24
+whisper_medium,hear,Jitter and shimmer,0.689564492902397,26
+whisper_medium,hear,Loudness and energy,0.5748329563778576,14
+whisper_medium,hear,MFCC,0.4819939334018482,42
+whisper_medium,hear,Modulation and tremor,0.6123058146502802,8
+whisper_medium,hear,Nonlinear pitch and loudness dynamics,0.6204588088280585,11
+whisper_medium,hear,Phonation stability,0.5711314053779809,9
+whisper_medium,hear,Recording quality,0.5425141350559921,5
+whisper_medium,hear,Spectral characteristics,0.6640290469438112,46
+whisper_medium,hear,Voice quality and periodicity,0.5122806399910667,6
+whisper_small,hear,Band-specific noise,0.6356600021733114,5
+whisper_small,hear,Cepstral prominence,0.5672919916100987,1
+whisper_small,hear,Dynamic MFCC,0.7473501537673624,78
+whisper_small,hear,Formants and resonance,0.757011157980608,18
+whisper_small,hear,Fundamental frequency,0.7183151103505252,24
+whisper_small,hear,Jitter and shimmer,0.6833530519168647,26
+whisper_small,hear,Loudness and energy,0.5760892216752187,14
+whisper_small,hear,MFCC,0.4820287328658714,42
+whisper_small,hear,Modulation and tremor,0.6205411038533613,8
+whisper_small,hear,Nonlinear pitch and loudness dynamics,0.6404429766801767,11
+whisper_small,hear,Phonation stability,0.5871175388679195,9
+whisper_small,hear,Recording quality,0.4276923076923076,5
+whisper_small,hear,Spectral characteristics,0.649452918973467,46
+whisper_small,hear,Voice quality and periodicity,0.5488916842720549,6

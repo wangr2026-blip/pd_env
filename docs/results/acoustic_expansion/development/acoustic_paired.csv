@@ -1,0 +1,82 @@
+arm,reference,stratum,delta_auroc,low,high,above_chance_auroc_retention
+Original same-span acoustics (boosted),Original same-span acoustics,All validation,-0.0066143471416151,-0.0359851269510136,0.0226329444683958,0.9783702793038536
+Expanded conventional acoustics,Original same-span acoustics,All validation,0.0355623957329824,0.0090401546568786,0.062131718738469,1.116293365092781
+Expanded conventional acoustics (boosted),Original same-span acoustics,All validation,0.0445029253506896,0.0084339973933651,0.0814625731081015,1.145529985785086
+eGeMAPS,Original same-span acoustics,All validation,-0.0504828590897341,-0.0768204328247436,-0.022814736741664,0.8349149026086291
+eGeMAPS (boosted),Original same-span acoustics,All validation,-0.0207006743579502,-0.0517558207694076,0.0084063040052764,0.9323062737715624
+ComParE,Original same-span acoustics,All validation,-0.0021499565309335,-0.0391403892322304,0.0320336594209713,0.9929693803065812
+ComParE (boosted),Original same-span acoustics,All validation,-0.0053220235437863,-0.0427942940093521,0.0334116441550429,0.9825963348572744
+Expanded conventional + ComParE,Original same-span acoustics,All validation,0.0108320214290751,-0.0268699128277171,0.0422981429675182,1.03542202927504
+Band-specific noise,Original same-span acoustics,All validation,-0.2033471181183768,-0.2599854342815888,-0.1431236000431714,0.3350301586691768
+Cepstral prominence,Original same-span acoustics,All validation,-0.3028442867548579,-0.3684483240518958,-0.2378438194704253,0.0096622997425947
+Dynamic MFCC,Original same-span acoustics,All validation,-0.1047839469912357,-0.159893280632411,-0.0484068931837546,0.6573437319912404
+Formants and resonance,Original same-span acoustics,All validation,-0.1592847576305833,-0.208581355685581,-0.111337726857217,0.4791194436974146
+Fundamental frequency,Original same-span acoustics,All validation,-0.1584036279047909,-0.216209766693093,-0.1103351675047589,0.482000845211111
+Jitter and shimmer,Original same-span acoustics,All validation,-0.1068751615404497,-0.1519368774736759,-0.0634782070199128,0.650505205732068
+Loudness and energy,Original same-span acoustics,All validation,-0.1327921238750909,-0.1863206981621799,-0.080461188285973,0.5657535825425489
+MFCC,Original same-span acoustics,All validation,-0.0894875349514792,-0.1268493901003963,-0.0543035323212161,0.7073648622690074
+Modulation and tremor,Original same-span acoustics,All validation,-0.1082144787236542,-0.1686139227352035,-0.0551249195676964,0.6461254754312499
+Nonlinear pitch and loudness dynamics,Original same-span acoustics,All validation,-0.1583213891303837,-0.2135662809826971,-0.0977491927000859,0.4822697760190556
+Phonation stability,Original same-span acoustics,All validation,-0.1949176437416292,-0.25683574808466,-0.1403747081875991,0.3625955664835377
+Recording quality,Original same-span acoustics,All validation,-0.176437416292676,-0.2365523635739962,-0.123390355014121,0.4230281608974605
+Spectral characteristics,Original same-span acoustics,All validation,-0.0310275147442374,-0.0657201621654119,-0.000329052322976,0.898536248031042
+Voice quality and periodicity,Original same-span acoustics,All validation,-0.2168518997156887,-0.2657617032958844,-0.1675034658540007,0.2908678781359255
+Pitch + perturbation + harmonicity,Original same-span acoustics,All validation,-0.0790549589980967,-0.1234290474089353,-0.0400005881297545,0.7414806561911713
+Spectral + cepstral + formants,Original same-span acoustics,All validation,0.0147677342042811,-0.0074668766300671,0.0427018370369857,1.0482922893695494
+Temporal + stability,Original same-span acoustics,All validation,-0.0684931506849314,-0.1240376566802743,-0.0226423554496425,0.7760190556686775
+Background metadata,Original same-span acoustics,All validation,0.1281632557155948,0.0837648469023837,0.1678975911202307,1.4191094548388337
+Acoustic availability only,Original same-span acoustics,All validation,-0.2707770389341855,-0.3149240799479186,-0.2264807855532132,0.1145261054977141
+Original same-span acoustics (boosted),Original same-span acoustics,Age/sex matched,0.0095663265306122,-0.0660662598435007,0.0871644176136363,1.115384615384616
+Expanded conventional acoustics,Original same-span acoustics,Age/sex matched,0.0338010204081633,-0.0293910202501784,0.1037962490944702,1.407692307692309
+Expanded conventional acoustics (boosted),Original same-span acoustics,Age/sex matched,0.0609056122448979,-0.0331060606060606,0.1496711472399599,1.734615384615385
+eGeMAPS,Original same-span acoustics,Age/sex matched,0.0070153061224489,-0.0630088827510955,0.0788079395933013,1.084615384615384
+eGeMAPS (boosted),Original same-span acoustics,Age/sex matched,-0.0322066326530612,-0.1213085772586546,0.0511930643101387,0.6115384615384616
+ComParE,Original same-span acoustics,Age/sex matched,0.0580357142857143,-0.0497842261904762,0.1558232295142751,1.7
+ComParE (boosted),Original same-span acoustics,Age/sex matched,0.03125,-0.0716555023184902,0.1393232028388277,1.376923076923077
+Expanded conventional + ComParE,Original same-span acoustics,Age/sex matched,0.0768494897959183,-0.0116224064453915,0.1635946978308882,1.926923076923076
+Band-specific noise,Original same-span acoustics,Age/sex matched,-0.0465561224489796,-0.1920866675355999,0.0831300993005501,0.4384615384615377
+Cepstral prominence,Original same-span acoustics,Age/sex matched,-0.2222576530612245,-0.3645314495530012,-0.0750833648283282,-1.6807692307692306
+Dynamic MFCC,Original same-span acoustics,Age/sex matched,-0.0251913265306121,-0.1602870974660661,0.1003774817136886,0.696153846153847
+Formants and resonance,Original same-span acoustics,Age/sex matched,-0.1090561224489796,-0.2195005054904034,0.0049171914859692,-0.3153846153846152
+Fundamental frequency,Original same-span acoustics,Age/sex matched,-0.0051020408163265,-0.1225107818246916,0.1089649096703967,0.9384615384615378
+Jitter and shimmer,Original same-span acoustics,Age/sex matched,-0.0631377551020409,-0.1743401618493804,0.0529588016794251,0.2384615384615377
+Loudness and energy,Original same-span acoustics,Age/sex matched,-0.041454081632653,-0.1873408049151573,0.098459353146853,0.5
+MFCC,Original same-span acoustics,Age/sex matched,-0.0328443877551021,-0.1269123010610079,0.0686018157364894,0.6038461538461529
+Modulation and tremor,Original same-span acoustics,Age/sex matched,-0.022640306122449,-0.1583790542140151,0.1195564516129031,0.7269230769230761
+Nonlinear pitch and loudness dynamics,Original same-span acoustics,Age/sex matched,-0.0915178571428571,-0.2279154518950437,0.0562648874417342,-0.1038461538461536
+Phonation stability,Original same-span acoustics,Age/sex matched,-0.0907206632653061,-0.2398322451585998,0.0400749362244898,-0.0942307692307692
+Recording quality,Original same-span acoustics,Age/sex matched,-0.0202487244897958,-0.1681306526441994,0.1066850085136218,0.7557692307692314
+Spectral characteristics,Original same-span acoustics,Age/sex matched,0.0532525510204081,-0.0154784688995215,0.1267311827956989,1.642307692307692
+Voice quality and periodicity,Original same-span acoustics,Age/sex matched,-0.1119260204081633,-0.2304539057002111,0.0254829878574681,-0.35
+Pitch + perturbation + harmonicity,Original same-span acoustics,Age/sex matched,0.0226403061224489,-0.0784724316656055,0.1276276464312839,1.2730769230769226
+Spectral + cepstral + formants,Original same-span acoustics,Age/sex matched,0.0121173469387755,-0.0611202237132363,0.0864396225450081,1.1461538461538463
+Temporal + stability,Original same-span acoustics,Age/sex matched,-0.0478316326530612,-0.1798849458926931,0.0811777793778801,0.4230769230769232
+Background metadata,Original same-span acoustics,Age/sex matched,-0.0647321428571428,-0.1888784632380731,0.050802600434636,0.2192307692307702
+Acoustic availability only,Original same-span acoustics,Age/sex matched,-0.0918367346938776,-0.2117361973207101,0.0301183712121211,-0.1076923076923079
+Original same-span acoustics (boosted),Original same-span acoustics,Source voicing and clipping QC,-0.006492854092884,-0.0409403875410478,0.0258197846004419,0.978544156706508
+Expanded conventional acoustics,Original same-span acoustics,Source voicing and clipping QC,0.0354030090673901,0.0077587778290405,0.0646229096564372,1.11699037184595
+Expanded conventional acoustics (boosted),Original same-span acoustics,Source voicing and clipping QC,0.0469319066636526,0.0122305629190723,0.0834581958595494,1.1550879814077029
+eGeMAPS,Original same-span acoustics,Source voicing and clipping QC,-0.0531861452289452,-0.0838590008716197,-0.0227941146597561,0.8242446879150067
+eGeMAPS (boosted),Original same-span acoustics,Source voicing and clipping QC,-0.0215507497551049,-0.0533176272040516,0.0124378417973914,0.9287848605577694
+ComParE,Original same-span acoustics,Source voicing and clipping QC,-7.535227187083215e-05,-0.0384352698472231,0.0388434580981128,0.9997509960159368
+ComParE (boosted),Original same-span acoustics,Source voicing and clipping QC,-0.0041694923768617,-0.0411116905607263,0.0385321759657024,0.9862217795484732
+Expanded conventional + ComParE,Original same-span acoustics,Source voicing and clipping QC,0.0152211589179414,-0.0188935003326307,0.0509761916168796,1.0502988047808766
+Band-specific noise,Original same-span acoustics,Source voicing and clipping QC,-0.2017808253585512,-0.2553583794000129,-0.1460469458037181,0.3332088313413012
+Cepstral prominence,Original same-span acoustics,Source voicing and clipping QC,-0.3047497048702685,-0.3698278353339317,-0.2299997020699148,-0.0070551128818062
+Dynamic MFCC,Original same-span acoustics,Source voicing and clipping QC,-0.1031823776153516,-0.1564331956920699,-0.0450963973949921,0.6590305444887121
+Formants and resonance,Original same-span acoustics,Source voicing and clipping QC,-0.1655489413005801,-0.2194637252467214,-0.113118392399989,0.4529382470119522
+Fundamental frequency,Original same-span acoustics,Source voicing and clipping QC,-0.155414060733931,-0.2119340717077333,-0.1013827701092936,0.486429282868526
+Jitter and shimmer,Original same-span acoustics,Source voicing and clipping QC,-0.1084193605103859,-0.1545157022058212,-0.0591299320977448,0.6417247675962819
+Loudness and energy,Original same-span acoustics,Source voicing and clipping QC,-0.132356265541406,-0.188548562998131,-0.0778648660294005,0.562624501992032
+MFCC,Original same-span acoustics,Source voicing and clipping QC,-0.0938889307512621,-0.1327632200479885,-0.0566185241293732,0.6897410358565736
+Modulation and tremor,Original same-span acoustics,Source voicing and clipping QC,-0.0962122924672844,-0.1578938836246976,-0.0427993122431357,0.6820634130146085
+Nonlinear pitch and loudness dynamics,Original same-span acoustics,Source voicing and clipping QC,-0.1678974204405595,-0.2246541181621757,-0.1086161380134917,0.4451776228419655
+Phonation stability,Original same-span acoustics,Source voicing and clipping QC,-0.2079973877879084,-0.2838086873495836,-0.1395957537613866,0.3126660026560424
+Recording quality,Original same-span acoustics,Source voicing and clipping QC,-0.1879913596061587,-0.2509755730630733,-0.1270330741167434,0.3787765604249667
+Spectral characteristics,Original same-span acoustics,Source voicing and clipping QC,-0.0282947780875592,-0.0619003462811667,0.0035760685254219,0.906499003984064
+Voice quality and periodicity,Original same-span acoustics,Source voicing and clipping QC,-0.2167508100369225,-0.2678819283663258,-0.1605018430418337,0.2837400398406375
+Pitch + perturbation + harmonicity,Original same-span acoustics,Source voicing and clipping QC,-0.0827619119383115,-0.1218912796130379,-0.0393017234569761,0.726510624169987
+Spectral + cepstral + formants,Original same-span acoustics,Source voicing and clipping QC,0.0182729259287167,-0.0082149221118328,0.0457649042656947,1.0603834661354583
+Temporal + stability,Original same-span acoustics,Source voicing and clipping QC,-0.0731544972747594,-0.1271246798802298,-0.0231049649233851,0.7582586321381144
+Background metadata,Original same-span acoustics,Source voicing and clipping QC,0.1310941149875669,0.0930371743183193,0.1756662873328616,1.4332046812749009
+Acoustic availability only,Original same-span acoustics,Source voicing and clipping QC,-0.2906839474543489,-0.3316168086953091,-0.240702118367299,0.0394256308100933
