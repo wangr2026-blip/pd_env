@@ -1,0 +1,7 @@
+{
+  "manifest_sha256": "35e5a70030b4bc116a8f11854119f80c0d70f2d059171931269e8c065988c53b",
+  "extraction_signature": "92345277807ea65f037bdfc4d0e4f3546b648bc32fa016e377f52b99ec182671",
+  "participants": 4126,
+  "smoke": false,
+  "test_labels_read": false
+}

@@ -1,0 +1,85 @@
+stratum,pipeline,reference,metric,delta,ci_low,ci_high
+All validation,Whisper Large-v3 + acoustics,Whisper Large-v3,auroc,-0.00011748396343891354,-0.008102110832992207,0.007810010851568499
+All validation,Whisper Large-v3 + acoustics,Whisper Large-v3,average_precision,-0.013812175009884409,-0.03840721673764189,0.007713625707605508
+All validation,Whisper Large-v3 + acoustics,Whisper Large-v3,brier,0.00092334487209704,-0.0024439553697671998,0.004326448343396483
+All validation,WavLM Large + acoustics,WavLM Large,auroc,0.0038299772081109573,-0.008712238140004793,0.01646637994404185
+All validation,WavLM Large + acoustics,WavLM Large,average_precision,0.016820213792314576,-0.008367110544179254,0.04660755036135546
+All validation,WavLM Large + acoustics,WavLM Large,brier,-0.0016429097237379564,-0.0052562228500510205,0.001908280551482115
+All validation,HeAR + acoustics,HeAR,auroc,0.004299913061867056,-0.0083341894162306,0.017930489204156783
+All validation,HeAR + acoustics,HeAR,average_precision,-0.004618078031787709,-0.03930638394813663,0.029500666845039845
+All validation,HeAR + acoustics,HeAR,brier,-6.729033899040282e-05,-0.005665079998715628,0.0054953053125686244
+All validation,AST + acoustics,AST,auroc,0.010902511807138415,0.0002808570190935535,0.020734943446636997
+All validation,AST + acoustics,AST,average_precision,0.02075392767449591,-0.008460667400836173,0.04512543300257079
+All validation,AST + acoustics,AST,brier,-0.00341672027805906,-0.007655026781787962,0.000854148982035492
+All validation,Acoustics (full) + demographics and device,Demographics and device,auroc,0.004182429098428031,-0.0027776149616575065,0.011064137531210364
+All validation,Acoustics (full) + demographics and device,Demographics and device,average_precision,0.011349828980955046,-0.024977093349388132,0.041461549668374176
+All validation,Acoustics (full) + demographics and device,Demographics and device,brier,-0.0016019941091649365,-0.005886998688783864,0.002793243554354078
+All validation,Acoustics (matched_2s) + demographics and device,Demographics and device,auroc,0.005392513921849695,1.4170982601091662e-05,0.011465850420330886
+All validation,Acoustics (matched_2s) + demographics and device,Demographics and device,average_precision,0.014345939798856455,-0.01288346522442162,0.04473840328533156
+All validation,Acoustics (matched_2s) + demographics and device,Demographics and device,brier,-0.003208727121877697,-0.007294088346969275,0.000709086793133992
+All validation,Whisper Large-v3 + demographics and device,Demographics and device,auroc,0.011008247374233338,0.001055185954496283,0.020886858441251155
+All validation,Whisper Large-v3 + demographics and device,Demographics and device,average_precision,0.05611702556676923,0.016168614025368264,0.09540890631152463
+All validation,Whisper Large-v3 + demographics and device,Demographics and device,brier,-0.007085932852880922,-0.013610335914721657,-0.0004527797825541666
+All validation,WavLM Large + demographics and device,Demographics and device,auroc,0.005145797598627766,-0.004425558891330177,0.015228815958042315
+All validation,WavLM Large + demographics and device,Demographics and device,average_precision,0.04143352082462104,-0.007818570842296653,0.08586581538109418
+All validation,WavLM Large + demographics and device,Demographics and device,brier,-0.0056522203281728495,-0.01302543996494163,0.000831341817571683
+All validation,HeAR + demographics and device,Demographics and device,auroc,0.0014450527502994914,-0.007348254147127386,0.010438703748604915
+All validation,HeAR + demographics and device,Demographics and device,average_precision,0.018583644938821475,-0.01809706484354353,0.055375569069758365
+All validation,HeAR + demographics and device,Demographics and device,brier,-0.000785898471610591,-0.006361503649802078,0.004880311028464336
+All validation,AST + demographics and device,Demographics and device,auroc,0.0063206372330176785,-0.0019141296953999268,0.014681450141393364
+All validation,AST + demographics and device,Demographics and device,average_precision,0.04153774371035546,0.0012528981361139562,0.08219419362343572
+All validation,AST + demographics and device,Demographics and device,brier,-0.004193957299446147,-0.009761150718910845,0.0015383793732730176
+All validation,Whisper Large-v3 + acoustics + demographics and device,Demographics and device,auroc,0.011442938038957573,0.0010952554350402294,0.02175052052400565
+All validation,Whisper Large-v3 + acoustics + demographics and device,Demographics and device,average_precision,0.05457039927696694,0.01171398203338844,0.09884932711480017
+All validation,Whisper Large-v3 + acoustics + demographics and device,Demographics and device,brier,-0.007409162706602107,-0.014375292404247092,-0.00048446874599367335
+All validation,WavLM Large + acoustics + demographics and device,Demographics and device,auroc,0.007154773373434509,-0.0029276798374011674,0.017405551386500722
+All validation,WavLM Large + acoustics + demographics and device,Demographics and device,average_precision,0.05405283049322107,0.0007750044543953577,0.09897260012705182
+All validation,WavLM Large + acoustics + demographics and device,Demographics and device,brier,-0.007171493248660232,-0.01458546712867577,0.00013715290741914937
+All validation,HeAR + acoustics + demographics and device,Demographics and device,auroc,0.0037359900373599153,-0.005788355335962741,0.01419198405182776
+All validation,HeAR + acoustics + demographics and device,Demographics and device,average_precision,0.028850977842804326,-0.006949018962538228,0.07081452808452302
+All validation,HeAR + acoustics + demographics and device,Demographics and device,brier,-0.002848668338224572,-0.00945671040993333,0.0029190925763983686
+All validation,AST + acoustics + demographics and device,Demographics and device,auroc,0.010397330764350565,0.0019052183895002823,0.0199966524518411
+All validation,AST + acoustics + demographics and device,Demographics and device,average_precision,0.05527992506225854,0.013096460847819786,0.09670409481863673
+All validation,AST + acoustics + demographics and device,Demographics and device,brier,-0.006586492960047596,-0.012403522958769488,-0.00048699982775604855
+Age/sex matched validation,Whisper Large-v3 + acoustics,Whisper Large-v3,auroc,0.00956632653061229,-0.01600575631595783,0.03800649551500144
+Age/sex matched validation,Whisper Large-v3 + acoustics,Whisper Large-v3,average_precision,-0.0006782837993404289,-0.030795300621980135,0.027875900816419764
+Age/sex matched validation,Whisper Large-v3 + acoustics,Whisper Large-v3,brier,0.0002771908712573268,-0.012447297398995359,0.01376499995982432
+Age/sex matched validation,WavLM Large + acoustics,WavLM Large,auroc,0.03125,-0.000808843957400809,0.06255180840664715
+Age/sex matched validation,WavLM Large + acoustics,WavLM Large,average_precision,0.030228927500546177,-0.004246697693122711,0.07071718666313002
+Age/sex matched validation,WavLM Large + acoustics,WavLM Large,brier,-0.011295037547547404,-0.02602327297435047,0.0025150000305803706
+Age/sex matched validation,HeAR + acoustics,HeAR,auroc,0.022321428571428603,-0.016216796703778378,0.06064516129032249
+Age/sex matched validation,HeAR + acoustics,HeAR,average_precision,0.018646515128595054,-0.03421199659505259,0.06782583989884954
+Age/sex matched validation,HeAR + acoustics,HeAR,brier,-0.005937625073749009,-0.02609787528855748,0.013166319522401248
+Age/sex matched validation,AST + acoustics,AST,auroc,0.0022321428571426827,-0.04006008359456643,0.0469985337243402
+Age/sex matched validation,AST + acoustics,AST,average_precision,-0.018640814113975335,-0.05825237867368787,0.016313955256303556
+Age/sex matched validation,AST + acoustics,AST,brier,0.00336690757556507,-0.015187349583250983,0.021572897415063717
+Age/sex matched validation,Acoustics (full) + demographics and device,Demographics and device,auroc,0.049107142857142905,-0.02023564028385631,0.12258425616389533
+Age/sex matched validation,Acoustics (full) + demographics and device,Demographics and device,average_precision,0.043379748668191165,-0.01940795903043884,0.09358925838969248
+Age/sex matched validation,Acoustics (full) + demographics and device,Demographics and device,brier,-0.0021340929295311506,-0.025564468732142395,0.021169629954120108
+Age/sex matched validation,Acoustics (matched_2s) + demographics and device,Demographics and device,auroc,0.0691964285714286,0.007878574003800888,0.13267366562009417
+Age/sex matched validation,Acoustics (matched_2s) + demographics and device,Demographics and device,average_precision,0.052612889258262796,0.0011452955123290765,0.10864343190390471
+Age/sex matched validation,Acoustics (matched_2s) + demographics and device,Demographics and device,brier,-0.015296689357895021,-0.033536104730202194,0.0031461541347993787
+Age/sex matched validation,Whisper Large-v3 + demographics and device,Demographics and device,auroc,0.1361607142857144,0.03572144342237901,0.23471335955710954
+Age/sex matched validation,Whisper Large-v3 + demographics and device,Demographics and device,average_precision,0.1550952759327482,0.06435522115431984,0.22793037386679035
+Age/sex matched validation,Whisper Large-v3 + demographics and device,Demographics and device,brier,-0.025710150796825176,-0.062462954554043396,0.01172160618373832
+Age/sex matched validation,WavLM Large + demographics and device,Demographics and device,auroc,0.11894132653061229,0.01774785902503292,0.21226759329188427
+Age/sex matched validation,WavLM Large + demographics and device,Demographics and device,average_precision,0.1471931563828185,0.05063248743397203,0.2225335405035975
+Age/sex matched validation,WavLM Large + demographics and device,Demographics and device,brier,-0.016149793494349696,-0.051348791246147225,0.022218101575186715
+Age/sex matched validation,HeAR + demographics and device,Demographics and device,auroc,0.05676020408163274,-0.027381638773965333,0.14076465201465196
+Age/sex matched validation,HeAR + demographics and device,Demographics and device,average_precision,0.06863849388692833,-0.004931953442508085,0.1328980813368686
+Age/sex matched validation,HeAR + demographics and device,Demographics and device,brier,0.0019007752212817364,-0.02669080095490057,0.034872204899197096
+Age/sex matched validation,AST + demographics and device,Demographics and device,auroc,0.11288265306122458,0.029908968196953087,0.19838951517830816
+Age/sex matched validation,AST + demographics and device,Demographics and device,average_precision,0.12508105039348727,0.04031323674703006,0.18755017553726203
+Age/sex matched validation,AST + demographics and device,Demographics and device,brier,-0.021958754732030683,-0.04785474957428808,0.004210165840974133
+Age/sex matched validation,Whisper Large-v3 + acoustics + demographics and device,Demographics and device,auroc,0.15943877551020413,0.05898742785589893,0.2587905472017029
+Age/sex matched validation,Whisper Large-v3 + acoustics + demographics and device,Demographics and device,average_precision,0.1661174810834931,0.0739358514910517,0.23893068646908122
+Age/sex matched validation,Whisper Large-v3 + acoustics + demographics and device,Demographics and device,brier,-0.03302897466158247,-0.06945498201180016,0.0062720371820740315
+Age/sex matched validation,WavLM Large + acoustics + demographics and device,Demographics and device,auroc,0.15114795918367352,0.05113410221619172,0.24741330810147302
+Age/sex matched validation,WavLM Large + acoustics + demographics and device,Demographics and device,average_precision,0.17784748264313543,0.08021239772536198,0.25394032629038843
+Age/sex matched validation,WavLM Large + acoustics + demographics and device,Demographics and device,brier,-0.027436623101935842,-0.06278225083072457,0.01097142571117941
+Age/sex matched validation,HeAR + acoustics + demographics and device,Demographics and device,auroc,0.10235969387755106,0.01446935631312062,0.19503483495670995
+Age/sex matched validation,HeAR + acoustics + demographics and device,Demographics and device,average_precision,0.10642907816084823,0.03296316406009386,0.17984707479313922
+Age/sex matched validation,HeAR + acoustics + demographics and device,Demographics and device,brier,-0.011759539849946876,-0.041926522873510216,0.019990109163304924
+Age/sex matched validation,AST + acoustics + demographics and device,Demographics and device,auroc,0.1294642857142858,0.044535227776803486,0.21281917735042735
+Age/sex matched validation,AST + acoustics + demographics and device,Demographics and device,average_precision,0.1382998341494116,0.05146881618712055,0.2021822588933297
+Age/sex matched validation,AST + acoustics + demographics and device,Demographics and device,brier,-0.025785500070202916,-0.052189414908178085,0.0034820494171973657

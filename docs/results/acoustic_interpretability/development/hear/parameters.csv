@@ -1,0 +1,4 @@
+checkpoint,selected_epoch,encoder_parameters,trainable_encoder_parameters,embedding_width
+Pretrained HeAR,0,303199744,0,512
+Full-tuned HeAR,13,303199744,303199744,512
+LoRA HeAR,18,303986176,786432,512

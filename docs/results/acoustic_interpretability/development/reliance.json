@@ -1,0 +1,67 @@
+{
+  "status": "complete",
+  "representation": "HeAR",
+  "family": "Harmonicity",
+  "training_oof_family_r2": 0.8886281606551457,
+  "rank": 2,
+  "targets": [
+    "praat__hnr_db",
+    "egemaps__HNRdBACF_sma3nz_amean"
+  ],
+  "paired_sensitivity": [
+    {
+      "stratum": "All validation",
+      "pipeline": "Acoustic removal",
+      "reference": "Fixed classifier",
+      "metric": "auroc",
+      "delta": -0.02160530087643031,
+      "ci_low": -0.03649303786477407,
+      "ci_high": -0.00919793116736834
+    },
+    {
+      "stratum": "All validation",
+      "pipeline": "Acoustic removal",
+      "reference": "Fixed classifier",
+      "metric": "average_precision",
+      "delta": -0.030996735270113596,
+      "ci_low": -0.06305558945753624,
+      "ci_high": -0.005130348927628537
+    },
+    {
+      "stratum": "All validation",
+      "pipeline": "Acoustic removal",
+      "reference": "Fixed classifier",
+      "metric": "brier",
+      "delta": 0.007321972498005425,
+      "ci_low": 0.0031050444291008854,
+      "ci_high": 0.012736522180151562
+    },
+    {
+      "stratum": "Age/sex matched validation",
+      "pipeline": "Acoustic removal",
+      "reference": "Fixed classifier",
+      "metric": "auroc",
+      "delta": 0.01753826530612257,
+      "ci_low": -0.023057243364246815,
+      "ci_high": 0.05501422644577133
+    },
+    {
+      "stratum": "Age/sex matched validation",
+      "pipeline": "Acoustic removal",
+      "reference": "Fixed classifier",
+      "metric": "average_precision",
+      "delta": -0.0027953296590192966,
+      "ci_low": -0.05676859323206729,
+      "ci_high": 0.037522727589601186
+    },
+    {
+      "stratum": "Age/sex matched validation",
+      "pipeline": "Acoustic removal",
+      "reference": "Fixed classifier",
+      "metric": "brier",
+      "delta": -0.005892963231879489,
+      "ci_low": -0.021432864077636515,
+      "ci_high": 0.011805525516504356
+    }
+  ]
+}

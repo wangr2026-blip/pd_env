@@ -44,3 +44,13 @@ its executed outputs remain in private HPC storage. It is a separate workflow.
 
 The 100 real training recordings are prepared outside Git; see
 [the sample handoff](../samples/mpower_100/README.md).
+
+## Acoustic interpretability
+
+- [Acoustic recovery and PD prediction](03_Acoustic_Probing.ipynb) shows same-span target coverage,
+  held-out probe scores with controls, paired diagnostic comparisons, and the acoustic-removal analysis.
+- [HeAR representation changes](04_HeAR_Representation_Changes.ipynb) compares pretrained, full-tuned,
+  and LoRA checkpoints with CKA and identical probes on the original initial visits.
+
+See [the execution and interpretation notes](../docs/ACOUSTIC_INTERPRETABILITY.md) for the split,
+target validity rules, and notebook regeneration commands.
