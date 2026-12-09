@@ -226,6 +226,12 @@ class ProtocolEncoder(FrozenEncoder):
             native=self.feature([waveform],**feature_options);inputs={'input_values':native.input_values}
             layers=self.model.encoder.layer
         middle=max(1,len(layers)//2)
+        numbered = [tap for tap in taps if tap.startswith('block_') and tap != 'block_middle']
+        for tap in numbered:
+            number = int(tap.removeprefix('block_'))
+            if not 1 <= number <= len(layers):
+                raise ValueError(f'Unknown encoder block {tap}')
+            handles.append(layers[number - 1].register_forward_hook(capture(tap)))
         if 'block_middle' in taps:handles.append(layers[middle-1].register_forward_hook(capture('block_middle')))
         try:
             with torch.inference_mode():

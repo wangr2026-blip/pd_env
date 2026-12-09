@@ -1,0 +1,17 @@
+seed: 20261112
+protocol_run: protocol_experiments/20261114T074847Z
+prior_acoustic_run: acoustic_interpretability_20261209
+hear_run: hear_protocol/20261116T011601Z
+shards: 12
+bootstrap_replicates: 500
+models:
+  - ast_audioset
+  - hubert_large
+  - wav2vec2_base_960h
+  - wav2vec2_large_robust
+  - wavlm_base_plus
+  - wavlm_large
+  - whisper_large_v3
+  - whisper_medium
+  - whisper_small
+  - hear
