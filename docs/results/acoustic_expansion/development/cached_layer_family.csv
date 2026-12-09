@@ -1,0 +1,721 @@
+layer,family,stratum,r2,spearman,model
+native_pooler,Band-specific noise,Age/sex matched,0.3244558699930913,0.5941339731216431,ast_audioset
+native_pooler,Band-specific noise,All validation,0.3898813152513196,0.6140363216400146,ast_audioset
+native_pooler,Cepstral prominence,Age/sex matched,0.7986235392620082,0.8957186341285706,ast_audioset
+native_pooler,Cepstral prominence,All validation,0.8301307904257689,0.9189407825469972,ast_audioset
+native_pooler,Dynamic MFCC,Age/sex matched,0.4162004578735347,0.6797929406166077,ast_audioset
+native_pooler,Dynamic MFCC,All validation,0.4932638744111643,0.7298365533351898,ast_audioset
+native_pooler,Formants and resonance,Age/sex matched,0.1030676911149036,0.398648664355278,ast_audioset
+native_pooler,Formants and resonance,All validation,0.1940508330106719,0.5061696469783783,ast_audioset
+native_pooler,Fundamental frequency,Age/sex matched,0.103109130429515,0.3536235094070434,ast_audioset
+native_pooler,Fundamental frequency,All validation,0.1646539193117618,0.4076583385467529,ast_audioset
+native_pooler,Jitter and shimmer,Age/sex matched,0.0860471056306022,0.3832516372203827,ast_audioset
+native_pooler,Jitter and shimmer,All validation,0.1364031235071981,0.373424544930458,ast_audioset
+native_pooler,Loudness and energy,Age/sex matched,0.392909185516453,0.6423147618770599,ast_audioset
+native_pooler,Loudness and energy,All validation,0.4207776260408241,0.6704913377761841,ast_audioset
+native_pooler,MFCC,Age/sex matched,0.1564206786616909,0.4252998232841491,ast_audioset
+native_pooler,MFCC,All validation,0.1870315783886753,0.4502827674150467,ast_audioset
+native_pooler,Modulation and tremor,Age/sex matched,0.1243500526129606,0.4173597693443298,ast_audioset
+native_pooler,Modulation and tremor,All validation,0.1722263367638914,0.4562869668006897,ast_audioset
+native_pooler,Nonlinear pitch and loudness dynamics,Age/sex matched,0.324123983926735,0.559520959854126,ast_audioset
+native_pooler,Nonlinear pitch and loudness dynamics,All validation,0.2601883711271913,0.5553488731384277,ast_audioset
+native_pooler,Phonation stability,Age/sex matched,0.4383654206457861,0.5941334962844849,ast_audioset
+native_pooler,Phonation stability,All validation,0.4227787692820057,0.562334418296814,ast_audioset
+native_pooler,Recording quality,Age/sex matched,0.6942778896867583,0.7241135239601135,ast_audioset
+native_pooler,Recording quality,All validation,0.3878205977714045,0.5753846168518066,ast_audioset
+native_pooler,Spectral characteristics,Age/sex matched,0.2577863239021425,0.5471261441707611,ast_audioset
+native_pooler,Spectral characteristics,All validation,0.3225396862625266,0.5686185359954834,ast_audioset
+native_pooler,Temporal dynamics,Age/sex matched,0.1583515259351424,0.5350095629692078,ast_audioset
+native_pooler,Temporal dynamics,All validation,0.2491823915682419,0.5916255116462708,ast_audioset
+native_pooler,Voice quality and periodicity,Age/sex matched,0.3117730656137532,0.5731284320354462,ast_audioset
+native_pooler,Voice quality and periodicity,All validation,0.3383017917374715,0.5707796514034271,ast_audioset
+patches,Band-specific noise,Age/sex matched,0.3805382489079878,0.6095356941223145,ast_audioset
+patches,Band-specific noise,All validation,0.4720546398010139,0.6748421788215637,ast_audioset
+patches,Cepstral prominence,Age/sex matched,0.8164664739895586,0.9015104174613952,ast_audioset
+patches,Cepstral prominence,All validation,0.8632393521013358,0.932327389717102,ast_audioset
+patches,Dynamic MFCC,Age/sex matched,0.4240251218929724,0.7118427157402039,ast_audioset
+patches,Dynamic MFCC,All validation,0.550180703993858,0.7625653445720673,ast_audioset
+patches,Formants and resonance,Age/sex matched,0.1430429480620852,0.4364087581634521,ast_audioset
+patches,Formants and resonance,All validation,0.2197438522871985,0.5114973783493042,ast_audioset
+patches,Fundamental frequency,Age/sex matched,0.1167592836479886,0.3955479264259338,ast_audioset
+patches,Fundamental frequency,All validation,0.1523048181547468,0.4203537106513977,ast_audioset
+patches,Jitter and shimmer,Age/sex matched,0.0747787217802391,0.395915225148201,ast_audioset
+patches,Jitter and shimmer,All validation,0.1330329272199498,0.389818787574768,ast_audioset
+patches,Loudness and energy,Age/sex matched,0.4032930499393957,0.6925120949745178,ast_audioset
+patches,Loudness and energy,All validation,0.420505868691208,0.6933799982070923,ast_audioset
+patches,MFCC,Age/sex matched,0.1854634334521715,0.4581672847270965,ast_audioset
+patches,MFCC,All validation,0.2229537895190205,0.4839134812355041,ast_audioset
+patches,Modulation and tremor,Age/sex matched,0.1753527469008334,0.507473811507225,ast_audioset
+patches,Modulation and tremor,All validation,0.1993393057197416,0.4981433302164078,ast_audioset
+patches,Nonlinear pitch and loudness dynamics,Age/sex matched,0.3023640155637637,0.581506609916687,ast_audioset
+patches,Nonlinear pitch and loudness dynamics,All validation,0.2176640263552902,0.5760576128959656,ast_audioset
+patches,Phonation stability,Age/sex matched,0.4334167898635401,0.6466284990310669,ast_audioset
+patches,Phonation stability,All validation,0.4613259592389698,0.5856512784957886,ast_audioset
+patches,Recording quality,Age/sex matched,0.7174894545598858,0.7333565950393677,ast_audioset
+patches,Recording quality,All validation,0.367504029318114,0.6123077273368835,ast_audioset
+patches,Spectral characteristics,Age/sex matched,0.2899597987489053,0.5790480971336365,ast_audioset
+patches,Spectral characteristics,All validation,0.3326431318679002,0.5895398259162903,ast_audioset
+patches,Temporal dynamics,Age/sex matched,0.1697755625329666,0.5339076817035675,ast_audioset
+patches,Temporal dynamics,All validation,0.2489166473542059,0.5961741805076599,ast_audioset
+patches,Voice quality and periodicity,Age/sex matched,0.3452258871815175,0.5985666513442993,ast_audioset
+patches,Voice quality and periodicity,All validation,0.3390874757255908,0.5781386196613312,ast_audioset
+mean,Band-specific noise,Age/sex matched,0.5999996268869912,0.7542118430137634,hear
+mean,Band-specific noise,All validation,0.643709283868568,0.820624828338623,hear
+mean,Cepstral prominence,Age/sex matched,0.7962325315494074,0.9085533618927002,hear
+mean,Cepstral prominence,All validation,0.8519977352198027,0.9310677647590636,hear
+mean,Dynamic MFCC,Age/sex matched,0.4675931157835946,0.7399758994579315,hear
+mean,Dynamic MFCC,All validation,0.5738816670299942,0.7956781387329102,hear
+mean,Formants and resonance,Age/sex matched,0.3990372900499406,0.6436302363872528,hear
+mean,Formants and resonance,All validation,0.3852199714218222,0.6650425791740417,hear
+mean,Fundamental frequency,Age/sex matched,0.0966710585178572,0.3484982848167419,hear
+mean,Fundamental frequency,All validation,0.1230098414695649,0.3068731427192688,hear
+mean,Jitter and shimmer,Age/sex matched,0.0717694782936922,0.415335550904274,hear
+mean,Jitter and shimmer,All validation,0.1114060409756123,0.3529159426689148,hear
+mean,Loudness and energy,Age/sex matched,0.3128579191258048,0.5587555766105652,hear
+mean,Loudness and energy,All validation,0.3067439270436259,0.5662794709205627,hear
+mean,MFCC,Age/sex matched,0.2255196112908473,0.5116642117500305,hear
+mean,MFCC,All validation,0.2442008715198088,0.5132828056812286,hear
+mean,Modulation and tremor,Age/sex matched,0.2086382687570569,0.4303638488054275,hear
+mean,Modulation and tremor,All validation,0.2137770125932493,0.4747881591320038,hear
+mean,Nonlinear pitch and loudness dynamics,Age/sex matched,0.3289147946965385,0.5288900136947632,hear
+mean,Nonlinear pitch and loudness dynamics,All validation,0.3277547967423534,0.6052193641662598,hear
+mean,Phonation stability,Age/sex matched,0.4502986613443389,0.5665409564971924,hear
+mean,Phonation stability,All validation,0.499139735642398,0.5748183727264404,hear
+mean,Recording quality,Age/sex matched,0.4906113334705452,0.699784517288208,hear
+mean,Recording quality,All validation,0.2062436148723,0.4361538887023926,hear
+mean,Spectral characteristics,Age/sex matched,0.2132671546810689,0.4884896129369735,hear
+mean,Spectral characteristics,All validation,0.2022304056819229,0.4672147780656814,hear
+mean,Temporal dynamics,Age/sex matched,0.1103489948092041,0.4379207044839859,hear
+mean,Temporal dynamics,All validation,0.1348737441771614,0.4638453722000122,hear
+mean,Voice quality and periodicity,Age/sex matched,0.2106483031809154,0.460886001586914,hear
+mean,Voice quality and periodicity,All validation,0.2221536539392782,0.4870467483997345,hear
+block_12,Band-specific noise,Age/sex matched,0.6733857292317149,0.7630802989006042,hubert_large
+block_12,Band-specific noise,All validation,0.6718285584785804,0.83177250623703,hubert_large
+block_12,Cepstral prominence,Age/sex matched,0.8019018107433862,0.9124640226364136,hubert_large
+block_12,Cepstral prominence,All validation,0.8440395966066183,0.9185141921043396,hubert_large
+block_12,Dynamic MFCC,Age/sex matched,0.32928993138663,0.6406106054782867,hubert_large
+block_12,Dynamic MFCC,All validation,0.4794456571279707,0.7156218588352203,hubert_large
+block_12,Formants and resonance,Age/sex matched,0.3903173979673358,0.6299245059490204,hubert_large
+block_12,Formants and resonance,All validation,0.426032617011481,0.6639728546142578,hubert_large
+block_12,Fundamental frequency,Age/sex matched,0.1417355498565583,0.392652153968811,hubert_large
+block_12,Fundamental frequency,All validation,0.1747657634317514,0.3706958591938019,hubert_large
+block_12,Jitter and shimmer,Age/sex matched,0.1001510632320096,0.4364771097898483,hubert_large
+block_12,Jitter and shimmer,All validation,0.1431994167730909,0.4081403911113739,hubert_large
+block_12,Loudness and energy,Age/sex matched,0.3910886325221219,0.6115590929985046,hubert_large
+block_12,Loudness and energy,All validation,0.3818919294998394,0.6030497848987579,hubert_large
+block_12,MFCC,Age/sex matched,0.255972700854357,0.5109509229660034,hubert_large
+block_12,MFCC,All validation,0.2711872511631121,0.535235732793808,hubert_large
+block_12,Modulation and tremor,Age/sex matched,0.0964454265668846,0.2962931394577026,hubert_large
+block_12,Modulation and tremor,All validation,0.1258154118256663,0.3959051817655563,hubert_large
+block_12,Nonlinear pitch and loudness dynamics,Age/sex matched,0.233268335971985,0.5299380421638489,hubert_large
+block_12,Nonlinear pitch and loudness dynamics,All validation,0.2677538948276785,0.5691496729850769,hubert_large
+block_12,Phonation stability,Age/sex matched,0.5209814425419697,0.665803074836731,hubert_large
+block_12,Phonation stability,All validation,0.5352204429110717,0.6017322540283203,hubert_large
+block_12,Recording quality,Age/sex matched,0.6261421750529148,0.7034449577331543,hubert_large
+block_12,Recording quality,All validation,0.5196894399779274,0.7138462066650391,hubert_large
+block_12,Spectral characteristics,Age/sex matched,0.2825941118429664,0.5602817237377167,hubert_large
+block_12,Spectral characteristics,All validation,0.3212078982422161,0.5743444561958313,hubert_large
+block_12,Temporal dynamics,Age/sex matched,0.1295807901904019,0.512599527835846,hubert_large
+block_12,Temporal dynamics,All validation,0.1983278631743908,0.5602588653564453,hubert_large
+block_12,Voice quality and periodicity,Age/sex matched,0.2858741039806115,0.5090761184692383,hubert_large
+block_12,Voice quality and periodicity,All validation,0.3036492837704408,0.5437940061092377,hubert_large
+conv_normalized,Band-specific noise,Age/sex matched,0.7260968568712172,0.80126953125,hubert_large
+conv_normalized,Band-specific noise,All validation,0.6631530053278312,0.8481463193893433,hubert_large
+conv_normalized,Cepstral prominence,Age/sex matched,0.723887253535058,0.8505235910415649,hubert_large
+conv_normalized,Cepstral prominence,All validation,0.8031733546080035,0.8973401784896851,hubert_large
+conv_normalized,Dynamic MFCC,Age/sex matched,0.1468188543490456,0.4875926822423935,hubert_large
+conv_normalized,Dynamic MFCC,All validation,0.2821133335477144,0.5794742703437805,hubert_large
+conv_normalized,Formants and resonance,Age/sex matched,0.396823468094062,0.6315859258174896,hubert_large
+conv_normalized,Formants and resonance,All validation,0.4253288994601308,0.6978194415569305,hubert_large
+conv_normalized,Fundamental frequency,Age/sex matched,0.1066811220827004,0.3378036916255951,hubert_large
+conv_normalized,Fundamental frequency,All validation,0.1148347249841751,0.3394944667816162,hubert_large
+conv_normalized,Jitter and shimmer,Age/sex matched,0.0485216690551815,0.3857672661542892,hubert_large
+conv_normalized,Jitter and shimmer,All validation,0.0922784781863659,0.3610469698905945,hubert_large
+conv_normalized,Loudness and energy,Age/sex matched,0.1550144420813751,0.4395052790641784,hubert_large
+conv_normalized,Loudness and energy,All validation,0.1812713865908544,0.457399845123291,hubert_large
+conv_normalized,MFCC,Age/sex matched,0.1288618052369041,0.4057898223400116,hubert_large
+conv_normalized,MFCC,All validation,0.1565922653224456,0.4093018025159836,hubert_large
+conv_normalized,Modulation and tremor,Age/sex matched,0.0606163587670045,0.2793211191892624,hubert_large
+conv_normalized,Modulation and tremor,All validation,0.083489832538285,0.2937023043632507,hubert_large
+conv_normalized,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2613210305227194,0.396359384059906,hubert_large
+conv_normalized,Nonlinear pitch and loudness dynamics,All validation,0.228716585452458,0.4400518536567688,hubert_large
+conv_normalized,Phonation stability,Age/sex matched,0.2052900257669044,0.47173872590065,hubert_large
+conv_normalized,Phonation stability,All validation,0.3590227290514806,0.4713041186332702,hubert_large
+conv_normalized,Recording quality,Age/sex matched,0.2374329145775428,0.3000000119209289,hubert_large
+conv_normalized,Recording quality,All validation,0.3260250942726959,0.5138461589813232,hubert_large
+conv_normalized,Spectral characteristics,Age/sex matched,0.0654143844926536,0.3436934202909469,hubert_large
+conv_normalized,Spectral characteristics,All validation,0.0996719743895946,0.3428872972726822,hubert_large
+conv_normalized,Temporal dynamics,Age/sex matched,0.0284378879693515,0.3161581158638,hubert_large
+conv_normalized,Temporal dynamics,All validation,0.083028149332998,0.3391100317239761,hubert_large
+conv_normalized,Voice quality and periodicity,Age/sex matched,0.1273720443166934,0.3901407867670059,hubert_large
+conv_normalized,Voice quality and periodicity,All validation,0.1365380689093676,0.37636399269104,hubert_large
+last_hidden,Band-specific noise,Age/sex matched,0.3020932175636813,0.514057993888855,hubert_large
+last_hidden,Band-specific noise,All validation,0.2873864590535995,0.5302896499633789,hubert_large
+last_hidden,Cepstral prominence,Age/sex matched,0.6193598228454085,0.7797979116439819,hubert_large
+last_hidden,Cepstral prominence,All validation,0.6909168740706262,0.829670786857605,hubert_large
+last_hidden,Dynamic MFCC,Age/sex matched,0.2074527419624947,0.4997907280921936,hubert_large
+last_hidden,Dynamic MFCC,All validation,0.3983661428892852,0.6239054501056671,hubert_large
+last_hidden,Formants and resonance,Age/sex matched,0.171130781675927,0.4592160284519195,hubert_large
+last_hidden,Formants and resonance,All validation,0.214194963936643,0.5153762847185135,hubert_large
+last_hidden,Fundamental frequency,Age/sex matched,0.0803630369694238,0.3386493325233459,hubert_large
+last_hidden,Fundamental frequency,All validation,0.1122753593297112,0.3041896820068359,hubert_large
+last_hidden,Jitter and shimmer,Age/sex matched,0.0913678322762086,0.3787029832601547,hubert_large
+last_hidden,Jitter and shimmer,All validation,0.1062805186877078,0.365361601114273,hubert_large
+last_hidden,Loudness and energy,Age/sex matched,0.2967853498624041,0.565086156129837,hubert_large
+last_hidden,Loudness and energy,All validation,0.3166947098720344,0.5740997195243835,hubert_large
+last_hidden,MFCC,Age/sex matched,0.1663287174058618,0.4272362738847732,hubert_large
+last_hidden,MFCC,All validation,0.2105598802338699,0.4671865999698639,hubert_large
+last_hidden,Modulation and tremor,Age/sex matched,0.0825672692967047,0.2737098485231399,hubert_large
+last_hidden,Modulation and tremor,All validation,0.0483345357277667,0.3220178186893463,hubert_large
+last_hidden,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2166118056391894,0.4093860387802124,hubert_large
+last_hidden,Nonlinear pitch and loudness dynamics,All validation,0.2342745405981524,0.4875553846359253,hubert_large
+last_hidden,Phonation stability,Age/sex matched,0.4585991946706532,0.6046839356422424,hubert_large
+last_hidden,Phonation stability,All validation,0.4767714243929294,0.5798357725143433,hubert_large
+last_hidden,Recording quality,Age/sex matched,0.6914334688089541,0.6655547022819519,hubert_large
+last_hidden,Recording quality,All validation,0.6889311418389777,0.6819008588790894,hubert_large
+last_hidden,Spectral characteristics,Age/sex matched,0.242966294950956,0.543256938457489,hubert_large
+last_hidden,Spectral characteristics,All validation,0.3037135597384966,0.5641154646873474,hubert_large
+last_hidden,Temporal dynamics,Age/sex matched,0.1382468952883948,0.5047024488449097,hubert_large
+last_hidden,Temporal dynamics,All validation,0.2128507610485762,0.5731166899204254,hubert_large
+last_hidden,Voice quality and periodicity,Age/sex matched,0.2224220065714128,0.5132188498973846,hubert_large
+last_hidden,Voice quality and periodicity,All validation,0.261925953861088,0.5288030207157135,hubert_large
+block_6,Band-specific noise,Age/sex matched,0.2411189064293767,0.4299972057342529,wav2vec2_base_960h
+block_6,Band-specific noise,All validation,0.2935450915464123,0.5286265015602112,wav2vec2_base_960h
+block_6,Cepstral prominence,Age/sex matched,0.5903254627591159,0.7585024833679199,wav2vec2_base_960h
+block_6,Cepstral prominence,All validation,0.6414980409297542,0.7996524572372437,wav2vec2_base_960h
+block_6,Dynamic MFCC,Age/sex matched,0.189494115408198,0.4905268847942352,wav2vec2_base_960h
+block_6,Dynamic MFCC,All validation,0.3459438857167088,0.5612920522689819,wav2vec2_base_960h
+block_6,Formants and resonance,Age/sex matched,0.2616166278016656,0.5703223943710327,wav2vec2_base_960h
+block_6,Formants and resonance,All validation,0.3227279303329762,0.5915595293045044,wav2vec2_base_960h
+block_6,Fundamental frequency,Age/sex matched,0.079103685109932,0.2905291318893432,wav2vec2_base_960h
+block_6,Fundamental frequency,All validation,0.116882472369217,0.2652124464511871,wav2vec2_base_960h
+block_6,Jitter and shimmer,Age/sex matched,0.0272487953040921,0.3233701139688492,wav2vec2_base_960h
+block_6,Jitter and shimmer,All validation,0.0947896567782079,0.328637033700943,wav2vec2_base_960h
+block_6,Loudness and energy,Age/sex matched,0.1609898885150634,0.4059241265058517,wav2vec2_base_960h
+block_6,Loudness and energy,All validation,0.2419787594490099,0.4651883095502853,wav2vec2_base_960h
+block_6,MFCC,Age/sex matched,0.1375506646993019,0.4004040658473968,wav2vec2_base_960h
+block_6,MFCC,All validation,0.1600735120182162,0.4177065938711166,wav2vec2_base_960h
+block_6,Modulation and tremor,Age/sex matched,0.0581029365405002,0.3396829813718796,wav2vec2_base_960h
+block_6,Modulation and tremor,All validation,0.0707684212704627,0.2805088311433792,wav2vec2_base_960h
+block_6,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2173360048267418,0.4592715501785278,wav2vec2_base_960h
+block_6,Nonlinear pitch and loudness dynamics,All validation,0.2384611500720406,0.4524925351142883,wav2vec2_base_960h
+block_6,Phonation stability,Age/sex matched,0.2743691619016857,0.4910912811756134,wav2vec2_base_960h
+block_6,Phonation stability,All validation,0.3419283162929628,0.5238754153251648,wav2vec2_base_960h
+block_6,Recording quality,Age/sex matched,0.4135281167352138,0.6524889469146729,wav2vec2_base_960h
+block_6,Recording quality,All validation,0.083519445183551,0.5092307925224304,wav2vec2_base_960h
+block_6,Spectral characteristics,Age/sex matched,0.1100462309182548,0.3861498385667801,wav2vec2_base_960h
+block_6,Spectral characteristics,All validation,0.1863806025983982,0.4337599724531173,wav2vec2_base_960h
+block_6,Temporal dynamics,Age/sex matched,-0.0248682887624414,0.2716211080551147,wav2vec2_base_960h
+block_6,Temporal dynamics,All validation,0.0876514509880365,0.3768313825130462,wav2vec2_base_960h
+block_6,Voice quality and periodicity,Age/sex matched,0.1330668245304629,0.4086600244045257,wav2vec2_base_960h
+block_6,Voice quality and periodicity,All validation,0.1906395026198158,0.4247066080570221,wav2vec2_base_960h
+conv_normalized,Band-specific noise,Age/sex matched,0.6965345339787246,0.8090538382530212,wav2vec2_base_960h
+conv_normalized,Band-specific noise,All validation,0.6851009486825677,0.819808304309845,wav2vec2_base_960h
+conv_normalized,Cepstral prominence,Age/sex matched,0.764685380925288,0.8808636665344238,wav2vec2_base_960h
+conv_normalized,Cepstral prominence,All validation,0.8136698099324088,0.9043983221054076,wav2vec2_base_960h
+conv_normalized,Dynamic MFCC,Age/sex matched,0.1350213229627864,0.4814168065786361,wav2vec2_base_960h
+conv_normalized,Dynamic MFCC,All validation,0.3027790723612958,0.5793954432010651,wav2vec2_base_960h
+conv_normalized,Formants and resonance,Age/sex matched,0.4369798692074864,0.6551790535449982,wav2vec2_base_960h
+conv_normalized,Formants and resonance,All validation,0.4705886488050653,0.7454460263252258,wav2vec2_base_960h
+conv_normalized,Fundamental frequency,Age/sex matched,0.0868625485247222,0.3351300358772278,wav2vec2_base_960h
+conv_normalized,Fundamental frequency,All validation,0.1052119013552234,0.3029187321662903,wav2vec2_base_960h
+conv_normalized,Jitter and shimmer,Age/sex matched,0.0582315098328888,0.3564581423997879,wav2vec2_base_960h
+conv_normalized,Jitter and shimmer,All validation,0.0900156536776726,0.3515718430280685,wav2vec2_base_960h
+conv_normalized,Loudness and energy,Age/sex matched,0.2266490446933703,0.4980695247650146,wav2vec2_base_960h
+conv_normalized,Loudness and energy,All validation,0.2256008031549357,0.5045649409294128,wav2vec2_base_960h
+conv_normalized,MFCC,Age/sex matched,0.1429313236312351,0.4281742423772812,wav2vec2_base_960h
+conv_normalized,MFCC,All validation,0.1739783376834991,0.430525004863739,wav2vec2_base_960h
+conv_normalized,Modulation and tremor,Age/sex matched,0.0821101195421465,0.2934303283691406,wav2vec2_base_960h
+conv_normalized,Modulation and tremor,All validation,0.0954045865899172,0.3021653741598129,wav2vec2_base_960h
+conv_normalized,Nonlinear pitch and loudness dynamics,Age/sex matched,0.1842572520516808,0.425276517868042,wav2vec2_base_960h
+conv_normalized,Nonlinear pitch and loudness dynamics,All validation,0.1845027847604334,0.3965557813644409,wav2vec2_base_960h
+conv_normalized,Phonation stability,Age/sex matched,0.3879061917599393,0.5194242000579834,wav2vec2_base_960h
+conv_normalized,Phonation stability,All validation,0.3921847805025806,0.4670209288597107,wav2vec2_base_960h
+conv_normalized,Recording quality,Age/sex matched,0.5553790786753503,0.6215522885322571,wav2vec2_base_960h
+conv_normalized,Recording quality,All validation,0.5006347386819743,0.6384615302085876,wav2vec2_base_960h
+conv_normalized,Spectral characteristics,Age/sex matched,0.0914295271160056,0.3642032593488693,wav2vec2_base_960h
+conv_normalized,Spectral characteristics,All validation,0.1202893500464957,0.3719644546508789,wav2vec2_base_960h
+conv_normalized,Temporal dynamics,Age/sex matched,0.0409784282727143,0.3300560414791107,wav2vec2_base_960h
+conv_normalized,Temporal dynamics,All validation,0.077724584342509,0.3556274473667145,wav2vec2_base_960h
+conv_normalized,Voice quality and periodicity,Age/sex matched,0.1493110669775327,0.4192183315753937,wav2vec2_base_960h
+conv_normalized,Voice quality and periodicity,All validation,0.1709440736738608,0.425148531794548,wav2vec2_base_960h
+last_hidden,Band-specific noise,Age/sex matched,0.14879571708015,0.2921879291534424,wav2vec2_base_960h
+last_hidden,Band-specific noise,All validation,0.0934824699364004,0.2830289006233215,wav2vec2_base_960h
+last_hidden,Cepstral prominence,Age/sex matched,0.3655028575669193,0.5766935348510742,wav2vec2_base_960h
+last_hidden,Cepstral prominence,All validation,0.2995226627168674,0.5357329249382019,wav2vec2_base_960h
+last_hidden,Dynamic MFCC,Age/sex matched,0.0201875506387749,0.3495489954948425,wav2vec2_base_960h
+last_hidden,Dynamic MFCC,All validation,0.1968535371732994,0.3766375482082367,wav2vec2_base_960h
+last_hidden,Formants and resonance,Age/sex matched,0.0755469689581446,0.298693910241127,wav2vec2_base_960h
+last_hidden,Formants and resonance,All validation,0.1369444889705784,0.3946374803781509,wav2vec2_base_960h
+last_hidden,Fundamental frequency,Age/sex matched,-0.0082844380659679,0.13506680727005,wav2vec2_base_960h
+last_hidden,Fundamental frequency,All validation,0.0299515916177295,0.1503309905529022,wav2vec2_base_960h
+last_hidden,Jitter and shimmer,Age/sex matched,-0.0205803102816699,0.1792291849851608,wav2vec2_base_960h
+last_hidden,Jitter and shimmer,All validation,0.0404415868898109,0.219347670674324,wav2vec2_base_960h
+last_hidden,Loudness and energy,Age/sex matched,0.0774639169795706,0.3389483094215393,wav2vec2_base_960h
+last_hidden,Loudness and energy,All validation,0.1165600437645943,0.3178741782903671,wav2vec2_base_960h
+last_hidden,MFCC,Age/sex matched,0.0574218411048992,0.3006970435380935,wav2vec2_base_960h
+last_hidden,MFCC,All validation,0.0778460138222233,0.3084819912910461,wav2vec2_base_960h
+last_hidden,Modulation and tremor,Age/sex matched,-0.0215115675640867,0.0972210317850112,wav2vec2_base_960h
+last_hidden,Modulation and tremor,All validation,0.014755352184995,0.1996442228555679,wav2vec2_base_960h
+last_hidden,Nonlinear pitch and loudness dynamics,Age/sex matched,0.0719585875979694,0.3100593686103821,wav2vec2_base_960h
+last_hidden,Nonlinear pitch and loudness dynamics,All validation,0.116258476158002,0.3100675642490387,wav2vec2_base_960h
+last_hidden,Phonation stability,Age/sex matched,0.0881670834219708,0.3756789863109588,wav2vec2_base_960h
+last_hidden,Phonation stability,All validation,0.206274595779197,0.4370512664318084,wav2vec2_base_960h
+last_hidden,Recording quality,Age/sex matched,-0.0591128030819729,0.3000000119209289,wav2vec2_base_960h
+last_hidden,Recording quality,All validation,0.0768056741655426,0.3307692408561706,wav2vec2_base_960h
+last_hidden,Spectral characteristics,Age/sex matched,0.0568492468017771,0.3143046051263809,wav2vec2_base_960h
+last_hidden,Spectral characteristics,All validation,0.1143021125363135,0.3414013534784317,wav2vec2_base_960h
+last_hidden,Temporal dynamics,Age/sex matched,-0.0241941950690168,0.2205085977911949,wav2vec2_base_960h
+last_hidden,Temporal dynamics,All validation,0.0259269361042881,0.2448014318943023,wav2vec2_base_960h
+last_hidden,Voice quality and periodicity,Age/sex matched,0.0539197943084306,0.3016321957111358,wav2vec2_base_960h
+last_hidden,Voice quality and periodicity,All validation,0.0793208428441023,0.2934675961732864,wav2vec2_base_960h
+block_12,Band-specific noise,Age/sex matched,0.7011874630920398,0.7663978934288025,wav2vec2_large_robust
+block_12,Band-specific noise,All validation,0.6689962305097689,0.8356226682662964,wav2vec2_large_robust
+block_12,Cepstral prominence,Age/sex matched,0.7954665293816906,0.8976924419403076,wav2vec2_large_robust
+block_12,Cepstral prominence,All validation,0.8367037451552295,0.9190309047698976,wav2vec2_large_robust
+block_12,Dynamic MFCC,Age/sex matched,0.3335606574237016,0.646175742149353,wav2vec2_large_robust
+block_12,Dynamic MFCC,All validation,0.4700808273553616,0.7114067673683167,wav2vec2_large_robust
+block_12,Formants and resonance,Age/sex matched,0.4170887145409247,0.6478542685508728,wav2vec2_large_robust
+block_12,Formants and resonance,All validation,0.4372417863394349,0.6763021349906921,wav2vec2_large_robust
+block_12,Fundamental frequency,Age/sex matched,0.1247540211692108,0.3900553584098816,wav2vec2_large_robust
+block_12,Fundamental frequency,All validation,0.1614077547059106,0.3728816211223602,wav2vec2_large_robust
+block_12,Jitter and shimmer,Age/sex matched,0.1033032871236423,0.4495191276073456,wav2vec2_large_robust
+block_12,Jitter and shimmer,All validation,0.1531646921320552,0.4060458242893219,wav2vec2_large_robust
+block_12,Loudness and energy,Age/sex matched,0.3917244932674992,0.6551107168197632,wav2vec2_large_robust
+block_12,Loudness and energy,All validation,0.3649110864756887,0.6032696962356567,wav2vec2_large_robust
+block_12,MFCC,Age/sex matched,0.240626113328376,0.5037666261196136,wav2vec2_large_robust
+block_12,MFCC,All validation,0.2592685914738056,0.5227281153202057,wav2vec2_large_robust
+block_12,Modulation and tremor,Age/sex matched,0.1222647319634424,0.4139491766691208,wav2vec2_large_robust
+block_12,Modulation and tremor,All validation,0.1366669357590167,0.4111355096101761,wav2vec2_large_robust
+block_12,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2704260359123589,0.5380035638809204,wav2vec2_large_robust
+block_12,Nonlinear pitch and loudness dynamics,All validation,0.3098747824727474,0.5243723392486572,wav2vec2_large_robust
+block_12,Phonation stability,Age/sex matched,0.5103166678360879,0.6675901412963867,wav2vec2_large_robust
+block_12,Phonation stability,All validation,0.5191736383048934,0.5875716805458069,wav2vec2_large_robust
+block_12,Recording quality,Age/sex matched,0.6581000564787322,0.7161732912063599,wav2vec2_large_robust
+block_12,Recording quality,All validation,0.5151574573130566,0.6907691955566406,wav2vec2_large_robust
+block_12,Spectral characteristics,Age/sex matched,0.2806678628334669,0.5566698610782623,wav2vec2_large_robust
+block_12,Spectral characteristics,All validation,0.3300899182246599,0.5766350328922272,wav2vec2_large_robust
+block_12,Temporal dynamics,Age/sex matched,0.1503491930989824,0.5446919798851013,wav2vec2_large_robust
+block_12,Temporal dynamics,All validation,0.2030933206972655,0.5772807598114014,wav2vec2_large_robust
+block_12,Voice quality and periodicity,Age/sex matched,0.3346946258935542,0.5836003422737122,wav2vec2_large_robust
+block_12,Voice quality and periodicity,All validation,0.315702992899136,0.5565111935138702,wav2vec2_large_robust
+conv_normalized,Band-specific noise,Age/sex matched,0.7634633887061708,0.8089704513549805,wav2vec2_large_robust
+conv_normalized,Band-specific noise,All validation,0.6667169592458158,0.8464333415031433,wav2vec2_large_robust
+conv_normalized,Cepstral prominence,Age/sex matched,0.7972904489972301,0.8923361897468567,wav2vec2_large_robust
+conv_normalized,Cepstral prominence,All validation,0.8327307963048394,0.914490520954132,wav2vec2_large_robust
+conv_normalized,Dynamic MFCC,Age/sex matched,0.2231999590654642,0.5157265067100525,wav2vec2_large_robust
+conv_normalized,Dynamic MFCC,All validation,0.3057210645013525,0.5986810028553009,wav2vec2_large_robust
+conv_normalized,Formants and resonance,Age/sex matched,0.470122535181082,0.6916407346725464,wav2vec2_large_robust
+conv_normalized,Formants and resonance,All validation,0.485920940391874,0.7439165115356445,wav2vec2_large_robust
+conv_normalized,Fundamental frequency,Age/sex matched,0.0821167484673036,0.3246232867240906,wav2vec2_large_robust
+conv_normalized,Fundamental frequency,All validation,0.1389876937351598,0.3096036314964294,wav2vec2_large_robust
+conv_normalized,Jitter and shimmer,Age/sex matched,0.0397475140743925,0.3669979125261307,wav2vec2_large_robust
+conv_normalized,Jitter and shimmer,All validation,0.1040365671854802,0.3390141427516937,wav2vec2_large_robust
+conv_normalized,Loudness and energy,Age/sex matched,0.2266441113820796,0.505210667848587,wav2vec2_large_robust
+conv_normalized,Loudness and energy,All validation,0.202847259031753,0.4791510105133056,wav2vec2_large_robust
+conv_normalized,MFCC,Age/sex matched,0.1508221191648651,0.4235134124755859,wav2vec2_large_robust
+conv_normalized,MFCC,All validation,0.17081457706145,0.4249189049005508,wav2vec2_large_robust
+conv_normalized,Modulation and tremor,Age/sex matched,0.0973080564919837,0.2639639303088188,wav2vec2_large_robust
+conv_normalized,Modulation and tremor,All validation,0.0907831469416151,0.3038776814937591,wav2vec2_large_robust
+conv_normalized,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2721691154306092,0.4552055597305298,wav2vec2_large_robust
+conv_normalized,Nonlinear pitch and loudness dynamics,All validation,0.2385351842537465,0.4566772580146789,wav2vec2_large_robust
+conv_normalized,Phonation stability,Age/sex matched,0.3512544880813941,0.5096347332000732,wav2vec2_large_robust
+conv_normalized,Phonation stability,All validation,0.4033041306288809,0.487026035785675,wav2vec2_large_robust
+conv_normalized,Recording quality,Age/sex matched,0.3305899723388975,0.6303339600563049,wav2vec2_large_robust
+conv_normalized,Recording quality,All validation,0.4986507174776959,0.6641340255737305,wav2vec2_large_robust
+conv_normalized,Spectral characteristics,Age/sex matched,0.084193691183613,0.3761489242315292,wav2vec2_large_robust
+conv_normalized,Spectral characteristics,All validation,0.1101933706682274,0.360604926943779,wav2vec2_large_robust
+conv_normalized,Temporal dynamics,Age/sex matched,0.0483755152055034,0.3526625782251358,wav2vec2_large_robust
+conv_normalized,Temporal dynamics,All validation,0.086303476486977,0.3523757010698318,wav2vec2_large_robust
+conv_normalized,Voice quality and periodicity,Age/sex matched,0.124509503849729,0.4118930995464325,wav2vec2_large_robust
+conv_normalized,Voice quality and periodicity,All validation,0.1512444522155754,0.4034641534090042,wav2vec2_large_robust
+last_hidden,Band-specific noise,Age/sex matched,0.617461576789269,0.7420628070831299,wav2vec2_large_robust
+last_hidden,Band-specific noise,All validation,0.6560686696677481,0.8244049549102783,wav2vec2_large_robust
+last_hidden,Cepstral prominence,Age/sex matched,0.7475313816656194,0.8796311616897583,wav2vec2_large_robust
+last_hidden,Cepstral prominence,All validation,0.8011379925618087,0.8983498811721802,wav2vec2_large_robust
+last_hidden,Dynamic MFCC,Age/sex matched,0.4176009401540623,0.647807240486145,wav2vec2_large_robust
+last_hidden,Dynamic MFCC,All validation,0.4733875767622474,0.7171408832073212,wav2vec2_large_robust
+last_hidden,Formants and resonance,Age/sex matched,0.3931112154071713,0.657079666852951,wav2vec2_large_robust
+last_hidden,Formants and resonance,All validation,0.3644144283011646,0.6401540637016296,wav2vec2_large_robust
+last_hidden,Fundamental frequency,Age/sex matched,0.1188232766180078,0.3502579927444458,wav2vec2_large_robust
+last_hidden,Fundamental frequency,All validation,0.1316085628948557,0.3191412091255188,wav2vec2_large_robust
+last_hidden,Jitter and shimmer,Age/sex matched,0.0890407464134971,0.3915758579969406,wav2vec2_large_robust
+last_hidden,Jitter and shimmer,All validation,0.130728547511844,0.3677731156349182,wav2vec2_large_robust
+last_hidden,Loudness and energy,Age/sex matched,0.296418087784029,0.5350466370582581,wav2vec2_large_robust
+last_hidden,Loudness and energy,All validation,0.2897623329079166,0.5538417398929596,wav2vec2_large_robust
+last_hidden,MFCC,Age/sex matched,0.1950748155636492,0.4642729163169861,wav2vec2_large_robust
+last_hidden,MFCC,All validation,0.2114260225991652,0.4886133670806885,wav2vec2_large_robust
+last_hidden,Modulation and tremor,Age/sex matched,0.1201928272314935,0.3426124602556228,wav2vec2_large_robust
+last_hidden,Modulation and tremor,All validation,0.1377450617640753,0.3681419491767883,wav2vec2_large_robust
+last_hidden,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2657650516544153,0.5091656446456909,wav2vec2_large_robust
+last_hidden,Nonlinear pitch and loudness dynamics,All validation,0.2411049775979703,0.5095745325088501,wav2vec2_large_robust
+last_hidden,Phonation stability,Age/sex matched,0.490981273864807,0.5907878875732422,wav2vec2_large_robust
+last_hidden,Phonation stability,All validation,0.4856346761421074,0.56717848777771,wav2vec2_large_robust
+last_hidden,Recording quality,Age/sex matched,0.3685932224627011,0.6838058233261108,wav2vec2_large_robust
+last_hidden,Recording quality,All validation,0.5484674327705276,0.7207692861557007,wav2vec2_large_robust
+last_hidden,Spectral characteristics,Age/sex matched,0.201028196071982,0.4615864604711532,wav2vec2_large_robust
+last_hidden,Spectral characteristics,All validation,0.2546337983522621,0.5008673667907715,wav2vec2_large_robust
+last_hidden,Temporal dynamics,Age/sex matched,0.0873882959187953,0.4108210504055023,wav2vec2_large_robust
+last_hidden,Temporal dynamics,All validation,0.1376343519857203,0.4955763071775436,wav2vec2_large_robust
+last_hidden,Voice quality and periodicity,Age/sex matched,0.2717324706595667,0.4726825654506683,wav2vec2_large_robust
+last_hidden,Voice quality and periodicity,All validation,0.2430884638551319,0.4770302325487137,wav2vec2_large_robust
+block_6,Band-specific noise,Age/sex matched,0.3996203161732983,0.6003057360649109,wavlm_base_plus
+block_6,Band-specific noise,All validation,0.4227098340716814,0.6534726619720459,wavlm_base_plus
+block_6,Cepstral prominence,Age/sex matched,0.6999067291298351,0.8416920900344849,wavlm_base_plus
+block_6,Cepstral prominence,All validation,0.7245188283499733,0.8562062978744507,wavlm_base_plus
+block_6,Dynamic MFCC,Age/sex matched,0.2236407729246677,0.5838828980922699,wavlm_base_plus
+block_6,Dynamic MFCC,All validation,0.412208108647119,0.6493313014507294,wavlm_base_plus
+block_6,Formants and resonance,Age/sex matched,0.3340433214558269,0.5828920602798462,wavlm_base_plus
+block_6,Formants and resonance,All validation,0.3654888147733344,0.6089885234832764,wavlm_base_plus
+block_6,Fundamental frequency,Age/sex matched,0.0537366419596,0.3127675056457519,wavlm_base_plus
+block_6,Fundamental frequency,All validation,0.1295164117050764,0.2885521054267883,wavlm_base_plus
+block_6,Jitter and shimmer,Age/sex matched,0.0437494702444963,0.3855199366807937,wavlm_base_plus
+block_6,Jitter and shimmer,All validation,0.1302250059137371,0.3457626700401306,wavlm_base_plus
+block_6,Loudness and energy,Age/sex matched,0.3732814118934137,0.656807541847229,wavlm_base_plus
+block_6,Loudness and energy,All validation,0.3790246293330387,0.6287998557090759,wavlm_base_plus
+block_6,MFCC,Age/sex matched,0.1963059469589761,0.4718979895114898,wavlm_base_plus
+block_6,MFCC,All validation,0.2257716329212304,0.49604532122612,wavlm_base_plus
+block_6,Modulation and tremor,Age/sex matched,0.0774147966596667,0.2792163416743278,wavlm_base_plus
+block_6,Modulation and tremor,All validation,0.0860177804402748,0.3178915232419967,wavlm_base_plus
+block_6,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2164984533606313,0.4435203373432159,wavlm_base_plus
+block_6,Nonlinear pitch and loudness dynamics,All validation,0.1639105272404124,0.4940521121025085,wavlm_base_plus
+block_6,Phonation stability,Age/sex matched,0.3761193437415056,0.5381519794464111,wavlm_base_plus
+block_6,Phonation stability,All validation,0.4877708025822918,0.5653982162475586,wavlm_base_plus
+block_6,Recording quality,Age/sex matched,0.6470041646260183,0.6512631177902222,wavlm_base_plus
+block_6,Recording quality,All validation,0.3553741838387309,0.7015078663825989,wavlm_base_plus
+block_6,Spectral characteristics,Age/sex matched,0.2341825260793554,0.5298507511615753,wavlm_base_plus
+block_6,Spectral characteristics,All validation,0.2934296125376263,0.5531198382377625,wavlm_base_plus
+block_6,Temporal dynamics,Age/sex matched,0.13332069147417,0.5249897539615631,wavlm_base_plus
+block_6,Temporal dynamics,All validation,0.2184166490470453,0.5779685378074646,wavlm_base_plus
+block_6,Voice quality and periodicity,Age/sex matched,0.2825850924895394,0.5638241171836853,wavlm_base_plus
+block_6,Voice quality and periodicity,All validation,0.3025158072121006,0.5500450432300568,wavlm_base_plus
+conv_normalized,Band-specific noise,Age/sex matched,0.6890791170114335,0.7751458883285522,wavlm_base_plus
+conv_normalized,Band-specific noise,All validation,0.66691424977065,0.8334271311759949,wavlm_base_plus
+conv_normalized,Cepstral prominence,Age/sex matched,0.7548442140189268,0.8575201034545898,wavlm_base_plus
+conv_normalized,Cepstral prominence,All validation,0.8104639118330171,0.9006455540657043,wavlm_base_plus
+conv_normalized,Dynamic MFCC,Age/sex matched,0.1441782538469045,0.4833302050828933,wavlm_base_plus
+conv_normalized,Dynamic MFCC,All validation,0.2863480684826165,0.5857664942741394,wavlm_base_plus
+conv_normalized,Formants and resonance,Age/sex matched,0.3977168457758243,0.6681885719299316,wavlm_base_plus
+conv_normalized,Formants and resonance,All validation,0.4301286539585364,0.7098745405673981,wavlm_base_plus
+conv_normalized,Fundamental frequency,Age/sex matched,0.0916012689195949,0.3475619852542877,wavlm_base_plus
+conv_normalized,Fundamental frequency,All validation,0.0952836903993893,0.3357178568840027,wavlm_base_plus
+conv_normalized,Jitter and shimmer,Age/sex matched,0.0704371553375349,0.3770244717597961,wavlm_base_plus
+conv_normalized,Jitter and shimmer,All validation,0.0924454638931115,0.3678440749645233,wavlm_base_plus
+conv_normalized,Loudness and energy,Age/sex matched,0.2099809322651932,0.5030922293663025,wavlm_base_plus
+conv_normalized,Loudness and energy,All validation,0.2109160833000238,0.5064674615859985,wavlm_base_plus
+conv_normalized,MFCC,Age/sex matched,0.1478796338490632,0.4223656505346298,wavlm_base_plus
+conv_normalized,MFCC,All validation,0.1649812067340629,0.4260158538818359,wavlm_base_plus
+conv_normalized,Modulation and tremor,Age/sex matched,0.0579367242492926,0.2753913104534149,wavlm_base_plus
+conv_normalized,Modulation and tremor,All validation,0.0858902280214026,0.314668744802475,wavlm_base_plus
+conv_normalized,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2307395847239984,0.3898844718933105,wavlm_base_plus
+conv_normalized,Nonlinear pitch and loudness dynamics,All validation,0.2212583038416974,0.4433185160160064,wavlm_base_plus
+conv_normalized,Phonation stability,Age/sex matched,0.2673291330302029,0.4995049238204956,wavlm_base_plus
+conv_normalized,Phonation stability,All validation,0.3550689041612449,0.4905608296394348,wavlm_base_plus
+conv_normalized,Recording quality,Age/sex matched,0.3699459021392643,0.5984875559806824,wavlm_base_plus
+conv_normalized,Recording quality,All validation,0.5510293481540296,0.6459667682647705,wavlm_base_plus
+conv_normalized,Spectral characteristics,Age/sex matched,0.0877856214658685,0.3664561212062835,wavlm_base_plus
+conv_normalized,Spectral characteristics,All validation,0.1091355734067917,0.3591190576553345,wavlm_base_plus
+conv_normalized,Temporal dynamics,Age/sex matched,0.0467051395271277,0.3392729163169861,wavlm_base_plus
+conv_normalized,Temporal dynamics,All validation,0.0872574328613063,0.3667353987693786,wavlm_base_plus
+conv_normalized,Voice quality and periodicity,Age/sex matched,0.1253803288817135,0.3826494067907333,wavlm_base_plus
+conv_normalized,Voice quality and periodicity,All validation,0.1543889004129482,0.3922018706798553,wavlm_base_plus
+last_hidden,Band-specific noise,Age/sex matched,0.2911780511261634,0.5231396555900574,wavlm_base_plus
+last_hidden,Band-specific noise,All validation,0.3356418870988357,0.5801287889480591,wavlm_base_plus
+last_hidden,Cepstral prominence,Age/sex matched,0.4864448063191662,0.7140209674835205,wavlm_base_plus
+last_hidden,Cepstral prominence,All validation,0.6140885682149466,0.7872189879417419,wavlm_base_plus
+last_hidden,Dynamic MFCC,Age/sex matched,0.1595023847386362,0.477004811167717,wavlm_base_plus
+last_hidden,Dynamic MFCC,All validation,0.3505530228693846,0.5760506391525269,wavlm_base_plus
+last_hidden,Formants and resonance,Age/sex matched,0.1810482398356031,0.4749547392129898,wavlm_base_plus
+last_hidden,Formants and resonance,All validation,0.264292057385623,0.5482727587223053,wavlm_base_plus
+last_hidden,Fundamental frequency,Age/sex matched,0.0513980610162655,0.2998855710029602,wavlm_base_plus
+last_hidden,Fundamental frequency,All validation,0.1090792465732953,0.2772917449474334,wavlm_base_plus
+last_hidden,Jitter and shimmer,Age/sex matched,0.020109683569623,0.3128836154937744,wavlm_base_plus
+last_hidden,Jitter and shimmer,All validation,0.0951519517710814,0.3311271667480469,wavlm_base_plus
+last_hidden,Loudness and energy,Age/sex matched,0.3206557790740471,0.5670975148677826,wavlm_base_plus
+last_hidden,Loudness and energy,All validation,0.3438752149916536,0.5734165906906128,wavlm_base_plus
+last_hidden,MFCC,Age/sex matched,0.1516282026910216,0.4233019948005676,wavlm_base_plus
+last_hidden,MFCC,All validation,0.1944185950134637,0.4565727114677429,wavlm_base_plus
+last_hidden,Modulation and tremor,Age/sex matched,0.0642596781549826,0.2178256288170814,wavlm_base_plus
+last_hidden,Modulation and tremor,All validation,0.0387304362495495,0.2574257627129555,wavlm_base_plus
+last_hidden,Nonlinear pitch and loudness dynamics,Age/sex matched,0.1885574895122748,0.3976964354515075,wavlm_base_plus
+last_hidden,Nonlinear pitch and loudness dynamics,All validation,0.2113211770518167,0.4716381728649139,wavlm_base_plus
+last_hidden,Phonation stability,Age/sex matched,0.3522697285747747,0.5435218214988708,wavlm_base_plus
+last_hidden,Phonation stability,All validation,0.4061285943919195,0.5652217864990234,wavlm_base_plus
+last_hidden,Recording quality,Age/sex matched,0.617035328543308,0.6098405122756958,wavlm_base_plus
+last_hidden,Recording quality,All validation,0.512309582764013,0.6607036590576172,wavlm_base_plus
+last_hidden,Spectral characteristics,Age/sex matched,0.1887816002642462,0.4960861504077911,wavlm_base_plus
+last_hidden,Spectral characteristics,All validation,0.2738730033294765,0.5375706255435944,wavlm_base_plus
+last_hidden,Temporal dynamics,Age/sex matched,0.0701850655743053,0.4714652895927429,wavlm_base_plus
+last_hidden,Temporal dynamics,All validation,0.1846270268550358,0.5349145531654358,wavlm_base_plus
+last_hidden,Voice quality and periodicity,Age/sex matched,0.2115408231755098,0.4995899945497513,wavlm_base_plus
+last_hidden,Voice quality and periodicity,All validation,0.2657550833069547,0.5125453472137451,wavlm_base_plus
+block_12,Band-specific noise,Age/sex matched,0.6816418753175854,0.7763599157333374,wavlm_large
+block_12,Band-specific noise,All validation,0.6440356011654136,0.8468108773231506,wavlm_large
+block_12,Cepstral prominence,Age/sex matched,0.7859196831032638,0.8856824636459351,wavlm_large
+block_12,Cepstral prominence,All validation,0.8323963058569964,0.9108107089996338,wavlm_large
+block_12,Dynamic MFCC,Age/sex matched,0.30150330452792,0.6584036648273468,wavlm_large
+block_12,Dynamic MFCC,All validation,0.4992051710244442,0.7394798994064331,wavlm_large
+block_12,Formants and resonance,Age/sex matched,0.3559731048783326,0.6157446503639221,wavlm_large
+block_12,Formants and resonance,All validation,0.4225323797170006,0.660422146320343,wavlm_large
+block_12,Fundamental frequency,Age/sex matched,0.125944052636356,0.4045906066894531,wavlm_large
+block_12,Fundamental frequency,All validation,0.1687230812101363,0.3771280348300934,wavlm_large
+block_12,Jitter and shimmer,Age/sex matched,0.1013947334130813,0.4037640690803528,wavlm_large
+block_12,Jitter and shimmer,All validation,0.1482236161335132,0.3935151398181915,wavlm_large
+block_12,Loudness and energy,Age/sex matched,0.3770290651299773,0.641666442155838,wavlm_large
+block_12,Loudness and energy,All validation,0.399454866734386,0.642970472574234,wavlm_large
+block_12,MFCC,Age/sex matched,0.2615871746587108,0.5205820798873901,wavlm_large
+block_12,MFCC,All validation,0.2785285385063192,0.5500236451625824,wavlm_large
+block_12,Modulation and tremor,Age/sex matched,0.185542307074432,0.4020501971244812,wavlm_large
+block_12,Modulation and tremor,All validation,0.1274588353160411,0.4562796354293823,wavlm_large
+block_12,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2938880245512143,0.5371307134628296,wavlm_large
+block_12,Nonlinear pitch and loudness dynamics,All validation,0.2634329595541591,0.601373553276062,wavlm_large
+block_12,Phonation stability,Age/sex matched,0.4386955499871926,0.5825567245483398,wavlm_large
+block_12,Phonation stability,All validation,0.4978463330665242,0.6156494617462158,wavlm_large
+block_12,Recording quality,Age/sex matched,0.684065787239917,0.7037738561630249,wavlm_large
+block_12,Recording quality,All validation,0.4608376188356702,0.72150719165802,wavlm_large
+block_12,Spectral characteristics,Age/sex matched,0.2924016782889644,0.578309178352356,wavlm_large
+block_12,Spectral characteristics,All validation,0.3448561327948005,0.5994924604892731,wavlm_large
+block_12,Temporal dynamics,Age/sex matched,0.1645409075537025,0.5149400234222412,wavlm_large
+block_12,Temporal dynamics,All validation,0.2255147947505944,0.5780389606952667,wavlm_large
+block_12,Voice quality and periodicity,Age/sex matched,0.2914863032792437,0.5614429116249084,wavlm_large
+block_12,Voice quality and periodicity,All validation,0.3384203051670649,0.577426940202713,wavlm_large
+conv_normalized,Band-specific noise,Age/sex matched,0.7403495535303308,0.8027893304824829,wavlm_large
+conv_normalized,Band-specific noise,All validation,0.6813704442851074,0.8545961976051331,wavlm_large
+conv_normalized,Cepstral prominence,Age/sex matched,0.7302506118967532,0.8484755754470825,wavlm_large
+conv_normalized,Cepstral prominence,All validation,0.8097980461761911,0.8989741802215576,wavlm_large
+conv_normalized,Dynamic MFCC,Age/sex matched,0.1415710938297774,0.4647000283002853,wavlm_large
+conv_normalized,Dynamic MFCC,All validation,0.2733692034139162,0.5798374116420746,wavlm_large
+conv_normalized,Formants and resonance,Age/sex matched,0.3936877666435129,0.6456376016139984,wavlm_large
+conv_normalized,Formants and resonance,All validation,0.4263141989659982,0.6925957500934601,wavlm_large
+conv_normalized,Fundamental frequency,Age/sex matched,0.0958122979265307,0.3224365711212158,wavlm_large
+conv_normalized,Fundamental frequency,All validation,0.1037207256144717,0.3283416628837585,wavlm_large
+conv_normalized,Jitter and shimmer,Age/sex matched,0.050466557071132,0.3619435131549835,wavlm_large
+conv_normalized,Jitter and shimmer,All validation,0.0863990306839075,0.3557474315166473,wavlm_large
+conv_normalized,Loudness and energy,Age/sex matched,0.1466530048028425,0.4187523573637008,wavlm_large
+conv_normalized,Loudness and energy,All validation,0.1721074626309129,0.4420208930969238,wavlm_large
+conv_normalized,MFCC,Age/sex matched,0.1290545338574938,0.4003271907567978,wavlm_large
+conv_normalized,MFCC,All validation,0.1562861720640421,0.4114072173833847,wavlm_large
+conv_normalized,Modulation and tremor,Age/sex matched,0.0580081757441356,0.276782214641571,wavlm_large
+conv_normalized,Modulation and tremor,All validation,0.087214487559411,0.2958324551582336,wavlm_large
+conv_normalized,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2216175362394943,0.3827860951423645,wavlm_large
+conv_normalized,Nonlinear pitch and loudness dynamics,All validation,0.204199936858108,0.4139900207519531,wavlm_large
+conv_normalized,Phonation stability,Age/sex matched,0.1985592538148782,0.4743749797344208,wavlm_large
+conv_normalized,Phonation stability,All validation,0.3413880266368296,0.454791784286499,wavlm_large
+conv_normalized,Recording quality,Age/sex matched,-0.0260375048273122,0.1972445547580719,wavlm_large
+conv_normalized,Recording quality,All validation,0.1884451092876566,0.4600000083446502,wavlm_large
+conv_normalized,Spectral characteristics,Age/sex matched,0.0518272659960293,0.3329941481351852,wavlm_large
+conv_normalized,Spectral characteristics,All validation,0.0892959603591339,0.3274773955345154,wavlm_large
+conv_normalized,Temporal dynamics,Age/sex matched,0.0166899567410497,0.290762647986412,wavlm_large
+conv_normalized,Temporal dynamics,All validation,0.0719746957185475,0.3170764148235321,wavlm_large
+conv_normalized,Voice quality and periodicity,Age/sex matched,0.1239623911010001,0.3842766582965851,wavlm_large
+conv_normalized,Voice quality and periodicity,All validation,0.1299594192784046,0.3634277582168579,wavlm_large
+last_hidden,Band-specific noise,Age/sex matched,0.4095807437893534,0.6346584558486938,wavlm_large
+last_hidden,Band-specific noise,All validation,0.4422752228954852,0.6721841096878052,wavlm_large
+last_hidden,Cepstral prominence,Age/sex matched,0.6784784993919374,0.8247984647750854,wavlm_large
+last_hidden,Cepstral prominence,All validation,0.7435699857292875,0.8628970980644226,wavlm_large
+last_hidden,Dynamic MFCC,Age/sex matched,0.209869457665548,0.5554976165294647,wavlm_large
+last_hidden,Dynamic MFCC,All validation,0.4269410288369499,0.6753103733062744,wavlm_large
+last_hidden,Formants and resonance,Age/sex matched,0.2633082224446194,0.5495481491088867,wavlm_large
+last_hidden,Formants and resonance,All validation,0.3105767740992691,0.5905706584453583,wavlm_large
+last_hidden,Fundamental frequency,Age/sex matched,0.0928063181581553,0.3461492657661438,wavlm_large
+last_hidden,Fundamental frequency,All validation,0.1172536630513296,0.2945464551448822,wavlm_large
+last_hidden,Jitter and shimmer,Age/sex matched,0.063827541148435,0.3616018295288086,wavlm_large
+last_hidden,Jitter and shimmer,All validation,0.0898228258301095,0.3551013171672821,wavlm_large
+last_hidden,Loudness and energy,Age/sex matched,0.3626430473488837,0.5864711403846741,wavlm_large
+last_hidden,Loudness and energy,All validation,0.3571105162114378,0.605040431022644,wavlm_large
+last_hidden,MFCC,Age/sex matched,0.1973336359902499,0.4781152904033661,wavlm_large
+last_hidden,MFCC,All validation,0.2375966726446846,0.5071111917495728,wavlm_large
+last_hidden,Modulation and tremor,Age/sex matched,0.113993439594025,0.3984966874122619,wavlm_large
+last_hidden,Modulation and tremor,All validation,0.0730719809131443,0.4326364398002624,wavlm_large
+last_hidden,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2010108910375816,0.5059367418289185,wavlm_large
+last_hidden,Nonlinear pitch and loudness dynamics,All validation,0.2774688967258,0.5155813097953796,wavlm_large
+last_hidden,Phonation stability,Age/sex matched,0.4159286080217821,0.5627443194389343,wavlm_large
+last_hidden,Phonation stability,All validation,0.4477491462330502,0.5997345447540283,wavlm_large
+last_hidden,Recording quality,Age/sex matched,0.6963875339300263,0.6685916185379028,wavlm_large
+last_hidden,Recording quality,All validation,0.6849218399010102,0.7076882123947144,wavlm_large
+last_hidden,Spectral characteristics,Age/sex matched,0.2599231741429145,0.5632367432117462,wavlm_large
+last_hidden,Spectral characteristics,All validation,0.3222023013594806,0.5842247903347015,wavlm_large
+last_hidden,Temporal dynamics,Age/sex matched,0.1383254643763456,0.5288165807723999,wavlm_large
+last_hidden,Temporal dynamics,All validation,0.2216993828909557,0.5791665315628052,wavlm_large
+last_hidden,Voice quality and periodicity,Age/sex matched,0.2340532240872906,0.5056505799293518,wavlm_large
+last_hidden,Voice quality and periodicity,All validation,0.2804998515893538,0.5555346012115479,wavlm_large
+block_16,Band-specific noise,Age/sex matched,0.6396619170334878,0.764581561088562,whisper_large_v3
+block_16,Band-specific noise,All validation,0.6591486856875681,0.8290996551513672,whisper_large_v3
+block_16,Cepstral prominence,Age/sex matched,0.7126274599813325,0.8640069961547852,whisper_large_v3
+block_16,Cepstral prominence,All validation,0.818145675765884,0.9086021184921264,whisper_large_v3
+block_16,Dynamic MFCC,Age/sex matched,0.3655536051054049,0.7067986130714417,whisper_large_v3
+block_16,Dynamic MFCC,All validation,0.5413189331547843,0.7876705229282379,whisper_large_v3
+block_16,Formants and resonance,Age/sex matched,0.4370004979391299,0.6606331467628479,whisper_large_v3
+block_16,Formants and resonance,All validation,0.458799533332102,0.7264584600925446,whisper_large_v3
+block_16,Fundamental frequency,Age/sex matched,0.1359669099440613,0.4077715873718261,whisper_large_v3
+block_16,Fundamental frequency,All validation,0.1592596218736218,0.3998318314552307,whisper_large_v3
+block_16,Jitter and shimmer,Age/sex matched,0.0924651474352546,0.4034621268510818,whisper_large_v3
+block_16,Jitter and shimmer,All validation,0.1380221310922914,0.387138694524765,whisper_large_v3
+block_16,Loudness and energy,Age/sex matched,0.4123494511046972,0.7165835499763489,whisper_large_v3
+block_16,Loudness and energy,All validation,0.4636108911198455,0.7283751666545868,whisper_large_v3
+block_16,MFCC,Age/sex matched,0.2800504309823117,0.545221596956253,whisper_large_v3
+block_16,MFCC,All validation,0.2984662274143985,0.5676729083061218,whisper_large_v3
+block_16,Modulation and tremor,Age/sex matched,0.1783679139790433,0.4545095264911651,whisper_large_v3
+block_16,Modulation and tremor,All validation,0.192865215349004,0.4349467307329178,whisper_large_v3
+block_16,Nonlinear pitch and loudness dynamics,Age/sex matched,0.3141479150532026,0.5418369770050049,whisper_large_v3
+block_16,Nonlinear pitch and loudness dynamics,All validation,0.3436701708117261,0.5928370952606201,whisper_large_v3
+block_16,Phonation stability,Age/sex matched,0.4579979975689621,0.5838417410850525,whisper_large_v3
+block_16,Phonation stability,All validation,0.508493301343297,0.6392562985420227,whisper_large_v3
+block_16,Recording quality,Age/sex matched,0.6792821479983985,0.703812301158905,whisper_large_v3
+block_16,Recording quality,All validation,0.412844712215025,0.7269231081008911,whisper_large_v3
+block_16,Spectral characteristics,Age/sex matched,0.2930491474623288,0.5596448481082916,whisper_large_v3
+block_16,Spectral characteristics,All validation,0.3426306692556935,0.5887562036514282,whisper_large_v3
+block_16,Temporal dynamics,Age/sex matched,0.1541067902958706,0.5222691297531128,whisper_large_v3
+block_16,Temporal dynamics,All validation,0.2285748269449407,0.5886948108673096,whisper_large_v3
+block_16,Voice quality and periodicity,Age/sex matched,0.3536146575847751,0.5927964746952057,whisper_large_v3
+block_16,Voice quality and periodicity,All validation,0.3713082028341273,0.5978545546531677,whisper_large_v3
+last_hidden,Band-specific noise,Age/sex matched,0.3140119615212261,0.5922805666923523,whisper_large_v3
+last_hidden,Band-specific noise,All validation,0.3920763369290562,0.6564551591873169,whisper_large_v3
+last_hidden,Cepstral prominence,Age/sex matched,0.6620976836571005,0.8204799890518188,whisper_large_v3
+last_hidden,Cepstral prominence,All validation,0.7126485300210963,0.8473142385482788,whisper_large_v3
+last_hidden,Dynamic MFCC,Age/sex matched,0.3853624129877647,0.661555677652359,whisper_large_v3
+last_hidden,Dynamic MFCC,All validation,0.5117580577122188,0.7287470698356628,whisper_large_v3
+last_hidden,Formants and resonance,Age/sex matched,0.283061592715343,0.5581627786159515,whisper_large_v3
+last_hidden,Formants and resonance,All validation,0.3402272407397499,0.6174156665802002,whisper_large_v3
+last_hidden,Fundamental frequency,Age/sex matched,0.1208643690566327,0.3936088681221008,whisper_large_v3
+last_hidden,Fundamental frequency,All validation,0.1489606594245986,0.3721039295196533,whisper_large_v3
+last_hidden,Jitter and shimmer,Age/sex matched,0.1088002610563053,0.4189573675394058,whisper_large_v3
+last_hidden,Jitter and shimmer,All validation,0.1505667648484142,0.4237856566905975,whisper_large_v3
+last_hidden,Loudness and energy,Age/sex matched,0.4388272145153867,0.7026002407073975,whisper_large_v3
+last_hidden,Loudness and energy,All validation,0.4539083231418227,0.7035399377346039,whisper_large_v3
+last_hidden,MFCC,Age/sex matched,0.2116073988087095,0.4745371341705322,whisper_large_v3
+last_hidden,MFCC,All validation,0.2328923431863178,0.5049750804901123,whisper_large_v3
+last_hidden,Modulation and tremor,Age/sex matched,0.1893095994387806,0.3954147547483444,whisper_large_v3
+last_hidden,Modulation and tremor,All validation,0.1432754367841082,0.4213258624076843,whisper_large_v3
+last_hidden,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2061413784357567,0.5006621479988098,whisper_large_v3
+last_hidden,Nonlinear pitch and loudness dynamics,All validation,0.2018731886131299,0.5410760045051575,whisper_large_v3
+last_hidden,Phonation stability,Age/sex matched,0.4423556313841903,0.5569179058074951,whisper_large_v3
+last_hidden,Phonation stability,All validation,0.4666033369236833,0.593651294708252,whisper_large_v3
+last_hidden,Recording quality,Age/sex matched,0.6218782873930606,0.6400724053382874,whisper_large_v3
+last_hidden,Recording quality,All validation,0.6271537103452409,0.7035301923751831,whisper_large_v3
+last_hidden,Spectral characteristics,Age/sex matched,0.2909033699182355,0.5648529529571533,whisper_large_v3
+last_hidden,Spectral characteristics,All validation,0.3449673319212299,0.5842446684837341,whisper_large_v3
+last_hidden,Temporal dynamics,Age/sex matched,0.1839131904209875,0.535991907119751,whisper_large_v3
+last_hidden,Temporal dynamics,All validation,0.2467169424564906,0.5952291488647461,whisper_large_v3
+last_hidden,Voice quality and periodicity,Age/sex matched,0.3573844936034701,0.6048151552677155,whisper_large_v3
+last_hidden,Voice quality and periodicity,All validation,0.3664161372119638,0.5946931838989258,whisper_large_v3
+block_12,Band-specific noise,Age/sex matched,0.5669898872265893,0.7287832498550415,whisper_medium
+block_12,Band-specific noise,All validation,0.6119352642449694,0.8149871826171875,whisper_medium
+block_12,Cepstral prominence,Age/sex matched,0.6892773663312346,0.8417013883590698,whisper_medium
+block_12,Cepstral prominence,All validation,0.7614147944634223,0.8749028444290161,whisper_medium
+block_12,Dynamic MFCC,Age/sex matched,0.4463293945559011,0.7193468809127808,whisper_medium
+block_12,Dynamic MFCC,All validation,0.5430909016502687,0.7778814435005188,whisper_medium
+block_12,Formants and resonance,Age/sex matched,0.4019444633681943,0.6385220289230347,whisper_medium
+block_12,Formants and resonance,All validation,0.4193428059791142,0.697129875421524,whisper_medium
+block_12,Fundamental frequency,Age/sex matched,0.1288893814863669,0.4003228843212127,whisper_medium
+block_12,Fundamental frequency,All validation,0.160996567792958,0.400851845741272,whisper_medium
+block_12,Jitter and shimmer,Age/sex matched,0.0696934554133683,0.3756022304296493,whisper_medium
+block_12,Jitter and shimmer,All validation,0.1307243969165888,0.3809140026569366,whisper_medium
+block_12,Loudness and energy,Age/sex matched,0.427445052779362,0.6969368159770966,whisper_medium
+block_12,Loudness and energy,All validation,0.4576857345205465,0.7110985219478607,whisper_medium
+block_12,MFCC,Age/sex matched,0.2632679188216487,0.5255799293518066,whisper_medium
+block_12,MFCC,All validation,0.2844703900942163,0.5524614453315735,whisper_medium
+block_12,Modulation and tremor,Age/sex matched,0.196068894384062,0.4255575835704803,whisper_medium
+block_12,Modulation and tremor,All validation,0.1727630776544572,0.4672084152698517,whisper_medium
+block_12,Nonlinear pitch and loudness dynamics,Age/sex matched,0.2201304367550136,0.5346632599830627,whisper_medium
+block_12,Nonlinear pitch and loudness dynamics,All validation,0.2182569561687041,0.5735567808151245,whisper_medium
+block_12,Phonation stability,Age/sex matched,0.4250552889698754,0.5739758014678955,whisper_medium
+block_12,Phonation stability,All validation,0.495726383565544,0.6143482327461243,whisper_medium
+block_12,Recording quality,Age/sex matched,0.1058776659449168,0.5,whisper_medium
+block_12,Recording quality,All validation,0.1411159414780751,0.3446153998374939,whisper_medium
+block_12,Spectral characteristics,Age/sex matched,0.2960463208027679,0.5667542517185211,whisper_medium
+block_12,Spectral characteristics,All validation,0.3440157231140119,0.5929757058620453,whisper_medium
+block_12,Temporal dynamics,Age/sex matched,0.1904148199442523,0.5180408358573914,whisper_medium
+block_12,Temporal dynamics,All validation,0.242167934074306,0.5855084955692291,whisper_medium
+block_12,Voice quality and periodicity,Age/sex matched,0.3436656291499842,0.5994763970375061,whisper_medium
+block_12,Voice quality and periodicity,All validation,0.3629592054223461,0.6021648645401001,whisper_medium
+last_hidden,Band-specific noise,Age/sex matched,0.4692511617222631,0.6423964500427246,whisper_medium
+last_hidden,Band-specific noise,All validation,0.5101112226288338,0.7143450379371643,whisper_medium
+last_hidden,Cepstral prominence,Age/sex matched,0.6622106350433942,0.8061347007751465,whisper_medium
+last_hidden,Cepstral prominence,All validation,0.7009652502353512,0.8344635963439941,whisper_medium
+last_hidden,Dynamic MFCC,Age/sex matched,0.3960990507205649,0.7032237946987152,whisper_medium
+last_hidden,Dynamic MFCC,All validation,0.5222054802730811,0.7542624473571777,whisper_medium
+last_hidden,Formants and resonance,Age/sex matched,0.3435106562814536,0.5660556554794312,whisper_medium
+last_hidden,Formants and resonance,All validation,0.3584265297807655,0.6205206215381622,whisper_medium
+last_hidden,Fundamental frequency,Age/sex matched,0.1032306279757513,0.3694263398647308,whisper_medium
+last_hidden,Fundamental frequency,All validation,0.1556472750170844,0.3746592402458191,whisper_medium
+last_hidden,Jitter and shimmer,Age/sex matched,0.0745082999690368,0.3987947404384613,whisper_medium
+last_hidden,Jitter and shimmer,All validation,0.1460577028732977,0.3796544224023819,whisper_medium
+last_hidden,Loudness and energy,Age/sex matched,0.4137494255920391,0.6832664608955383,whisper_medium
+last_hidden,Loudness and energy,All validation,0.4262952061299829,0.6946769654750824,whisper_medium
+last_hidden,MFCC,Age/sex matched,0.2197467886839523,0.4835760295391083,whisper_medium
+last_hidden,MFCC,All validation,0.2409868767744638,0.508777529001236,whisper_medium
+last_hidden,Modulation and tremor,Age/sex matched,0.1664574171977865,0.4231853783130646,whisper_medium
+last_hidden,Modulation and tremor,All validation,0.1322414370992189,0.4464679956436157,whisper_medium
+last_hidden,Nonlinear pitch and loudness dynamics,Age/sex matched,0.162022871656232,0.4939522743225097,whisper_medium
+last_hidden,Nonlinear pitch and loudness dynamics,All validation,0.1830409667883342,0.5372485518455505,whisper_medium
+last_hidden,Phonation stability,Age/sex matched,0.3998563742926382,0.6026778817176819,whisper_medium
+last_hidden,Phonation stability,All validation,0.4552484281456169,0.5695591568946838,whisper_medium
+last_hidden,Recording quality,Age/sex matched,0.5773941986334202,0.6752163171768188,whisper_medium
+last_hidden,Recording quality,All validation,0.2329586780681803,0.4392307996749878,whisper_medium
+last_hidden,Spectral characteristics,Age/sex matched,0.2965299403124974,0.5667855441570282,whisper_medium
+last_hidden,Spectral characteristics,All validation,0.3386861965779104,0.5864571630954742,whisper_medium
+last_hidden,Temporal dynamics,Age/sex matched,0.19345763044733,0.5334720015525818,whisper_medium
+last_hidden,Temporal dynamics,All validation,0.246300245185554,0.5849303007125854,whisper_medium
+last_hidden,Voice quality and periodicity,Age/sex matched,0.3268165876494204,0.6111704707145691,whisper_medium
+last_hidden,Voice quality and periodicity,All validation,0.3658568213368594,0.6116432547569275,whisper_medium
+block_6,Band-specific noise,Age/sex matched,0.6187985348586353,0.7211935520172119,whisper_small
+block_6,Band-specific noise,All validation,0.5997784875085259,0.7961891889572144,whisper_small
+block_6,Cepstral prominence,Age/sex matched,0.7068823326851366,0.8440181016921997,whisper_small
+block_6,Cepstral prominence,All validation,0.7850492319127551,0.8866963386535645,whisper_small
+block_6,Dynamic MFCC,Age/sex matched,0.4502748014391836,0.7369606196880341,whisper_small
+block_6,Dynamic MFCC,All validation,0.5607959572292872,0.7910705804824829,whisper_small
+block_6,Formants and resonance,Age/sex matched,0.3860917537887603,0.6342125535011292,whisper_small
+block_6,Formants and resonance,All validation,0.428834651291614,0.6991900205612183,whisper_small
+block_6,Fundamental frequency,Age/sex matched,0.1195708416616898,0.4032015800476074,whisper_small
+block_6,Fundamental frequency,All validation,0.1598587937340736,0.3780149817466736,whisper_small
+block_6,Jitter and shimmer,Age/sex matched,0.0845325824669108,0.4084024131298065,whisper_small
+block_6,Jitter and shimmer,All validation,0.1464166275991043,0.3736917674541473,whisper_small
+block_6,Loudness and energy,Age/sex matched,0.4244333557967209,0.7087077498435974,whisper_small
+block_6,Loudness and energy,All validation,0.4304316613058299,0.6908974647521973,whisper_small
+block_6,MFCC,Age/sex matched,0.2631999348927992,0.5344586074352264,whisper_small
+block_6,MFCC,All validation,0.2831195278799482,0.5530078411102295,whisper_small
+block_6,Modulation and tremor,Age/sex matched,0.1255179205116611,0.3331761658191681,whisper_small
+block_6,Modulation and tremor,All validation,0.13925278148587,0.427436888217926,whisper_small
+block_6,Nonlinear pitch and loudness dynamics,Age/sex matched,0.3038337186165436,0.4802938103675842,whisper_small
+block_6,Nonlinear pitch and loudness dynamics,All validation,0.2447972059845493,0.5460301041603088,whisper_small
+block_6,Phonation stability,Age/sex matched,0.4775355803682595,0.6133780479431152,whisper_small
+block_6,Phonation stability,All validation,0.5038551112576717,0.5888620615005493,whisper_small
+block_6,Recording quality,Age/sex matched,0.5579376972949732,0.6000000238418579,whisper_small
+block_6,Recording quality,All validation,0.5231412088818675,0.700769305229187,whisper_small
+block_6,Spectral characteristics,Age/sex matched,0.2922994416764433,0.5602838397026062,whisper_small
+block_6,Spectral characteristics,All validation,0.335680375316243,0.5785790681838989,whisper_small
+block_6,Temporal dynamics,Age/sex matched,0.1721751864650778,0.5255577862262726,whisper_small
+block_6,Temporal dynamics,All validation,0.2204145988795413,0.5656977891921997,whisper_small
+block_6,Voice quality and periodicity,Age/sex matched,0.3365576428111927,0.5901259183883667,whisper_small
+block_6,Voice quality and periodicity,All validation,0.3433987275672645,0.5769112706184387,whisper_small
+last_hidden,Band-specific noise,Age/sex matched,0.4151625490943811,0.6380594372749329,whisper_small
+last_hidden,Band-specific noise,All validation,0.4575279722917912,0.6743746399879456,whisper_small
+last_hidden,Cepstral prominence,Age/sex matched,0.6567771340997985,0.8128347396850586,whisper_small
+last_hidden,Cepstral prominence,All validation,0.7322359900385669,0.8585830926895142,whisper_small
+last_hidden,Dynamic MFCC,Age/sex matched,0.3977182205013255,0.6996660232543945,whisper_small
+last_hidden,Dynamic MFCC,All validation,0.5169496487159468,0.7398954331874847,whisper_small
+last_hidden,Formants and resonance,Age/sex matched,0.2937394048700268,0.5598114132881165,whisper_small
+last_hidden,Formants and resonance,All validation,0.3245779702752295,0.6203459799289703,whisper_small
+last_hidden,Fundamental frequency,Age/sex matched,0.1248088094940512,0.3907729089260101,whisper_small
+last_hidden,Fundamental frequency,All validation,0.151307921465351,0.3565264046192169,whisper_small
+last_hidden,Jitter and shimmer,Age/sex matched,0.0706101852126488,0.3988818675279617,whisper_small
+last_hidden,Jitter and shimmer,All validation,0.1522382818182899,0.4082702845335006,whisper_small
+last_hidden,Loudness and energy,Age/sex matched,0.4226086512853099,0.7002383470535278,whisper_small
+last_hidden,Loudness and energy,All validation,0.4339967430487233,0.7002434432506561,whisper_small
+last_hidden,MFCC,Age/sex matched,0.2096585737631132,0.4650801420211792,whisper_small
+last_hidden,MFCC,All validation,0.2392197795006154,0.5075957477092743,whisper_small
+last_hidden,Modulation and tremor,Age/sex matched,0.1607082140023161,0.350419670343399,whisper_small
+last_hidden,Modulation and tremor,All validation,0.1199524285242913,0.4423678368330002,whisper_small
+last_hidden,Nonlinear pitch and loudness dynamics,Age/sex matched,0.1583305529138392,0.4385570883750915,whisper_small
+last_hidden,Nonlinear pitch and loudness dynamics,All validation,0.1538260005493618,0.4911497831344604,whisper_small
+last_hidden,Phonation stability,Age/sex matched,0.3833348193659083,0.6142253875732422,whisper_small
+last_hidden,Phonation stability,All validation,0.4529217288290719,0.5640096068382263,whisper_small
+last_hidden,Recording quality,Age/sex matched,0.6479314519055772,0.658797562122345,whisper_small
+last_hidden,Recording quality,All validation,0.25317516210762,0.6046154499053955,whisper_small
+last_hidden,Spectral characteristics,Age/sex matched,0.2859040499204787,0.5506970286369324,whisper_small
+last_hidden,Spectral characteristics,All validation,0.3386585416933075,0.5822685360908508,whisper_small
+last_hidden,Temporal dynamics,Age/sex matched,0.187602064760721,0.534992516040802,whisper_small
+last_hidden,Temporal dynamics,All validation,0.2470501783135315,0.5818530321121216,whisper_small
+last_hidden,Voice quality and periodicity,Age/sex matched,0.3496745373993541,0.6255538761615753,whisper_small
+last_hidden,Voice quality and periodicity,All validation,0.3627616047788176,0.6038344204425812,whisper_small
