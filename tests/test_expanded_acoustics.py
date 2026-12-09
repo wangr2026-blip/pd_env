@@ -55,3 +55,24 @@ def test_recovery_scores_are_scale_safe_and_rank_only_on_observed_rows():
     rank = strongest_rank_association(guess, -guess, table)
     assert rank.embedding_axis_spearman.iloc[0] == pytest.approx(1)
     assert rank.pc_spearman.iloc[0] == pytest.approx(-1)
+
+
+def test_tuned_probe_comparison_uses_the_same_held_out_targets():
+    import pandas as pd
+    from src.training.expansion_probes import calibrated_probes
+
+    rng = np.random.default_rng(4)
+    n = 48
+    x = rng.normal(size=(n, 5))
+    frame = pd.DataFrame({'participant_id': [f'p{i}' for i in range(n)],
+                          'duplicate_component': [f'd{i}' for i in range(n)],
+                          'initial_recording': True, 'label': np.arange(n) % 2,
+                          'matched': np.arange(n) >= 42,
+                          'sex': np.where(np.arange(n) % 3, 'Female', 'Male')})
+    values = pd.DataFrame({'praat_full__f0_mean_hz': 150 + 20 * x[:, 0],
+                           'quality__synthetic_target': x[:, 1] ** 2})
+    result = calibrated_probes(x, values, frame, np.arange(36), np.arange(36, n), 8)
+    assert set(result.method) == {'ridge', 'rbf'}
+    assert result.loc[result.stratum.eq('All validation'), 'n'].eq(12).all()
+    assert result.loc[result.stratum.eq('Age/sex matched'), 'n'].eq(6).all()
+    assert result.alpha.notna().all()

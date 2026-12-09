@@ -117,7 +117,7 @@ def extract_shard(base, cfg, frame, fingerprint, out, shard, workers):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('stage', choices=['extract', 'audit', 'embed', 'layers', 'analyze', 'layer_analysis', 'cached_layer_analysis', 'compare'])
+    p.add_argument('stage', choices=['extract', 'repeatability', 'audit', 'embed', 'layers', 'analyze', 'layer_analysis', 'cached_layer_analysis', 'tuned_probes', 'compare'])
     p.add_argument('--config', type=Path, default=REPO / 'configs/acoustic_expansion.yaml')
     p.add_argument('--shard', type=int, default=int(os.getenv('SLURM_ARRAY_TASK_ID', '0')))
     p.add_argument('--workers', type=int, default=int(os.getenv('SLURM_CPUS_PER_TASK', '1')))
@@ -134,7 +134,7 @@ def main():
     sources = [base / cfg[key] for key in ('protocol_run', 'prior_acoustic_run', 'hear_run')]
     if any(out == source or source in out.parents or out in source.parents for source in sources):
         raise ValueError('Use an output path separate from previous runs')
-    if args.stage in {'embed', 'layers', 'analyze', 'layer_analysis', 'cached_layer_analysis'}:
+    if args.stage in {'embed', 'layers', 'analyze', 'layer_analysis', 'cached_layer_analysis', 'tuned_probes'}:
         args.model = args.model or cfg['models'][args.shard]
         if args.model not in cfg['models']:
             raise ValueError('Unknown encoder')
@@ -149,6 +149,9 @@ def main():
         frame = frame.loc[first.index].sort_index().reset_index(drop=True)
     if args.stage == 'extract':
         extract_shard(base, cfg, frame, fingerprint, out, args.shard, args.workers)
+    elif args.stage == 'repeatability':
+        from src.data.expansion_reliability import split_half
+        split_half(frame, fingerprint, out, cfg, args.workers)
     elif args.stage == 'audit':
         from src.data.expansion_audit import audit
         audit(cfg, frame, fingerprint, out)
@@ -160,6 +163,9 @@ def main():
         from src.training.expansion_analysis import analyze_layers
         analyze_layers(cfg, frame, fingerprint, out, args.model,
                        previous_cache=args.stage == 'cached_layer_analysis')
+    elif args.stage == 'tuned_probes':
+        from src.training.expansion_analysis import tune_primary_probes
+        tune_primary_probes(cfg, frame, fingerprint, out, args.model)
     elif args.stage == 'compare':
         from src.training.expansion_analysis import compare
         compare(cfg, frame, fingerprint, out)

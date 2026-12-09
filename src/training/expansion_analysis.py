@@ -19,7 +19,7 @@ from src.training.expansion_prediction import (
 )
 from src.training.expansion_probes import (
     add_reference_f0, folds, embedding_designs, predict_targets, reconstruction_scores, strongest_rank_association,
-    study_probes
+    study_probes, calibrated_probes
 )
 
 
@@ -335,3 +335,18 @@ def compare(cfg, full, fingerprint, out):
     save_json(destination / 'DONE.json', {'manifest_sha256': fingerprint, 'acoustic_signature': signature,
               'models': list(z), 'pairs': len(pair_names), 'analysis_sha256': sha256(__file__),
               'test_labels_read': False})
+
+
+def tune_primary_probes(cfg, full, fingerprint, out, model):
+    frame, values, signature, fit, evaluation = initial_inputs(full, out, fingerprint, cfg['seed'])
+    context = model_context(model)
+    key, vectors = primary(model, cached(out / 'embeddings' / model, context, frame, fingerprint, signature))
+    dest = out / 'tuned_probes' / model
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / 'DONE.json').unlink(missing_ok=True)
+    result = calibrated_probes(vectors, values, frame, fit, evaluation, cfg['seed'])
+    write_table(result, dest / 'primary_probes.csv')
+    save_json(dest / 'DONE.json', {'acoustic_signature': signature, 'manifest_sha256': fingerprint,
+              'model': model, 'primary_tap': key, 'context': context,
+              'features': len(values.columns), 'test_labels_read': False})
+    print(f'{model}: matched-scale, grouped-CV nonlinear comparison complete', flush=True)

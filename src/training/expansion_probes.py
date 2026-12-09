@@ -119,3 +119,44 @@ def strongest_rank_association(z, pcs, targets):
     return pd.DataFrame({'feature': targets.columns, 'embedding_axis_zero_based': ar,
                          'embedding_axis_spearman': raw_rho, 'pc_one_based': pc + 1,
                          'pc_spearman': pc_rho, 'family': [feature_family(k) for k in targets]})
+
+
+def calibrated_probes(z, values, frame, fit, evaluation, seed):
+    """Compare equally scaled linear and RBF readouts with per-target inner tuning."""
+    alphas = np.array([.0001, .001, .01, .1, 1.])
+    pairs = folds(frame, fit, evaluation, seed)
+    all_names = values.columns
+    cohort = frame.iloc[evaluation]
+    masks = {'All validation': np.ones(len(cohort), dtype=bool), 'Age/sex matched': cohort.matched.to_numpy()}
+    reports = []
+    for method in ['ridge', 'rbf']:
+        designs = embedding_designs(z, frame, pairs, seed, nonlinear=method == 'rbf')
+        targets = []
+        for a, b, x, v in designs:
+            scaled = StandardScaler().fit(x)
+            data = add_reference_f0(values, frame, a)[all_names].to_numpy(dtype=np.float32)
+            targets.append((a, b, scaled.transform(x), scaled.transform(v), data))
+        for start in range(0, len(all_names), 384):
+            sl = slice(start, start + 384)
+            parts = []
+            for a, b, x, v, y in targets[:-1]:
+                estimates = ridge_predictions(x, y[a, sl], frame.participant_id.iloc[a].to_numpy(), v, alphas)
+                errors = (estimates - y[b, sl][None, :, :]) ** 2
+                support = np.isfinite(errors).sum(axis=1)
+                parts.append(np.divide(np.nansum(errors, axis=1), support,
+                                       out=np.full_like(support, np.inf, dtype=float), where=support > 0))
+            total = np.sum(parts, axis=0)
+            chosen = np.argmin(total, axis=0)
+            tunable = np.isfinite(total).any(axis=0)
+            a, b, x, v, y = targets[-1]
+            preds = ridge_predictions(x, y[a, sl], frame.participant_id.iloc[a].to_numpy(), v, alphas)
+            predicted = preds[chosen, :, np.arange(len(chosen))].T
+            predicted[:, ~tunable] = np.nan
+            for stratum, mask in masks.items():
+                if mask.sum() < 3:
+                    continue
+                metrics = reconstruction_scores(y[b, sl][mask], predicted[mask])
+                reports.append(metrics.assign(feature=all_names[sl], family=[feature_family(k) for k in all_names[sl]],
+                                              method=method, stratum=stratum,
+                                              alpha=np.where(tunable, alphas[chosen], np.nan)))
+    return pd.concat(reports, ignore_index=True)

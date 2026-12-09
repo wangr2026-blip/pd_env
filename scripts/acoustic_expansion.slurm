@@ -7,7 +7,7 @@ umask 077
 stage="${1:?Specify extract, audit, embed, or analyze}"
 shift
 case "$stage" in
-  extract) export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+  extract|repeatability) export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
            export NUMBA_CACHE_DIR="${SLURM_TMPDIR:-/tmp}/mpower-numba-${UID}"
            mkdir -p "$NUMBA_CACHE_DIR"
            python="${MPOWER_PYTHON:?Set MPOWER_PYTHON}" ;;

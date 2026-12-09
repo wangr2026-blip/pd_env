@@ -99,6 +99,8 @@ def measured_arms(values, frame, pairs, seed):
             else:
                 scores[name + ' (boosted)'] = probability(common, frame, pairs, seed, nonlinear=True)
     scores['Background metadata'] = nuisance_probability(frame, pairs)
+    availability = np.isfinite(values.to_numpy(dtype=np.float32)).astype(np.float32)
+    scores['Acoustic availability only'] = probability(availability, frame, pairs, seed)
     return scores
 
 
@@ -132,7 +134,8 @@ def representation_arms(z, acoustic, frame, pairs, seed):
     compare_ix = np.flatnonzero(acoustic.columns.str.startswith('compare__'))
     sets = {'all conventional': fields, **{family: [k for k in fields if feature_family(k) == family]
                                           for family in sorted(set(map(feature_family, fields)))}}
-    for fit, valid in pairs:
+    for fold_index, (fit, valid) in enumerate(pairs, start=1):
+        print(f'Nested residual and reconstruction fit {fold_index}/{len(pairs)}', flush=True)
         inner = folds(frame, fit, valid, seed)
         latent_pca = PCA(n_components=min(96, len(fit)-1, z.shape[1]), svd_solver='randomized',
                         random_state=seed)
