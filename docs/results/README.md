@@ -41,3 +41,8 @@ validation cohort. They do not account for training seeds, repeated validation
 selection or multiple comparisons. They are not independent-test clinical evidence.
 
 [Acoustic interpretability reports](../../notebooks/README.md#acoustic-interpretability) use the aggregate tables under `acoustic_interpretability/`. Their source snapshot and interpretation are documented in [the pipeline notes](../ACOUSTIC_INTERPRETABILITY.md).
+
+[Expanded acoustic representation study](../../notebooks/05_Acoustic_Expansion_Study.ipynb)
+uses the verified first-visit aggregates in [`acoustic_expansion/development/`](acoustic_expansion/development).
+Its status file records executed stages and cohort sizes. See the
+[pipeline and artifact locations](../ACOUSTIC_EXPANSION.md).

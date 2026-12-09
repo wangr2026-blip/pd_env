@@ -51,6 +51,10 @@ The 100 real training recordings are prepared outside Git; see
   held-out probe scores with controls, paired diagnostic comparisons, and the acoustic-removal analysis.
 - [HeAR representation changes](04_HeAR_Representation_Changes.ipynb) compares pretrained, full-tuned,
   and LoRA checkpoints with CKA and identical probes on the original initial visits.
+- [Expanded acoustic representation study](05_Acoustic_Expansion_Study.ipynb) audits sustained-vowel
+  measurements, probes ten encoders and their layers, and compares reconstructed acoustic,
+  residual, and fused prediction. [Methods and reproduction](../docs/ACOUSTIC_EXPANSION.md) ·
+  [Findings and research priorities](../docs/ACOUSTIC_EXPANSION_RESULTS.md).
 
 See [the execution and interpretation notes](../docs/ACOUSTIC_INTERPRETABILITY.md) for the split,
 target validity rules, and notebook regeneration commands.
