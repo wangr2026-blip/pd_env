@@ -44,8 +44,14 @@ Long lists of overlapping functionals can add estimation variance. Explicitly
 adding all measured conventional acoustics to AST, Whisper Large-v3, or WavLM Large
 had paired intervals spanning zero. Weaker backbones sometimes benefited from
 individual families. For example, measured spectral features added 0.071 AUROC to
-wav2vec 2.0 Base in pooled validation (95% interval +0.037 to +0.104). Assess such
-family-specific leads as new hypotheses because many families were compared.
+wav2vec 2.0 Base in pooled validation (95% interval +0.037 to +0.104). Its
+modulation/tremor family had median reconstruction R² near zero and added 0.050
+AUROC (+0.020 to +0.078). Across ten encoders, the rank correlation between overall
+family-median recovery and pooled PD AUROC was 0.92. Across 140 encoder–family
+pairs, the pooled rank correlation between family recovery and the gain from
+adding that family was −0.40. It was 0.06 after age/sex matching. Encoders and
+families share evaluation participants and acoustic targets. These descriptive
+associations motivate testing weakly recovered features on a new cohort.
 
 For AST, cross-fitted reconstructed conventional features scored 0.877 versus
 0.878 for its original embedding. For Whisper Large-v3, the equivalent scores
@@ -64,6 +70,11 @@ model and from 0.443 to 0.131 for WavLM Large. Remaining prediction can reflect
 retained acoustic dependence, demographic differences, device effects, or timing
 information that the summaries miss. The reported experiments do not establish
 how much of the score any one of these mechanisms caused.
+The re-probe covers the 293 conventional targets used for subtraction. For
+Whisper Large-v3 their median R² changed from 0.572 to −0.010, and median
+Spearman ρ changed from 0.782 to −0.025. This supports substantial removal of
+linear acoustic recoverability under the fitted probe. Nonlinear residualization
+and nonlinear re-probing were outside this completed residual analysis.
 
 ## Which conclusions survived sensitivity analysis
 
