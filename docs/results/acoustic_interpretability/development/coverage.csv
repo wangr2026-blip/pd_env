@@ -1,0 +1,1129 @@
+context,stratum,feature,family,recordings,valid_recordings,participants,valid_participants
+full,All development,praat__f0_mean_hz,Pitch and voicing,53122,53060,4126,4121
+full,All development,praat__f0_cv,Pitch and voicing,53122,53060,4126,4121
+full,All development,praat__pitch_valid_fraction,Pitch and voicing,53122,53122,4126,4126
+full,All development,praat__jitter_local,Perturbation,53122,53060,4126,4121
+full,All development,praat__shimmer_db,Perturbation,53122,53060,4126,4121
+full,All development,praat__hnr_db,Harmonicity,53122,53060,4126,4121
+full,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,53122,53060,4126,4121
+full,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__loudness_sma3_amean,Loudness,53122,53122,4126,4126
+full,All development,egemaps__loudness_sma3_stddevNorm,Loudness,53122,53122,4126,4126
+full,All development,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__mfcc1_sma3_amean,Spectral shape,53122,53122,4126,4126
+full,All development,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__jitterLocal_sma3nz_amean,Perturbation,53122,53060,4126,4121
+full,All development,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,53122,53060,4126,4121
+full,All development,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,53122,53060,4126,4121
+full,All development,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,53122,53060,4126,4121
+full,All development,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,53122,53060,4126,4121
+full,All development,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,53122,53060,4126,4121
+full,All development,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,53122,53060,4126,4121
+full,All development,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,53122,53122,4126,4126
+full,All development,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,53122,53122,4126,4126
+full,Initial validation,praat__f0_mean_hz,Pitch and voicing,729,729,729,729
+full,Initial validation,praat__f0_cv,Pitch and voicing,729,729,729,729
+full,Initial validation,praat__pitch_valid_fraction,Pitch and voicing,729,729,729,729
+full,Initial validation,praat__jitter_local,Perturbation,729,729,729,729
+full,Initial validation,praat__shimmer_db,Perturbation,729,729,729,729
+full,Initial validation,praat__hnr_db,Harmonicity,729,729,729,729
+full,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,729,729,729,729
+full,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__loudness_sma3_amean,Loudness,729,729,729,729
+full,Initial validation,egemaps__loudness_sma3_stddevNorm,Loudness,729,729,729,729
+full,Initial validation,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc1_sma3_amean,Spectral shape,729,729,729,729
+full,Initial validation,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__jitterLocal_sma3nz_amean,Perturbation,729,729,729,729
+full,Initial validation,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,729,729,729,729
+full,Initial validation,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,729,729,729,729
+full,Initial validation,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,729,729,729,729
+full,Initial validation,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,729,729,729,729
+full,Initial validation,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,729,729,729,729
+full,Initial validation,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,729,729,729,729
+full,Initial validation,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,729,729,729,729
+full,PD,praat__f0_mean_hz,Pitch and voicing,33897,33859,825,824
+full,PD,praat__f0_cv,Pitch and voicing,33897,33859,825,824
+full,PD,praat__pitch_valid_fraction,Pitch and voicing,33897,33897,825,825
+full,PD,praat__jitter_local,Perturbation,33897,33859,825,824
+full,PD,praat__shimmer_db,Perturbation,33897,33859,825,824
+full,PD,praat__hnr_db,Harmonicity,33897,33859,825,824
+full,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,33897,33859,825,824
+full,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__loudness_sma3_amean,Loudness,33897,33897,825,825
+full,PD,egemaps__loudness_sma3_stddevNorm,Loudness,33897,33897,825,825
+full,PD,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__mfcc1_sma3_amean,Spectral shape,33897,33897,825,825
+full,PD,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__jitterLocal_sma3nz_amean,Perturbation,33897,33859,825,824
+full,PD,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,33897,33859,825,824
+full,PD,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,33897,33859,825,824
+full,PD,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,33897,33859,825,824
+full,PD,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,33897,33859,825,824
+full,PD,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,33897,33859,825,824
+full,PD,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,33897,33859,825,824
+full,PD,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,33897,33897,825,825
+full,PD,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,33897,33897,825,825
+full,Control,praat__f0_mean_hz,Pitch and voicing,19225,19201,3301,3297
+full,Control,praat__f0_cv,Pitch and voicing,19225,19201,3301,3297
+full,Control,praat__pitch_valid_fraction,Pitch and voicing,19225,19225,3301,3301
+full,Control,praat__jitter_local,Perturbation,19225,19201,3301,3297
+full,Control,praat__shimmer_db,Perturbation,19225,19201,3301,3297
+full,Control,praat__hnr_db,Harmonicity,19225,19201,3301,3297
+full,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,19225,19201,3301,3297
+full,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__loudness_sma3_amean,Loudness,19225,19225,3301,3301
+full,Control,egemaps__loudness_sma3_stddevNorm,Loudness,19225,19225,3301,3301
+full,Control,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__mfcc1_sma3_amean,Spectral shape,19225,19225,3301,3301
+full,Control,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__jitterLocal_sma3nz_amean,Perturbation,19225,19201,3301,3297
+full,Control,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,19225,19201,3301,3297
+full,Control,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,19225,19201,3301,3297
+full,Control,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,19225,19201,3301,3297
+full,Control,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,19225,19201,3301,3297
+full,Control,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,19225,19201,3301,3297
+full,Control,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,19225,19201,3301,3297
+full,Control,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,19225,19225,3301,3301
+full,Control,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,19225,19225,3301,3301
+full,At least 1 s voiced in source QC,praat__f0_mean_hz,Pitch and voicing,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,praat__f0_cv,Pitch and voicing,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,praat__pitch_valid_fraction,Pitch and voicing,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,praat__jitter_local,Perturbation,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,praat__shimmer_db,Perturbation,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,praat__hnr_db,Harmonicity,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudness_sma3_amean,Loudness,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudness_sma3_stddevNorm,Loudness,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc1_sma3_amean,Spectral shape,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__jitterLocal_sma3nz_amean,Perturbation,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,52837,52837,4111,4111
+full,At least 1 s voiced in source QC,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,52837,52837,4111,4111
+full,Below 1 s or missing in source QC,praat__f0_mean_hz,Pitch and voicing,285,223,106,89
+full,Below 1 s or missing in source QC,praat__f0_cv,Pitch and voicing,285,223,106,89
+full,Below 1 s or missing in source QC,praat__pitch_valid_fraction,Pitch and voicing,285,285,106,106
+full,Below 1 s or missing in source QC,praat__jitter_local,Perturbation,285,223,106,89
+full,Below 1 s or missing in source QC,praat__shimmer_db,Perturbation,285,223,106,89
+full,Below 1 s or missing in source QC,praat__hnr_db,Harmonicity,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__loudness_sma3_amean,Loudness,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__loudness_sma3_stddevNorm,Loudness,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__mfcc1_sma3_amean,Spectral shape,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__jitterLocal_sma3nz_amean,Perturbation,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,285,223,106,89
+full,Below 1 s or missing in source QC,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,285,285,106,106
+full,Below 1 s or missing in source QC,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,285,285,106,106
+matched_2s,All development,praat__f0_mean_hz,Pitch and voicing,53122,53066,4126,4121
+matched_2s,All development,praat__f0_cv,Pitch and voicing,53122,53066,4126,4121
+matched_2s,All development,praat__pitch_valid_fraction,Pitch and voicing,53122,53122,4126,4126
+matched_2s,All development,praat__jitter_local,Perturbation,53122,53066,4126,4121
+matched_2s,All development,praat__shimmer_db,Perturbation,53122,53066,4126,4121
+matched_2s,All development,praat__hnr_db,Harmonicity,53122,53066,4126,4121
+matched_2s,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,53122,53066,4126,4121
+matched_2s,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__loudness_sma3_amean,Loudness,53122,53122,4126,4126
+matched_2s,All development,egemaps__loudness_sma3_stddevNorm,Loudness,53122,53122,4126,4126
+matched_2s,All development,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__mfcc1_sma3_amean,Spectral shape,53122,53122,4126,4126
+matched_2s,All development,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__jitterLocal_sma3nz_amean,Perturbation,53122,53066,4126,4121
+matched_2s,All development,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,53122,53066,4126,4121
+matched_2s,All development,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,53122,53066,4126,4121
+matched_2s,All development,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,53122,53066,4126,4121
+matched_2s,All development,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,53122,53066,4126,4121
+matched_2s,All development,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,53122,53066,4126,4121
+matched_2s,All development,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,53122,53066,4126,4121
+matched_2s,All development,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,All development,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,53122,53122,4126,4126
+matched_2s,Initial validation,praat__f0_mean_hz,Pitch and voicing,729,729,729,729
+matched_2s,Initial validation,praat__f0_cv,Pitch and voicing,729,729,729,729
+matched_2s,Initial validation,praat__pitch_valid_fraction,Pitch and voicing,729,729,729,729
+matched_2s,Initial validation,praat__jitter_local,Perturbation,729,729,729,729
+matched_2s,Initial validation,praat__shimmer_db,Perturbation,729,729,729,729
+matched_2s,Initial validation,praat__hnr_db,Harmonicity,729,729,729,729
+matched_2s,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,729,729,729,729
+matched_2s,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__loudness_sma3_amean,Loudness,729,729,729,729
+matched_2s,Initial validation,egemaps__loudness_sma3_stddevNorm,Loudness,729,729,729,729
+matched_2s,Initial validation,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc1_sma3_amean,Spectral shape,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__jitterLocal_sma3nz_amean,Perturbation,729,729,729,729
+matched_2s,Initial validation,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,729,729,729,729
+matched_2s,Initial validation,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,729,729,729,729
+matched_2s,Initial validation,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,729,729,729,729
+matched_2s,Initial validation,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,729,729,729,729
+matched_2s,Initial validation,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,729,729,729,729
+matched_2s,Initial validation,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,729,729,729,729
+matched_2s,Initial validation,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,729,729,729,729
+matched_2s,PD,praat__f0_mean_hz,Pitch and voicing,33897,33862,825,824
+matched_2s,PD,praat__f0_cv,Pitch and voicing,33897,33862,825,824
+matched_2s,PD,praat__pitch_valid_fraction,Pitch and voicing,33897,33897,825,825
+matched_2s,PD,praat__jitter_local,Perturbation,33897,33862,825,824
+matched_2s,PD,praat__shimmer_db,Perturbation,33897,33862,825,824
+matched_2s,PD,praat__hnr_db,Harmonicity,33897,33862,825,824
+matched_2s,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,33897,33862,825,824
+matched_2s,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__loudness_sma3_amean,Loudness,33897,33897,825,825
+matched_2s,PD,egemaps__loudness_sma3_stddevNorm,Loudness,33897,33897,825,825
+matched_2s,PD,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__mfcc1_sma3_amean,Spectral shape,33897,33897,825,825
+matched_2s,PD,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__jitterLocal_sma3nz_amean,Perturbation,33897,33862,825,824
+matched_2s,PD,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,33897,33862,825,824
+matched_2s,PD,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,33897,33862,825,824
+matched_2s,PD,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,33897,33862,825,824
+matched_2s,PD,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,33897,33862,825,824
+matched_2s,PD,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,33897,33862,825,824
+matched_2s,PD,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,33897,33862,825,824
+matched_2s,PD,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,33897,33897,825,825
+matched_2s,PD,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,33897,33897,825,825
+matched_2s,Control,praat__f0_mean_hz,Pitch and voicing,19225,19204,3301,3297
+matched_2s,Control,praat__f0_cv,Pitch and voicing,19225,19204,3301,3297
+matched_2s,Control,praat__pitch_valid_fraction,Pitch and voicing,19225,19225,3301,3301
+matched_2s,Control,praat__jitter_local,Perturbation,19225,19204,3301,3297
+matched_2s,Control,praat__shimmer_db,Perturbation,19225,19204,3301,3297
+matched_2s,Control,praat__hnr_db,Harmonicity,19225,19204,3301,3297
+matched_2s,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,19225,19204,3301,3297
+matched_2s,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__loudness_sma3_amean,Loudness,19225,19225,3301,3301
+matched_2s,Control,egemaps__loudness_sma3_stddevNorm,Loudness,19225,19225,3301,3301
+matched_2s,Control,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__mfcc1_sma3_amean,Spectral shape,19225,19225,3301,3301
+matched_2s,Control,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__jitterLocal_sma3nz_amean,Perturbation,19225,19204,3301,3297
+matched_2s,Control,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,19225,19204,3301,3297
+matched_2s,Control,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,19225,19204,3301,3297
+matched_2s,Control,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,19225,19204,3301,3297
+matched_2s,Control,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,19225,19204,3301,3297
+matched_2s,Control,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,19225,19204,3301,3297
+matched_2s,Control,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,19225,19204,3301,3297
+matched_2s,Control,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,Control,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,19225,19225,3301,3301
+matched_2s,At least 1 s voiced in source QC,praat__f0_mean_hz,Pitch and voicing,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,praat__f0_cv,Pitch and voicing,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,praat__pitch_valid_fraction,Pitch and voicing,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,praat__jitter_local,Perturbation,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,praat__shimmer_db,Perturbation,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,praat__hnr_db,Harmonicity,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudness_sma3_amean,Loudness,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudness_sma3_stddevNorm,Loudness,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc1_sma3_amean,Spectral shape,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__jitterLocal_sma3nz_amean,Perturbation,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,At least 1 s voiced in source QC,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,52837,52837,4111,4111
+matched_2s,Below 1 s or missing in source QC,praat__f0_mean_hz,Pitch and voicing,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,praat__f0_cv,Pitch and voicing,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,praat__pitch_valid_fraction,Pitch and voicing,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,praat__jitter_local,Perturbation,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,praat__shimmer_db,Perturbation,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,praat__hnr_db,Harmonicity,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_amean,Pitch and voicing,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile20.0,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile50.0,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_percentile80.0,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_pctlrange0-2,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanRisingSlope,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevRisingSlope,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_meanFallingSlope,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F0semitoneFrom27.5Hz_sma3nz_stddevFallingSlope,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__loudness_sma3_amean,Loudness,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__loudness_sma3_stddevNorm,Loudness,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__loudness_sma3_percentile20.0,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__loudness_sma3_percentile50.0,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__loudness_sma3_percentile80.0,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__loudness_sma3_pctlrange0-2,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__loudness_sma3_meanRisingSlope,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__loudness_sma3_stddevRisingSlope,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__loudness_sma3_meanFallingSlope,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__loudness_sma3_stddevFallingSlope,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__spectralFlux_sma3_amean,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__spectralFlux_sma3_stddevNorm,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc1_sma3_amean,Spectral shape,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc1_sma3_stddevNorm,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc2_sma3_amean,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc2_sma3_stddevNorm,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc3_sma3_amean,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc3_sma3_stddevNorm,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc4_sma3_amean,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc4_sma3_stddevNorm,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__jitterLocal_sma3nz_amean,Perturbation,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__jitterLocal_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__shimmerLocaldB_sma3nz_amean,Perturbation,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__shimmerLocaldB_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__HNRdBACF_sma3nz_amean,Harmonicity,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__HNRdBACF_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__logRelF0-H1-H2_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__logRelF0-H1-H2_sma3nz_stddevNorm,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__logRelF0-H1-A3_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__logRelF0-H1-A3_sma3nz_stddevNorm,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__F1frequency_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F1frequency_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F1bandwidth_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F1bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F1amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F1amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F2frequency_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F2frequency_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F2bandwidth_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F2bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F2amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F2amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F3frequency_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F3frequency_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F3bandwidth_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F3bandwidth_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F3amplitudeLogRelF0_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__F3amplitudeLogRelF0_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__alphaRatioV_sma3nz_amean,Spectral shape,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__alphaRatioV_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__hammarbergIndexV_sma3nz_amean,Spectral shape,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__hammarbergIndexV_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__slopeV0-500_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__slopeV0-500_sma3nz_stddevNorm,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__slopeV500-1500_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__slopeV500-1500_sma3nz_stddevNorm,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__spectralFluxV_sma3nz_amean,Spectral shape,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__spectralFluxV_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc1V_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc1V_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc2V_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc2V_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc3V_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc3V_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc4V_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__mfcc4V_sma3nz_stddevNorm,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__alphaRatioUV_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__hammarbergIndexUV_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__slopeUV0-500_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__slopeUV500-1500_sma3nz_amean,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__spectralFluxUV_sma3nz_amean,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__loudnessPeaksPerSec,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__VoicedSegmentsPerSec,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__MeanVoicedSegmentLengthSec,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__StddevVoicedSegmentLengthSec,Additional eGeMAPS,285,229,106,93
+matched_2s,Below 1 s or missing in source QC,egemaps__MeanUnvoicedSegmentLength,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__StddevUnvoicedSegmentLength,Additional eGeMAPS,285,285,106,106
+matched_2s,Below 1 s or missing in source QC,egemaps__equivalentSoundLevel_dBp,Additional eGeMAPS,285,285,106,106

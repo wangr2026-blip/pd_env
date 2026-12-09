@@ -1,0 +1,11 @@
+seed: 20261112
+protocol_run: protocol_experiments/20261114T074847Z
+hear_run: hear_protocol/20261116T011601Z
+adaptation_run: literature_methods/20261116T091246Z
+feature_shards: 12
+bootstrap_replicates: 500
+representations:
+  Whisper Large-v3: {model: whisper_large_v3, context: matched_2s, tap: block_16/mean_sd/window_mean}
+  WavLM Large: {model: wavlm_large, context: matched_2s, tap: block_12/mean_sd/window_mean}
+  HeAR: {model: hear, context: matched_2s, tap: mean}
+  AST: {model: ast_audioset, context: full, tap: patches/mean_sd/window_mean}

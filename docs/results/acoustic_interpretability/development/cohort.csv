@@ -1,0 +1,5 @@
+split,diagnosis,recordings,participants,initial_visits,source_voicing_below_1s,missing_age_or_sex
+train,control,15700,2718,2718,74,44
+train,pd,28002,679,679,151,41
+val,control,3525,583,583,17,41
+val,pd,5895,146,146,43,5

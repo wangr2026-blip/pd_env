@@ -1,0 +1,46 @@
+{
+  "mode": "full development",
+  "manifest_sha256": "35e5a70030b4bc116a8f11854119f80c0d70f2d059171931269e8c065988c53b",
+  "extraction_signature": "92345277807ea65f037bdfc4d0e4f3546b648bc32fa016e377f52b99ec182671",
+  "recordings": 53122,
+  "participants": 4126,
+  "validation_initial_visits": 729,
+  "bootstrap_replicates": 500,
+  "extractor_errors": {
+    "full": {
+      "opensmile_errors": 0,
+      "praat_errors": 0
+    },
+    "matched_2s": {
+      "opensmile_errors": 0,
+      "praat_errors": 0
+    }
+  },
+  "representations": {
+    "Whisper Large-v3": {
+      "model": "whisper_large_v3",
+      "context": "matched_2s",
+      "tap": "block_16/mean_sd/window_mean",
+      "width": 2560
+    },
+    "WavLM Large": {
+      "model": "wavlm_large",
+      "context": "matched_2s",
+      "tap": "block_12/mean_sd/window_mean",
+      "width": 2048
+    },
+    "HeAR": {
+      "model": "hear",
+      "context": "matched_2s",
+      "tap": "mean",
+      "width": 512
+    },
+    "AST": {
+      "model": "ast_audioset",
+      "context": "full",
+      "tap": "patches/mean_sd/window_mean",
+      "width": 1536
+    }
+  },
+  "test_labels_read": false
+}

@@ -39,3 +39,5 @@ fitted weights, per-person SHAP values or raw logs are published.
 Paired bootstrap intervals condition on fitted/selected models and the observed
 validation cohort. They do not account for training seeds, repeated validation
 selection or multiple comparisons. They are not independent-test clinical evidence.
+
+[Acoustic interpretability reports](../../notebooks/README.md#acoustic-interpretability) use the aggregate tables under `acoustic_interpretability/`. Their source snapshot and interpretation are documented in [the pipeline notes](../ACOUSTIC_INTERPRETABILITY.md).
