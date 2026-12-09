@@ -82,7 +82,7 @@ def longest_interval(mask, times, duration):
     return a,b
 
 
-def extract(y, sr, cfg):
+def extract(y, sr, cfg, *, include_egemaps=True):
     features, pitch = praat(y, sr, cfg['pitch'])
     f = pitch.selected_array['frequency']
     interval = longest_interval(f>0, pitch.xs(), len(y)/sr)
@@ -97,15 +97,16 @@ def extract(y, sr, cfg):
         stable,_ = praat(seg,sr,cfg['pitch'],prefix='praat_stable__')
         features.update(stable)
         statuses['praat_stable']='ok'
-    smile = smile_extractor()
-    try:
-        eg = smile.process_signal(y,sr)
-        if len(eg.columns)!=88:
-            raise ValueError(f'Expected 88 eGeMAPSv02 functionals, got {len(eg.columns)}')
-        features.update({'egemaps__'+k:float(v) for k,v in eg.iloc[0].items()})
-        statuses['opensmile']='ok'
-    except Exception as exc:
-        statuses['opensmile']=f'{type(exc).__name__}: {exc}'
+    statuses['opensmile'] = 'cached'
+    if include_egemaps:
+        try:
+            eg = smile_extractor().process_signal(y, sr)
+            if len(eg.columns) != 88:
+                raise ValueError(f'Expected 88 eGeMAPSv02 functionals, got {len(eg.columns)}')
+            features.update({'egemaps__' + k: float(v) for k, v in eg.iloc[0].items()})
+            statuses['opensmile'] = 'ok'
+        except Exception as exc:
+            statuses['opensmile'] = f'{type(exc).__name__}: {exc}'
     try:
         spec = np.abs(librosa.stft(y,n_fft=1024,hop_length=160))
         arrays = {'centroid_hz':librosa.feature.spectral_centroid(S=spec,sr=sr)[0],

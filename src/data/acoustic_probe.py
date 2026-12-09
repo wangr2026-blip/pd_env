@@ -68,7 +68,7 @@ def load_wave(row):
 
 
 @lru_cache(maxsize=1)
-def local_smile(config_root):
+def local_smile(config_root, feature_set=None):
     import opensmile
 
     class LocalSmile(opensmile.Smile):
@@ -76,7 +76,7 @@ def local_smile(config_root):
         def default_config_root(self):
             return config_root
 
-    return LocalSmile(feature_set=opensmile.FeatureSet.eGeMAPSv02,
+    return LocalSmile(feature_set=feature_set or opensmile.FeatureSet.eGeMAPSv02,
                       feature_level=opensmile.FeatureLevel.Functionals, num_workers=1)
 
 
